@@ -11,7 +11,7 @@ Oxaira es una startup que busca innovar en el campo de desarrollo de soluciones 
 |Foto del integrante | Nombre y Apellido | Codigo | Descripción de la carrera | Perfil Profesional |
 | -------- | --------- | --------- | ---------- | ------------ |
 |imagen | Renato German Reyes Valenzuela | u20221b471 | La carrera de Ingeniería de Software en la UPC prepara a los estudiantes para poder desarrollar, mantener y gestionar soluciones basadas en Software | Soy Renato German Reyes Valenzuela, estudiante del 8vo ciclo de la carrera de Ingenieria de Software en la Universidad Peruana de Ciencias Aplicadas, a lo largo de la carrera adquirí habilidades para el desarrollo tanto de aplicaciones de Escritorio en C, C++, Java, Python; desarrollo y gestión de Base de Datos relacionales y no relacionales; Desarrollo de aplicaciones Web fullstack: Frontend (Vue, Angular, React, HTML, CSS y JavaScript); Backend (Java, python y C#) y gestión y administración de Bases de datos y Dispositivos cloud|
-|||||||
+||Andres Fernando Rodriguez Zuluoeta|U202124213|La carrera de Ingeniería de Software de la UPC brinda las herramientas para que los alumnos conciban, desarrollen y lideren la implementación de sistemas software.|Tengo 21 años, tengo conocimiento de lenguaje de programación como C ++ y Python. Me considero una persona centrada y responsable al momento de realizar trabajos en equipo.||
 |||||||
 |||||||
 |||||||
@@ -30,3 +30,4 @@ AirQ es una propuesta de solución que busca abarcar los problemas de evaluació
 #### 1.2.2.4 Lean UX Canvas
 
 ## 1.3 Segmenteo Objetivo
+
