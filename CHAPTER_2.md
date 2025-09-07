@@ -230,10 +230,82 @@ En el mercado actual, varias soluciones buscan monitorear la calidad del aire en
 
 ## 2.3. Needfindig
 ### 2.3.1. User Personas
-### 2.3.2. User Task MAtrix
+En esta sección, se incluyen las fichas de User Personas que representan arquetipos detallados de los segmentos objetivo definidos para nuestro sitio web. Estos arquetipos se han creado a partir de un análisis de las entrevistas que hemos realizado con usuarios reales y un estudio comparativo de la competenecia, con el objetivo de capturar las características, y comportamientos de nuestros usuarios.
+
+**Segmento 1: Instituciones Educativas**
+
+<img src="img/UserPersona1.png">
+
+**Segmento 2: Instituciones Corporativas**
+
+<img src="img/UserPersona2.png">
+
+
+### 2.3.2. User Task Matrix
+En esta sección, se presenta el User Task Matrix, que agrupa las principales tareas que los User Personas realizan para cumplir con sus objetivos. Los segmentos considerados para este análisis son:
+
+1. Luis Fernández, director de infraestructura de una universidad, que busca una solución para mantener las aulas y otros espacios en la universidad saludables para los estudiantes y el personal académico.
+
+2. Patricia López, gerente de operaciones de una empresa corporativa, que desea crear el mejor ambiente de trabajo posible para su equipo, garantizando un entorno saludable y productivo.
+
+A continuación, se describen las tareas principales que ambos segmentos realizan independientemente de la existencia de nuestra aplicación de monitoreo de calidad del aire:
+
+**Segmento 1**
+
+| Tarea                                | Frecuencia | Importancia |
+|--------------------------------------|------------|-------------|
+| Monitorear calidad del aire en aulas | Media      | Alta        |
+| Recibir alertas de CO₂ alto          | Alta       | Alta        |
+| Abrir ventanas o activar ventilación | Media      | Alta        |
+| Consultar reportes sobre calidad del aire | Baja    | Media       |
+
+**Segmento 2**
+
+| Tarea                              | Frecuencia | Importancia |
+|------------------------------------|------------|-------------|
+| Revisar niveles de CO₂   | Media      | Alta        |
+| Activar ventilación automáticamente| Media      | Alta        |
+| Recibir alertas en tiempo real     | Alta       | Alta        |
+| Generar reportes para RRHH/SSOMA   | Media      | Media       |
+| Consultar histórico de datos       | Baja       | Media       |
+
+
 ### 2.3.3. User Journey Mapping
+En esta sección, se presentan los User Journey Maps que ilustran el recorrido completo que experimentan nuestros segmentos objetivo, Patricia López y Luis Fernández, sin la intervención de nuestra solución propuesta. En estos mapas se identifican las etapas, interacciones y puntos de contacto que atraviesan para cumplir sus objetivos relacionados con la calidad del aire en espacios cerrados.
+
+Por un lado, se detalla el viaje completo de Patricia López, gerente de operaciones de una empresa corporativa, mientras busca una solución para mejorar la calidad del aire en su oficina y garantizar un entorno laboral saludable. Por otro lado, se describe el recorrido de Luis Fernández, director de infraestructura en una universidad, al identificar la necesidad de mejorar el ambiente en las aulas y cómo busca una solución tecnológica para monitorear la calidad del aire.
+
+**Segmento 1:**
+
+<img src="img/Customer-journey map-1.png">
+
+**Segmento 2:**
+
+<img src="img/Customer-journey map-2.png">
+
 ### 2.3.4. Empathy Mapping
+
+En esta sección se presentan los Empathy Mapping, esta herramienta nos ayudará a conocer un poco más lo que los usuarios sienten o necesitan de nuestra aplicación. 
+
+**Segmento 1:**
+
+<img src="img/Empathy-map1.png">
+
+**Segmento 2:**
+
+<img src="img/Empathy-map2.png">
 
 ## 2.4. Big Picture EventStorming
 ## 2.5. Ubiquitous Language
+
+1. **Calidad del Aire:** El nivel de contaminantes o compuestos como CO₂, humedad, partículas en suspensión, y otros elementos que afectan la salud y el bienestar de los usuarios en espacios cerrados o exteriores.
+
+2. **Sensor de Calidad de Aire:** Dispositivo que mide los niveles de CO₂, partículas y otros contaminantes en el aire para proporcionar datos en tiempo real a los usuarios.
+
+3. **Monitoreo en Tiempo Real:** Capacidad de observar los niveles de calidad de aire en un espacio determinado de manera continua a través de la plataforma de Oxaira.
+
+4. **Sistema de Ventilación Inteligente:** Sistema que ajusta automáticamente los niveles de ventilación y purificación en respuesta a los cambios en la calidad del aire, basado en los datos recogidos.
+
+5. **Ambientes Saludables:**
+Espacios en los que la calidad del aire está regulada y monitoreada constantemente para cumplir con los estándares de salud, lo que incluye niveles seguros de CO₂, humedad, y partículas en el aire.
 
