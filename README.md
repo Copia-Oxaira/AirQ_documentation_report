@@ -19,7 +19,7 @@
 | Apellidos y Nombres      | Código de alumno |
 |--------------------------|------------------|
 | Reyes Valenzuela, Renato German     | u20221b471        |
-| [alumno2]  | [codigo2]        |
+| Ramirez Ortega, Diego Miguel  | u202123548        |
 | [alumno3]  | [codigo3]        |
 | [alumno4]  | [codigo4]        |
 | [alumno5]  | [codigo5]        |
@@ -32,5 +32,5 @@
 |   TB1   |    dd/09/2025   |   Renato German Reyes Valenzuela    |                             |
 |   TB1   |    dd/09/2025   |   Luis Angel Anampa Lavado          |                             |
 |   TB1   |    dd/09/2025   |   Andres Rodriguez                  |                             |
-|   TB1   |    dd/09/2025   |   Diego Ramirez                     |                             |
+|   TB1   |    dd/09/2025   |   Diego Miguel Ramirez Ortega       |                             |
 |   TB1   |    dd/09/2025   |   Johan segura                      |                             |
