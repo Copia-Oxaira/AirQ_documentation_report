@@ -225,6 +225,88 @@ En el mercado actual, varias soluciones buscan monitorear la calidad del aire en
 
 ## 2.2. Entrevistas
 ### 2.2.1. Diseño de entrevistas
+En esta sección definiremos las pareguntas con el objetivo de validar el problema, entender los hábitos de lsa personas respecto a la calidad del aire en sus espacios cerrados y evaluar la propuesta de valor de AirQ.
+
+El perfil de los entrevistados seran las personas que regularmente esten en espacios cerrados
+
+A continuación, se presentaran las preguntas propuestas para las entrevistas:
+
+## Bloque 1: Contexto y Concienciación del Problema (Calidad del Aire)
+
+1. "Cuéntame, ¿qué tan consciente eres de la calidad del aire aquí en Lima? ¿Es un tema del que hablas o escuchas con frecuencia?"
+
+- Objetivo: Medir el nivel de conciencia general sobre el problema.
+
+2. "Cuando piensas en la contaminación del aire, ¿dónde crees que es un problema mayor: en la calle o dentro de tu casa/oficina? ¿Por qué?"
+
+- Objetivo: Entender si perciben el riesgo también en ambientes interiores, que es donde actúa AirQ.
+
+3. "¿Has tomado alguna medida o has cambiado algún hábito en tu día a día por la contaminación? (ej: usar mascarilla, purificadores de aire, ventilar a ciertas horas, comprar plantas, etc.)"
+
+- Objetivo: Descubrir comportamientos existentes y soluciones actuales, aunque sean rudimentarias.
+
+## Bloque 2: Experiencias y Dolores Específicos (El Dolor)
+
+4. "¿Has notado que tú o alguien en tu familia (pareja, hijos, padres) tenga molestias como alergias, picor de ojos, tos seca o problemas para respirar que empeoran dentro de casa o la oficina?"
+
+- Objetivo: Identificar el "dolor" tangible y personal que causa el problema.
+
+5. "Si tuvieras que adivinar, ¿cómo calificarías la calidad del aire dentro de tu hogar? ¿Y en tu lugar de trabajo? ¿Excelente, buena, regular, mala?"
+
+- Objetivo: Establecer una línea base de su percepción subjetiva actual.
+
+6. "Si supieras que el aire en tu casa está contaminado, ¿qué sentirías? (preocupación, ansiedad, ganas de actuar, etc.)"
+
+- Objetivo: Evaluar la intensidad emocional del problema.
+
+## Bloque 3: Soluciones Actuales y Expectativas 
+
+7. "Hoy en día, ¿cómo decides cuándo abrir una ventana para ventilar? ¿O cuándo encender un purificador de aire si tienes uno?"
+
+  - Objetivo: Entender el proceso de decisión actual, que suele ser por intuición o horarios fijos.
+
+8. "¿Qué te gustaría saber EXACTAMENTE sobre el aire que respiras en tu casa que hoy no sabes?" (ej: niveles de polvo, químicos, humedad, etc.)
+
+ - Objetivo: Descubrir las métricas específicas que les importan.
+
+9. "Imagina que tuvieras datos en tiempo real sobre la calidad del aire en tu hogar. ¿Qué te gustaría que hiciera ese sistema? ¿Solo mostrarte los datos? ¿Alertarte? ¿Activar automáticamente un purificador o una ventana?"
+
+- Objetivo: Explorar el deseo de automatización vs. control manual, y validar características de tu producto.
+
+## Bloque 4: Presentación de la Solución (Validar AirQ)
+
+Ahora, le hablamos un poco de la propuesta: 
+"Estamos desarrollando un sistema llamado AirQ. Es un dispositivo que mide la calidad del aire en tiempo real dentro del lugar en donde estes y te envía alertas a tu teléfono con recomendaciones (ej: 'alta concentración de polvo, es mejor cerrar la ventana'). Basado en lo que hemos hablado, ¿qué opinas?"
+
+(Objetivo: Obtener una primera reacción general).
+
+10. "¿Una solución como esta resolvería alguna de las preocupaciones que mencionaste antes?"
+
+- Objetivo: Conectar directamente tu solución con el "dolor" que ellos expresaron.
+
+11. "¿Qué información sería la MÁS importante para ti que mostrara este dispositivo?" (Puedes proponer: CO2, humedad, temperatura, etc.)
+
+- Objetivo: Priorizar las métricas que debe medir tu dispositivo.
+
+12. "¿Cómo te imaginarías usando este sistema en tu día a día?"
+
+- Objetivo: Entender la integración en su rutina y la usabilidad esperada.
+
+## Bloque 5: Valoración y Cierre
+
+13. "¿Qué obstáculo verías para usar algo así? (ej: precio, instalación complicada, desconfianza en los datos)"
+
+- Objetivo: Identificar objeciones principales para poder abordarlas.
+
+14. "Para terminar, si un sistema como este existiera y confiaras en él, ¿qué valor le asignarías? ¿Estarías dispuesto a pagar una suscripción por los datos y alertas, o preferirías una compra única del dispositivo?"
+
+- Objetivo: Explorar el modelo de negocio potencial, sin presionar.
+
+15. "¿Hay algo más sobre tu experiencia con la calidad del aire que no hayamos cubierto y que sea importante para ti?"
+
+- Objetivo: Dar espacio para que compartan algo inesperado.
+
+
 ### 2.2.2. Registro de entrevistas
 ### 2.2.3. Analisis de entrevistas
 
