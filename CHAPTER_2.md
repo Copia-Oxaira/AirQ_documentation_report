@@ -223,6 +223,12 @@ En el mercado actual, varias soluciones buscan monitorear la calidad del aire en
 
 ### 2.1.2 Estrategias y tacticas frente a competidores
 
+Para posicionarse de manera sólida frente a la competencia, AirQ ha diseñado una serie de estrategias y tácticas que buscan aprovechar las debilidades de los competidores y responder de forma innovadora a las oportunidades del mercado.
+
+Mientras IQAir y AirVisual se centran en soluciones costosas y de difícil acceso para instituciones educativas de Latinoamérica, AirQ se enfocará en ofrecer hardware accesible y plataformas fáciles de usar. Frente a Plume Labs, que se concentra en usuarios individuales, AirQ planteará un enfoque institucional y colectivo, brindando información accionable para comunidades enteras (colegios y oficinas). En comparación con BreezoMeter, que solo ofrece datos vía API, AirQ proporcionará un ecosistema completo (hardware + software) diseñado específicamente para los contextos locales.
+
+De esta forma, AirQ se diferenciará al ser una solución accesible, educativa y corporativa, con alertas inmediatas y protocolos de respuesta, algo que hoy no está siendo atendido por los grandes competidores.
+
 ## 2.2. Entrevistas
 ### 2.2.1. Diseño de entrevistas
 En esta sección definiremos las pareguntas con el objetivo de validar el problema, entender los hábitos de lsa personas respecto a la calidad del aire en sus espacios cerrados y evaluar la propuesta de valor de AirQ.
@@ -390,4 +396,5 @@ En esta sección se presentan los Empathy Mapping, esta herramienta nos ayudará
 
 5. **Ambientes Saludables:**
 Espacios en los que la calidad del aire está regulada y monitoreada constantemente para cumplir con los estándares de salud, lo que incluye niveles seguros de CO₂, humedad, y partículas en el aire.
+
 
