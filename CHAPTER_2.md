@@ -24,19 +24,19 @@ En el mercado actual, varias soluciones buscan monitorear la calidad del aire en
       <th colspan="2">Competidores</th>
       <th>
         AirQ<br>
-        <img src="assets/airq.png" alt="airq" />
+        <img src="img/airq.png" width="200" alt="airq" />
       </th>
       <th>
         Awair<br>
-        <img src="assets/awair.png" alt="awair" />
+        <img src="img/awair.png" width="200" alt="awair" />
       </th>
       <th>
         Oizom<br>
-        <img src="assets/oizom.png" alt="oizom" />
+        <img src="img/oizom.png" width="200" alt="oizom"  />
       </th>
       <th>
         Kaiterra<br>
-        <img src="assets/kaiterra.png" alt="kaiterra" />
+        <img src="img/kaiterra.png" width="200" alt="kaiterra"  />
       </th>
     </tr>
   </thead>
@@ -396,5 +396,6 @@ En esta sección se presentan los Empathy Mapping, esta herramienta nos ayudará
 
 5. **Ambientes Saludables:**
 Espacios en los que la calidad del aire está regulada y monitoreada constantemente para cumplir con los estándares de salud, lo que incluye niveles seguros de CO₂, humedad, y partículas en el aire.
+
 
 
