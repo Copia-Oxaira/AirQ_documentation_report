@@ -446,7 +446,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
   </td>
 </tr>
 <tr>
-  <td>E1-US01</td>
+  <td>E1-US001</td>
   <td>Registro de usuario</td>
   <td>
     <strong>Como</strong> nuevo usuario,<br>
@@ -466,7 +466,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
   <td>1</td>
 </tr>
 <tr>
-  <td>E1-US02</td>
+  <td>E1-US002</td>
   <td>Inicio de sesión</td>
   <td>
     <strong>Como</strong> usuario registrado,<br>
@@ -486,7 +486,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
   <td>1</td>
 </tr>
 <tr>
-  <td>E1-US03</td>
+  <td>E1-US003</td>
   <td>Gestión de perfil de usuario</td>
   <td>
     <strong>Como</strong> usuario autenticado,<br>
@@ -504,9 +504,164 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
     <strong>Entonces</strong> la nueva información se muestra correctamente en el perfil.
   </td>
   <td>1</td>
+<tr>
+  <td colspan="5" style="padding: 15px;">
+    <strong>Epic 3: Facturación y Suscripciones</strong>
+  </td>
 </tr>
+
+<tr>
+  <td>E3-US013</td>
+  <td>Pasarela de pago</td>
+  <td>
+    <strong>Como</strong> usuario,<br>
+    <strong>Quiero</strong> realizar mis pagos a través de una pasarela segura,<br>
+    <strong>Para</strong> completar mis compras o suscripciones de manera confiable.
+  </td>
+  <td>
+    <strong>Escenario 1: Acceso a pasarela</strong><br>
+    <strong>Dado</strong> que el usuario selecciona un plan o producto,<br>
+    <strong>Cuando</strong> elija “Pagar”,<br>
+    <strong>Entonces</strong> será redirigido a la pasarela de pago integrada.<br><br>
+    <strong>Escenario 2: Confirmación de pago</strong><br>
+    <strong>Dado</strong> que el usuario ingresa sus datos correctamente,<br>
+    <strong>Cuando</strong> confirme la transacción,<br>
+    <strong>Entonces</strong> recibirá un comprobante de pago válido.<br><br>
+  </td>
+  <td>3</td>
+</tr>
+
+<tr>
+  <td>E3-US014</td>
+  <td>Lista de suscripciones</td>
+  <td>
+    <strong>Como</strong> usuario,<br>
+    <strong>Quiero</strong> visualizar una lista de mis suscripciones,<br>
+    <strong>Para</strong> conocer el estado de cada plan o servicio adquirido.
+  </td>
+  <td>
+    <strong>Escenario 1: Acceso a suscripciones</strong><br>
+    <strong>Dado</strong> que el usuario está autenticado,<br>
+    <strong>Cuando</strong> acceda a “Mis suscripciones”,<br>
+    <strong>Entonces</strong> verá un listado con los planes contratados.<br><br>
+    <strong>Escenario 2: Estado de suscripción</strong><br>
+    <strong>Dado</strong> que la lista se muestra,<br>
+    <strong>Cuando</strong> el usuario consulte los detalles,<br>
+    <strong>Entonces</strong> podrá visualizar fechas de inicio, vencimiento y estado (activo/inactivo).<br><br>
+  </td>
+  <td>3</td>
+</tr>
+
+<tr>
+  <td>E3-US017</td>
+  <td>Suscripciones activas</td>
+  <td>
+    <strong>Como</strong> usuario,<br>
+    <strong>Quiero</strong> visualizar mis suscripciones activas,<br>
+    <strong>Para</strong> saber qué servicios tengo actualmente en uso.
+  </td>
+  <td>
+    <strong>Escenario 1: Acceso a suscripciones activas</strong><br>
+    <strong>Dado</strong> que el usuario inició sesión,<br>
+    <strong>Cuando</strong> acceda a “Suscripciones activas”,<br>
+    <strong>Entonces</strong> verá únicamente las suscripciones vigentes.<br><br>
+    <strong>Escenario 2: Detalle de suscripción activa</strong><br>
+    <strong>Dado</strong> que el usuario consulta una suscripción activa,<br>
+    <strong>Cuando</strong> la seleccione,<br>
+    <strong>Entonces</strong> visualizará detalles como plan, fecha de inicio y fecha de vencimiento.<br><br>
+  </td>
+  <td>3</td>
+</tr>
+
+<tr>
+  <td>E3-US016</td>
+  <td>Historial de pagos</td>
+  <td>
+    <strong>Como</strong> usuario,<br>
+    <strong>Quiero</strong> visualizar mi historial de pagos,<br>
+    <strong>Para</strong> llevar un control de mis transacciones realizadas en la plataforma.
+  </td>
+  <td>
+    <strong>Escenario 1: Acceso a historial</strong><br>
+    <strong>Dado</strong> que el usuario está autenticado,<br>
+    <strong>Cuando</strong> ingrese a “Historial de pagos”,<br>
+    <strong>Entonces</strong> verá una lista con todas sus transacciones.<br><br>
+    <strong>Escenario 2: Detalle de transacción</strong><br>
+    <strong>Dado</strong> que el usuario consulta una transacción,,<br>
+    <strong>Cuando</strong> seleccione un registro,<br>
+    <strong>Entonces</strong> visualizará la fecha, monto, método de pago y estado de la operación.<br><br>
+  </td>
+  <td>3</td>
+</tr>
+<tr>
+  <td colspan="5" style="padding: 15px;">
+    <strong>Epic 4: Control de Parámetros y Respuesta IoT</strong>
+  </td>
+</tr>
+<tr>
+  <td>E4-US009</td>
+  <td>Edición de parámetros de respuesta</td>
+  <td>
+    <strong>Como</strong> usuario quiero poder editar los parámetros de respuesta del dispositivo IoT en función a lo que detecta, para controlar a qué nivel de contaminante la aplicación realiza la acción correspondiente.
+  </td>
+  <td>
+    <strong>Escenario 1: Acceso y edición exitosa</strong><br>
+    <strong>Dado</strong> que el usuario se encuentra en la vista principal de la aplicación,<br>
+    <strong>Cuando</strong> seleccione "Ajustes" y acceda a "Editar parámetros de respuesta",<br>
+    <strong>Entonces</strong> podrá elegir el nivel de contaminante y guardar los cambios de forma exitosa.<br><br>
+    <strong>Escenario 2: Edición fallida</strong><br>
+    <strong>Dado</strong> que el usuario intenta guardar parámetros inválidos o incompletos,<br>
+    <strong>Cuando</strong> confirme la acción,<br>
+    <strong>Entonces</strong> el sistema muestra un mensaje de error indicando el problema y no se aplican los cambios.
+  </td>
+  <td>4</td>
+</tr>
+
+<tr>
+  <td colspan="5" style="padding: 15px;">
+    <strong>Epic 5: Control de Acceso y Políticas</strong>
+  </td>
+</tr>
+<tr>
+  <td>E5-US015</td>
+  <td>Gestión de roles</td>
+  <td>
+    <strong>Como</strong> administrador, <strong>Quiero</strong> asignar y gestionar roles de usuario, <strong>Para</strong> controlar el acceso y permisos dentro de la aplicación.
+  </td>
+  <td>
+    <strong>Escenario 1: Asignación de roles</strong><br>
+    <strong>Dado</strong> que el administrador gestiona usuarios,<br>
+    <strong>Cuando</strong> edite un perfil,<br>
+    <strong>Entonces</strong> podrá asignar un rol (ej. usuario, administrador, soporte).<br><br>
+    <strong>Escenario 2: Restricción por rol</strong><br>
+    <strong>Dado</strong> que un usuario tiene un rol específico,<br>
+    <strong>Cuando</strong> intente acceder a una función restringida,<br>
+    <strong>Entonces</strong> el sistema validará si tiene permisos suficientes.
+  </td>
+  <td>5</td>
+</tr>
+<tr>
+  <td>E5-US019</td>
+  <td>Restricciones de la aplicación</td>
+  <td>
+    <strong>Como</strong> administrador, <strong>Quiero</strong> configurar restricciones en la aplicación, <strong>Para</strong> controlar el acceso y uso de ciertas funciones según políticas definidas.
+  </td>
+  <td>
+    <strong>Escenario 1: Restricción por rol</strong><br>
+    <strong>Dado</strong> que un usuario intenta acceder a una función,<br>
+    <strong>Cuando</strong> no tenga permisos,<br>
+    <strong>Entonces</strong> el sistema mostrará un mensaje de restricción.<br><br>
+    <strong>Escenario 2: Restricción por suscripción</strong><br>
+    <strong>Dado</strong> que un usuario con plan básico intenta usar una función premium,<br>
+    <strong>Cuando</strong> lo intente,<br>
+    <strong>Entonces</strong> el sistema le notificará que necesita actualizar su plan.
+  </td>
+  <td>5</td>
+</tr>
+
 </tbody>
 </table>
 
 ## 3.2. Impact Mapping
 ## 3.3. Product Backlog
+
