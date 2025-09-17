@@ -47,11 +47,66 @@ AirQ es una propuesta de solución tecnológica orientada a enfrentar los proble
   - Se proyecta un modelo de **implementación modular**, que permita a instituciones y hogares empezar con un número reducido de dispositivos y expandir según la necesidad.  
 
   
-### 1.2.2 Lean UX Process
-#### 1.2.2.1 Lean UX Problem Statements
-#### 1.2.2.2 Lean UX Assumptions
-#### 1.2.2.3 Lean UX Hypothesis Statements
-#### 1.2.2.4 Lean UX Canvas
+### 1.2.2 Lean UX Process  
 
-## 1.3 Segmenteo Objetivo
+#### 1.2.2.1 Lean UX Problem Statements  
+Los principales problemas que justifican la propuesta de AirQ se identifican de la siguiente manera:  
+
+1. **Falta de monitoreo accesible y en tiempo real de la calidad del aire en espacios cerrados.**  
+   - Los equipos actuales son costosos, poco prácticos y no están diseñados para uso cotidiano en hogares, oficinas o instituciones educativas.  
+
+2. **Ausencia de datos confiables que respalden la toma de decisiones sobre salud y confort ambiental.**  
+   - La población y las instituciones carecen de información objetiva y oportuna sobre contaminantes críticos como PM2.5, CO o NO₂.  
+
+3. **Baja conciencia ciudadana sobre los efectos de la contaminación del aire en la salud.**  
+   - Muchas personas desconocen el impacto de la exposición prolongada a contaminantes, lo que retrasa medidas preventivas y genera mayor gasto en salud.  
+
+---
+
+#### 1.2.2.2 Lean UX Assumptions  
+En base al problema identificado, se plantean las siguientes suposiciones:  
+
+- **Usuarios:**  
+  - Los habitantes de Lima y las instituciones están dispuestos a usar un sistema de monitoreo si este es intuitivo, confiable y asequible.  
+
+- **Necesidades:**  
+  - Los usuarios valoran recibir alertas y reportes en tiempo real para poder tomar medidas inmediatas (ej. ventilar un ambiente o activar un purificador).  
+  - Prefieren soluciones tecnológicas simples de implementar y con un mantenimiento mínimo.  
+
+- **Negocio:**  
+  - Existe un mercado potencial en instituciones educativas, de salud y empresas, dado que la salud ambiental se relaciona directamente con productividad y bienestar.  
+  - Los clientes estarán dispuestos a invertir en una solución modular y escalable que reduzca riesgos en salud y costos médicos.  
+
+- **Tecnología:**  
+  - Es posible implementar un sistema IoT de bajo costo y confiable que integre sensores ambientales con transmisión de datos en la nube.  
+  - Los usuarios confían en aplicaciones móviles/web para interactuar con el sistema y tomar decisiones basadas en información.  
+
+---
+
+#### 1.2.2.3 Lean UX Hypothesis Statements  
+A partir de las suposiciones, se formulan hipótesis que guiarán el diseño y validación:  
+
+1. **Si** proporcionamos un dispositivo IoT accesible que mida en tiempo real la calidad del aire,  
+   **entonces** los usuarios podrán identificar y reducir su exposición a contaminantes,  
+   **porque** tendrán información confiable y accionable al alcance de la mano.  
+
+2. **Si** diseñamos una plataforma web/app con alertas claras y reportes visuales,  
+   **entonces** los usuarios tomarán decisiones preventivas de manera más rápida,  
+   **porque** entenderán fácilmente el estado del aire y las recomendaciones.  
+
+3. **Si** ofrecemos un modelo modular y escalable,  
+   **entonces** instituciones y hogares adoptarán progresivamente el sistema,  
+   **porque** podrán ajustarlo a su presupuesto y necesidades específicas.  
+
+4. **Si** generamos conciencia sobre la relación entre calidad del aire y salud,  
+   **entonces** aumentará la disposición de los usuarios a invertir en la solución,  
+   **porque** reconocerán el valor en términos de bienestar y ahorro en salud.  
+
+#### 1.2.2.4 Lean UX Canvas – AirQ
+
+
+<img src="./img/LeanUxCanvas.JPG">
+
+
+## 1.3 Segmento Objetivo
 
