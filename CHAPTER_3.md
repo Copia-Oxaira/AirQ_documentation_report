@@ -504,6 +504,71 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
     <strong>Entonces</strong> la nueva información se muestra correctamente en el perfil.
   </td>
   <td>1</td>
+
+
+  <tr>
+  <td colspan="5" style="padding: 15px;">
+    <strong>Epic 2: Soporte y Autoayuda</strong>
+  </td>
+</tr>
+
+<tr>
+  <td>E2-US010</td>
+  <td>Chat con soporte</td>
+  <td>
+    <strong>Como</strong> usuario deseo poder acceder a una ventana de chat con personal de soporte para consultas personalizadas relacionadas con el dispositivo, <strong>para</strong> resolver dudas y solicitar apoyo en caso de averías.
+  </td>
+  <td>
+    <strong>Escenario 1: Acceso al chat exitoso</strong><br>
+    <strong>Dado</strong> que el usuario se encuentra en la pantalla principal,<br>
+    <strong>Cuando</strong> haga clic en el botón “Soporte”,<br>
+    <strong>Entonces</strong> se abrirá la ventana de chat que le permite enviar y recibir mensajes con soporte.<br><br>
+    <strong>Escenario 2: Acceso fallido</strong><br>
+    <strong>Dado</strong> que el servicio de chat no está disponible,<br>
+    <strong>Cuando</strong> el usuario intente abrirlo,<br>
+    <strong>Entonces</strong> el sistema mostrará un mensaje indicando “El chat no está disponible en este momento, inténtelo más tarde”.
+  </td>
+  <td>2</td>
+</tr>
+
+<tr>
+  <td>E2-US011</td>
+  <td>FAQ</td>
+  <td>
+    <strong>Como</strong> usuario quiero acceder a una sección de preguntas frecuentes (FAQ), <strong>para</strong> resolver dudas comunes sin necesidad de contactar soporte.
+  </td>
+  <td>
+    <strong>Escenario 1: Visualización de preguntas frecuentes</strong><br>
+    <strong>Dado</strong> que el usuario accede a la sección de FAQ desde el menú,<br>
+    <strong>Cuando</strong> la página cargue correctamente,<br>
+    <strong>Entonces</strong> se muestran las preguntas y respuestas disponibles.<br><br>
+    <strong>Escenario 2: FAQ no disponible</strong><br>
+    <strong>Dado</strong> que el sistema tiene un problema de carga de contenido,<br>
+    <strong>Cuando</strong> el usuario intente acceder,<br>
+    <strong>Entonces</strong> se mostrará un mensaje de error indicando que “El contenido no está disponible temporalmente”.
+  </td>
+  <td>2</td>
+</tr>
+
+<tr>
+  <td>E2-US012</td>
+  <td>Información de soporte</td>
+  <td>
+    <strong>Como</strong> usuario quiero visualizar la información de contacto del soporte (teléfono, correo, horarios de atención), <strong>para</strong> comunicarme de manera directa si lo necesito.
+  </td>
+  <td>
+    <strong>Escenario 1: Visualización correcta</strong><br>
+    <strong>Dado</strong> que el usuario accede a la sección de soporte,<br>
+    <strong>Cuando</strong> se cargue la información,<br>
+    <strong>Entonces</strong> verá los datos de contacto actualizados de soporte.<br><br>
+    <strong>Escenario 2: Información no disponible</strong><br>
+    <strong>Dado</strong> que el sistema no puede recuperar los datos,<br>
+    <strong>Cuando</strong> el usuario ingrese a soporte,<br>
+    <strong>Entonces</strong> se mostrará un mensaje indicando “La información de soporte no está disponible en este momento”.
+  </td>
+  <td>2</td>
+</tr>
+
 <tr>
   <td colspan="5" style="padding: 15px;">
     <strong>Epic 3: Facturación y Suscripciones</strong>
@@ -530,6 +595,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
   </td>
   <td>3</td>
 </tr>
+
 
 <tr>
   <td>E3-US014</td>
@@ -664,4 +730,5 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
 
 ## 3.2. Impact Mapping
 ## 3.3. Product Backlog
+
 
