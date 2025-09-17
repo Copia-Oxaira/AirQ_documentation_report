@@ -110,3 +110,14 @@ A partir de las suposiciones, se formulan hipótesis que guiarán el diseño y v
 
 ## 1.3 Segmento Objetivo
 
+Para el desarrollo de AirQ se han identificado dos segmentos objetivos principales que orientarán la validación del problema y de la propuesta de valor:
+
+### **1. Familias urbanas preocupadas por la salud en el hogar**
+- **Perfil:** Viven en ciudades con altos niveles de contaminación (ejemplo: Lima Metropolitana). Tienen hijos pequeños, adultos mayores o familiares con problemas respiratorios (asma, alergias, bronquitis).  
+- **Necesidades:** Garantizar un ambiente seguro y saludable dentro del hogar. Obtener información clara sobre la calidad del aire.  
+- **Motivación:** Prevenir enfermedades, proteger a los miembros más vulnerables y mejorar la calidad de vida en el hogar.  
+
+### **2. Profesionales y trabajadores en oficinas / espacios compartidos**
+- **Perfil:** Pasan la mayor parte del día en oficinas cerradas, coworkings o espacios con poca ventilación. Se preocupan por su bienestar y productividad laboral.  
+- **Necesidades:** Monitorear la calidad del aire para evitar fatiga, problemas respiratorios o bajo rendimiento.  
+- **Motivación:** Mantener un ambiente de trabajo saludable que favorezca el desempeño, la concentración y la productividad.  
