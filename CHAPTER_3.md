@@ -96,6 +96,121 @@ Entonces la nueva información se muestra correctamente en el perfil. </span>
 </table>
 <br>
 
+<!-- US005 - Edición de parámetros de respuesta -->
+<table> 
+    <thead> 
+    <th><b>Title</b><br><span style="font-weight: 200">Control manual de respuesta</span></th> 
+    <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th> <th><b>Estimate</b><br><span style="font-weight: 200">5 pts</span></th> 
+    <th><b>Story ID</b><br><span style="font-weight: 200">US005</span></th> 
+    </thead> 
+    <tr> 
+    <td colspan="4"><b>User Story:</b><br> 
+    <span>Como usuario de AirQ, quiero activar manualmente medidas de respuesta (p. ej., encender purificador o activar ventilación) desde la app/web, para reducir mi exposición a contaminantes cuando lo necesite.</span> 
+    </td> 
+    </tr>
+    <tr> 
+    <td colspan="4"> 
+        <b>Acceptance Criteria:</b><br> 
+        <span>- Escenario 1: Visualización de acciones disponibles<br> 
+        <b>Dado</b> que estoy autenticado y hay un dispositivo asociado al ambiente,<br> <b>Cuando</b> ingreso al panel “Acciones”,<br> 
+        <b>Entonces</b> visualizo las acciones manuales disponibles según las capacidades del dispositivo.</span>
+    <br><br> 
+        <span>- Escenario 2: Ejecución exitosa de acción<br> 
+        <b>Dado</b> que el dispositivo está en línea y el purificador está apagado,<br> <b>Cuando</b> toco “Encender purificador”,<br> 
+        <b>Entonces</b> el estado cambia a “Encendido” y veo la confirmación “Purificador encendido”.</span>
+    <br><br> 
+        <span>- Escenario 3: Registro en historial<br> <b>Dado</b> que ejecuté una acción manual,<br> <b>Cuando</b> consulto el historial del ambiente,<br> <b>Entonces</b> encuentro un evento con acción, usuario, timestamp y resultado.</span><br><br> 
+        <span>- Escenario 4: Error por dispositivo no disponible<br> 
+        <b>Dado</b> que el dispositivo está fuera de línea,<br> 
+        <b>Cuando</b> intento “Activar ventilación”,<br> 
+        <b>Entonces</b> veo “No se pudo ejecutar la acción. Dispositivo sin conexión.” y no se altera el estado.</span> 
+    </td> 
+    </tr> 
+</table> <br>
+
+<table> 
+    <thead>
+    <th><b>Title</b><br><span style="font-weight: 200">Control automático de respuesta</span></th> 
+    <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th> <th><b>Estimate</b><br><span style="font-weight: 200">8 pts</span></th> <th><b>Story ID</b><br><span style="font-weight: 200">US006</span></th>
+    </thead> 
+    <tr>
+    <td colspan="4"><b>User Story:</b><br> <span>Como usuario de AirQ, quiero que se ejecuten acciones automáticas cuando un contaminante supere su umbral, para mitigar riesgos sin intervención constante.</span> 
+    </td>
+    </tr>
+    <tr> 
+        <td colspan="4"> 
+            <b>Acceptance Criteria:</b><br> 
+            <span>- Escenario 1: Disparo por cruce de umbral<br> 
+            <b>Dado</b> que el umbral de PM2.5 está configurado en 35 µg/m³ y la regla es “Encender purificador”,<br> 
+            <b>Cuando</b> la medición de PM2.5 alcanza 45 µg/m³,<br> 
+            <b>Entonces</b> el sistema enciende el purificador, envía notificación “Automático: purificador encendido por PM2.5=45” y registra el evento.</span>
+            <br><br> 
+            <span>- Escenario 2: Desactivar automatización<br> 
+            <b>Dado</b> que la automatización de PM2.5 está habilitada,<br> 
+            <b>Cuando</b> la desactivo desde “Reglas automáticas”,<br> 
+            <b>Entonces</b> ante un nuevo cruce de umbral no se ejecuta acción ni se envía notificación y se registra “Regla deshabilitada”.</span>
+            <br><br> 
+            <span>- Escenario 3: Ajuste de umbral<br> 
+            <b>Dado</b> que el umbral actual de PM2.5 es 35 µg/m³,<br> 
+            <b>Cuando</b> lo actualizo a 25 µg/m³ y guardo,<br>
+             <b>Entonces</b> el nuevo umbral efectivo es 25 µg/m³ y el cambio queda registrado con usuario y timestamp.</span>
+             <br><br>
+             <span>- Escenario 4: Falla al ejecutar acción automática<br> 
+             <b>Dado</b> que la regla está activa pero el dispositivo está fuera de línea,<br> 
+             <b>Cuando</b> PM2.5 supera el umbral,<br> 
+             <b>Entonces</b> no se ejecuta la acción, recibo “Fallo en acción automática (dispositivo sin conexión)” y se registra el error.</span> 
+        </td>
+    </tr> 
+</table>
+
+ <br> 
+ 
+ <table> 
+    <thead> 
+        <th><b>Title</b><br><span style="font-weight: 200">Reportes periódicos de resultados</span></th> 
+        <th><b>Priority</b><br><span style="font-weight: 200">Media</span></th> <th><b>Estimate</b><br><span style="font-weight: 200">5 pts</span></th> <th><b>Story ID</b><br><span style="font-weight: 200">US007</span></th> 
+    </thead> 
+    <tr> 
+    <td colspan="4">
+    <b>User Story:</b><br> <span>Como usuario de AirQ, quiero recibir reportes con una frecuencia (diaria/semanal/mensual) que incluyan métricas y tendencias, para tomar decisiones informadas sobre salud y confort.</span>
+    </td> 
+    </tr>
+    <tr>
+        <td colspan="4"> 
+        <b>Acceptance Criteria:</b><br> 
+        <span>- Escenario 1: Configurar frecuencia<br> 
+        <b>Dado</b> que estoy en la sección “Reportes”,<br> 
+        <b>Cuando</b> selecciono “Semanal” y guardo,<br> 
+        <b>Entonces</b> la preferencia queda almacenada y se muestra la próxima fecha programada.</span>
+        <br><br> 
+        <span>- Escenario 2: Generación y contenido mínimo<br> 
+        <b>Dado</b> que existen datos suficientes del periodo,<br> 
+        <b>Cuando</b> se genera el reporte semanal,<br>
+        <b>Entonces</b> incluye promedio, máximo, mínimo por contaminante, gráficos de tendencia y recomendaciones si se superaron umbrales.</span>
+        <br><br> 
+        <span>- Escenario 3: Distribución y descarga<br> 
+        <b>Dado</b> que la frecuencia es “Semanal” y hoy es la fecha de envío,<br> 
+        <b>Cuando</b> el reporte se publica,<br> 
+        <b>Entonces</b> lo recibo por correo y queda disponible en la app con opción de descarga en PDF y Excel.</span>
+        <br><br> 
+        <span>- Escenario 4: Datos insuficientes<br> 
+        <b>Dado</b> que hay menos de 10 mediciones en el periodo,<br> 
+        <b>Cuando</b> se genera el reporte,<br> 
+        <b>Entonces</b> se muestra “Datos insuficientes para análisis” y no se calculan métricas agregadas.</span> 
+        </td> 
+        </tr> 
+ </table> 
+
+ <br> 
+ 
+ <table> 
+    <thead> 
+    <th><b>Title</b><br><span style="font-weight: 200">Notificaciones de calidad del aire</span></th> 
+    <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th> <th><b>Estimate</b><br><span style="font-weight: 200">5 pts</span></th> <th><b>Story ID</b><br><span style="font-weight: 200">US008</span></th> 
+    </thead> 
+    <tr> 
+    <td colspan="4"><b>User Story:</b><br> <span>Como usuario de AirQ, quiero recibir notificaciones inmediatas cuando un contaminante cruce o regrese bajo su umbral, para actuar a tiempo y proteger mi salud.</span> </td> </tr> <tr> <td colspan="4"> <b>Acceptance Criteria:</b><br> <span>- Escenario 1: Alerta por cruce de umbral<br> <b>Dado</b> que el umbral de PM2.5 es 35 µg/m³ y tengo notificaciones activas,<br> <b>Cuando</b> la medición llega a 42 µg/m³ en dos lecturas consecutivas,<br> <b>Entonces</b> recibo una notificación con título “PM2.5 en nivel alto” y recomendación de acción, y queda registrado el evento.</span><br><br> <span>- Escenario 2: Retorno a nivel seguro<br> <b>Dado</b> que recibí una alerta por PM2.5 alto,<br> <b>Cuando</b> el valor se mantiene por debajo del umbral durante 10 minutos,<br> <b>Entonces</b> recibo la notificación “PM2.5 volvió a nivel seguro” y se registra la normalización.</span><br><br> <span>- Escenario 3: Preferencias por tipo de contaminante<br> <b>Dado</b> que desactivé notificaciones para CO,<br> <b>Cuando</b> CO supera su umbral,<br> <b>Entonces</b> no recibo notificación y el evento se marca en historial como “silenciado por preferencia”.</span><br><br> <span>- Escenario 4: Antispam (debounce)<br> <b>Dado</b> que recibí una alerta por PM2.5 en los últimos 5 minutos,<br> <b>Cuando</b> el valor vuelve a oscilar cruzando el umbral en ese periodo,<br> <b>Entonces</b> no se envía una alerta duplicada y se agrupan los eventos bajo un mismo registro con contador.</span> </td> </tr> </table> <br>
+
 <!-- US009 - Edición de parámetros de respuesta -->
 <table>
   <thead>
@@ -729,6 +844,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
 </table>
 
 ## 3.2. Impact Mapping
+
 ## 3.3. Product Backlog
 
 
