@@ -384,6 +384,9 @@ En esta sección se presentan los Empathy Mapping, esta herramienta nos ayudará
 <img src="img/Empathy-map2.png">
 
 ## 2.4. Big Picture EventStorming
+
+<img src="img/EventStorming.JPG">
+
 ## 2.5. Ubiquitous Language
 
 1. **Calidad del Aire:** El nivel de contaminantes o compuestos como CO₂, humedad, partículas en suspensión, y otros elementos que afectan la salud y el bienestar de los usuarios en espacios cerrados o exteriores.
