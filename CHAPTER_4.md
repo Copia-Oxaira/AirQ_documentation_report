@@ -541,16 +541,16 @@ Implementación de persistencia y servicios externos:
 
 #### 4.2.6.5. Bounded Context Software Architecture Component Level Diagrams.
 
-<img src="img/BoundedContextNotification_ArchitectureComponentLevelDiagrams.jpg">
+<img src="img/BoundedContextNotification_ArchitectureComponentLevelDiagrams.png">
 
 #### 4.2.6.6. Bounded Context Software Architecture Code Level Diagrams.
 #### 4.2.6.6.1. Domain Layer Class Diagram
 
-<img src="img/BoundedContextNotification_LayerClassDiagram.jpg">
+<img src="img/BoundedContextNotification_LayerClassDiagram.png">
 
 #### 4.2.6.6.2. Database Design Diagram
 
-<img src="img/BoundedContextNotification_Database Design Diagram.jpg">
+<img src="img/BoundedContextNotification_DatabaseDesignDiagram.png">
 
 ### 4.2.7. Bounded Context: <Bounded Context Support>
 #### 4.2.7.1. Domain Layer.
@@ -635,5 +635,6 @@ El **Infrastructure Layer** se encarga de la persistencia de datos y la integrac
 #### 4.2.7.6.2. Bounded Context Database Design Diagram.
 
 <img src="img/BC7_DatabaseDiagram.JPG">
+
 
 
