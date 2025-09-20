@@ -572,311 +572,308 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
 </table>
 <br>
 
-
 <table>
-<colgroup>
-<col style="width: 11%" />
-<col style="width: 15%" />
-<col style="width: 21%" />
-<col style="width: 39%" />
-<col style="width: 11%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td>Epic / Story ID</td>
-<td>Título</td>
-<td>Descripción</td>
-<td>Criterios de Aceptación</td>
-<td>Relación Epic ID</td>
-</tr>
-<!-- Fila de la Epic ocupando las 5 columnas -->
-<tr>
-  <td colspan="5" style="padding: 15px; ">
-    <strong>Epic 1: Autenticación y Gestión de Usuarios</strong>
-  </td>
-</tr>
-<tr>
-  <td>E1-HU001</td>
-  <td>Registro de usuario</td>
-  <td>
-    <strong>Como</strong> nuevo usuario,<br>
-    <strong>Quiero</strong> registrarme con mis datos personales y correo electrónico<br>
-    <strong>Para</strong> poder crear una cuenta y acceder a la plataforma
-  </td>
-  <td>
-    <strong>Escenario 1: Registro exitoso</strong><br>
-    <strong>Dado</strong> que el usuario quiere unirse a la plataforma,<br>
-    <strong>Cuando</strong> complete el formulario con datos válidos,<br>
-    <strong>Entonces</strong> se crea su cuenta y recibe un correo de confirmación.<br><br>
-    <strong>Escenario 2: Registro fallido</strong><br>
-    <strong>Dado</strong> que el usuario ingresa datos inválidos,<br>
-    <strong>Cuando</strong> intente registrarse,<br>
-    <strong>Entonces</strong> el sistema muestra mensajes de error claros.
-  </td>
-  <td>1</td>
-</tr>
-<tr>
-  <td>E1-HU002</td>
-  <td>Inicio de sesión</td>
-  <td>
-    <strong>Como</strong> usuario registrado,<br>
-    <strong>Quiero</strong> iniciar sesión con mi correo y contraseña,<br>
-    <strong>Para</strong> acceder a mi cuenta de forma segura
-  </td>
-  <td>
-    <strong>Escenario 1: Inicio exitoso</strong><br>
-    <strong>Dado</strong> que el usuario tiene credenciales correctas,<br>
-    <strong>Cuando</strong> las ingrese y presione “Iniciar sesión”,<br>
-    <strong>Entonces</strong> accede a su perfil y dashboard.<br><br>
-    <strong>Escenario 2: Inicio fallido</strong><br>
-    <strong>Dado</strong> que el usuario ingresa credenciales incorrectas,<br>
-    <strong>Cuando</strong> intente iniciar sesión,<br>
-    <strong>Entonces</strong> recibe un mensaje de error que indica “usuario o contraseña inválida”.
-  </td>
-  <td>1</td>
-</tr>
-<tr>
-  <td>E1-HU003</td>
-  <td>Gestión de perfil de usuario</td>
-  <td>
-    <strong>Como</strong> usuario autenticado,<br>
-    <strong>Quiero</strong> ver y editar mi información de perfil,<br>
-    <strong>Para</strong> mantener mis datos actualizados
-  </td>
-  <td>
-    <strong>Escenario 1: Visualización de perfil</strong><br>
-    <strong>Dado</strong> que el usuario ha iniciado sesión,<br>
-    <strong>Cuando</strong> acceda a “Mi perfil”,<br>
-    <strong>Entonces</strong> verá su información registrada.<br><br>
-    <strong>Escenario 2: Edición de perfil</strong><br>
-    <strong>Dado</strong> que el usuario desea actualizar sus datos,<br>
-    <strong>Cuando</strong> haga clic en “Editar” y guarde cambios,<br>
-    <strong>Entonces</strong> la nueva información se muestra correctamente en el perfil.
-  </td>
-  <td>1</td>
+  <thead>
+    <tr>
+      <th> Epic / Story ID</th>
+      <th> Título</th>
+      <th> Descripción</th>
+      <th> Criterios de Aceptación</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="4">EPIC-1: Autenticación</td>
+    </tr>
+    <tr>
+      <td>E1-HU001</td>
+      <td>Registro de usuario</td>
+      <td> Como nuevo usuario, quiero registrarme con mis datos personales y correo electrónico para poder crear una cuenta y acceder a la plataforma.</td>
+      <td>- Escenario 1: Registro exitoso. Dado que el usuario quiere unirse a la plataforma, Cuando complete el formulario con datos válidos, Entonces se crea su cuenta y recibe un correo de confirmación.<br><br>- Escenario 2: Registro fallido. Dado que el usuario ingresa datos inválidos, Cuando intente registrarse, Entonces el sistema muestra mensajes de error claros. </td>
+    </tr>
+    <tr>
+      <td>E1-HU002</td>
+      <td>Inicio de sesión</td>
+      <td> Como usuario registrado, quiero iniciar sesión con mi correo y contraseña, para acceder a mi cuenta de forma segura.</td>
+      <td>- Escenario 1: Inicio exitoso. Dado que el usuario tiene credenciales correctas, Cuando las ingrese y presione “Iniciar sesión”, Entonces accede a su perfil y dashboard.<br><br>- Escenario 2: Inicio fallido. Dado que el usuario ingresa credenciales incorrectas, Cuando intente iniciar sesión, Entonces recibe un mensaje de error que indica “usuario o contraseña inválida”. </td>
+    </tr>
+    <tr>
+      <td colspan="4">EPIC-2: Monitoreo y Respuesta de Calidad de Aire</td>
+    </tr>
+    <tr>
+      <td>E2-HU004</td>
+      <td>Recepción de información de Sensores</td>
+      <td>Como usuario, quiero que la aplicación reciba en tiempo real la información de los sensores de calidad del aire, para visualizar el estado de mi ambiente.</td>
+      <td>- Escenario 1: Recepción de datos en tiempo real. Dado que el sensor está encendido y vinculado a un ambiente, Cuando el sensor envía lecturas periódicas de calidad de aire, Entonces la aplicación recibe los datos y los muestra en el dashboard sin retrasos perceptibles.<br><br>- Escenario 2: Visualización en el dashboard. Dado que existen lecturas recibidas de un sensor, Cuando el usuario accede al dashboard, Entonces visualiza los valores actualizados de calidad de aire (ej. CO₂, PM2.5, humedad, temperatura).<br><br>- Escenario 3: Manejo de pérdida de conexión. Dado que el sensor pierde conexión, Cuando el dashboard intenta actualizar la información, Entonces muestra un estado “Sin conexión” y mantiene la última lectura recibida.<br><br>- Escenario 4: Registro histórico de lecturas. Dado que el sensor envía lecturas periódicas, Cuando el usuario consulta el historial del ambiente, Entonces encuentra un registro de las mediciones con timestamp y valores reportados.</td>
+    </tr>
+    <tr>
+      <td>E2-HU007</td>
+      <td>Reportes periódicos de resultados</td>
+      <td>Como usuario, quiero recibir reportes periódicos de los resultados de la calidad del aire en mis ambientes, para analizar tendencias y tomar decisiones informadas.</td>
+      <td><b>Escenario 1:</b> Configurar frecuencia
+    Dado que estoy en la sección “Reportes”,
+    Cuando selecciono “Semanal” y guardo,
+    Entonces la preferencia queda almacenada y se muestra la próxima fecha programada.
+    <b>Escenario 2:</b> Generación y contenido mínimo
+    Dado que existen datos suficientes del periodo,
+    Cuando se genera el reporte semanal,
+    Entonces incluye promedio, máximo, mínimo por contaminante, gráficos de tendencia y recomendaciones si se superaron umbrales.
+    <b>Escenario 3:</b> Distribución y descarga
+    Dado que la frecuencia es “Semanal” y hoy es la fecha de envío,
+    Cuando el reporte se publica,
+    Entonces lo recibo por correo y queda disponible en la app con opción de descarga en PDF y Excel.
+    <b>Escenario 4:</b> Datos insuficientes
+    Dado que hay menos de 10 mediciones en el periodo,
+    Cuando se genera el reporte,
+    Entonces se muestra “Datos insuficientes para análisis” y no se calculan métricas agregadas.</td>
+    </tr>
+    <tr>
+      <td>E2-HU008</td>
+      <td>Notificaciones de calidad del aire</td>
+      <td>Como usuario de AirQ, quiero recibir notificaciones inmediatas cuando un contaminante cruce o regrese bajo su umbral, para actuar a tiempo y proteger mi salud.</td>
+      <td><b>Escenario 1:</b> Alerta por cruce de umbral
+    Dado que el umbral de PM2.5 es 35 µg/m³ y tengo notificaciones activas,
+    Cuando la medición llega a 42 µg/m³ en dos lecturas consecutivas,
+    Entonces recibo una notificación con título “PM2.5 en nivel alto” y recomendación de acción, y queda registrado el evento.<br><br>
+    <b>Escenario 2:</b> Retorno a nivel seguro
+    Dado que recibí una alerta por PM2.5 alto,
+    Cuando el valor se mantiene por debajo del umbral durante 10 minutos,
+    Entonces recibo la notificación “PM2.5 volvió a nivel seguro” y se registra la normalización.
+    <b>Escenario 3:</b> Preferencias por tipo de contaminante
+    Dado que desactivé notificaciones para CO,
+    Cuando CO supera su umbral,
+    Entonces no recibo notificación y el evento se marca en historial como “silenciado por preferencia”.
+    <b>Escenario 4:</b> Antispam (debounce)
+    Dado que recibí una alerta por PM2.5 en los últimos 5 minutos,
+    Cuando el valor vuelve a oscilar cruzando el umbral en ese periodo,
+    Entonces no se envía una alerta duplicada y se agrupan los eventos bajo un mismo registro con contador.</td>
+    </tr>
+    <tr>
+      <td>E2-HU009</td>
+      <td>Edición de parámetros de respuesta</td>
+      <td>Como usuario quiero poder editar los parámetros de respuesta del dispositivo IoT en función a lo que detecta, para controlar a qué nivel de contaminante la aplicación realiza la acción correspondiente.</td>
+      <td><b>Escenario 1:</b> Acceso y edición exitosa
+    Dado que el usuario se encuentra en la vista principal de la aplicación,
+    Cuando seleccione "Ajustes" y acceda a "Editar parámetros de respuesta",
+    Entonces podrá elegir el nivel de contaminante y guardar los cambios de forma exitosa.
+    <b>Escenario 2:</b> Edición fallida
+    Dado que el usuario intenta guardar parámetros inválidos o incompletos,
+    Cuando confirme la acción,
+    Entonces el sistema muestra un mensaje de error indicando el problema y no se aplican los cambios.</td>
+    </tr>
+    <tr>
+      <td colspan="4">EPIC-3: Soporte al Usuario</td>
+    </tr>
+    <tr>
+      <td>E3-HU010</td>
+      <td>Chat con soporte</td>
+      <td>Como usuario deseo poder acceder a una ventana de chat con personal de soporte para consultas personalizadas relacionadas con el dispositivo, para resolver dudas y solicitar apoyo en caso de averías.</td>
+      <td><b>Escenario 1:</b> Acceso al chat exitoso
+Dado que el usuario se encuentra en la pantalla principal,
+Cuando haga clic en el botón “Soporte”,
+Entonces se abrirá la ventana de chat que le permite enviar y recibir mensajes con soporte.
 
-
-  <tr>
-  <td colspan="5" style="padding: 15px;">
-    <strong>Epic 2: Soporte y Autoayuda</strong>
-  </td>
-</tr>
-
-<tr>
-  <td>E2-HU010</td>
-  <td>Chat con soporte</td>
-  <td>
-    <strong>Como</strong> usuario deseo poder acceder a una ventana de chat con personal de soporte para consultas personalizadas relacionadas con el dispositivo, <strong>para</strong> resolver dudas y solicitar apoyo en caso de averías.
-  </td>
-  <td>
-    <strong>Escenario 1: Acceso al chat exitoso</strong><br>
-    <strong>Dado</strong> que el usuario se encuentra en la pantalla principal,<br>
-    <strong>Cuando</strong> haga clic en el botón “Soporte”,<br>
-    <strong>Entonces</strong> se abrirá la ventana de chat que le permite enviar y recibir mensajes con soporte.<br><br>
-    <strong>Escenario 2: Acceso fallido</strong><br>
-    <strong>Dado</strong> que el servicio de chat no está disponible,<br>
-    <strong>Cuando</strong> el usuario intente abrirlo,<br>
-    <strong>Entonces</strong> el sistema mostrará un mensaje indicando “El chat no está disponible en este momento, inténtelo más tarde”.
-  </td>
-  <td>2</td>
-</tr>
-
-<tr>
-  <td>E2-HU011</td>
-  <td>FAQ</td>
-  <td>
-    <strong>Como</strong> usuario quiero acceder a una sección de preguntas frecuentes (FAQ), <strong>para</strong> resolver dudas comunes sin necesidad de contactar soporte.
-  </td>
-  <td>
-    <strong>Escenario 1: Visualización de preguntas frecuentes</strong><br>
-    <strong>Dado</strong> que el usuario accede a la sección de FAQ desde el menú,<br>
-    <strong>Cuando</strong> la página cargue correctamente,<br>
-    <strong>Entonces</strong> se muestran las preguntas y respuestas disponibles.<br><br>
-    <strong>Escenario 2: FAQ no disponible</strong><br>
-    <strong>Dado</strong> que el sistema tiene un problema de carga de contenido,<br>
-    <strong>Cuando</strong> el usuario intente acceder,<br>
-    <strong>Entonces</strong> se mostrará un mensaje de error indicando que “El contenido no está disponible temporalmente”.
-  </td>
-  <td>2</td>
-</tr>
-
-<tr>
-  <td>E2-HU012</td>
-  <td>Información de soporte</td>
-  <td>
-    <strong>Como</strong> usuario quiero visualizar la información de contacto del soporte (teléfono, correo, horarios de atención), <strong>para</strong> comunicarme de manera directa si lo necesito.
-  </td>
-  <td>
-    <strong>Escenario 1: Visualización correcta</strong><br>
-    <strong>Dado</strong> que el usuario accede a la sección de soporte,<br>
-    <strong>Cuando</strong> se cargue la información,<br>
-    <strong>Entonces</strong> verá los datos de contacto actualizados de soporte.<br><br>
-    <strong>Escenario 2: Información no disponible</strong><br>
-    <strong>Dado</strong> que el sistema no puede recuperar los datos,<br>
-    <strong>Cuando</strong> el usuario ingrese a soporte,<br>
-    <strong>Entonces</strong> se mostrará un mensaje indicando “La información de soporte no está disponible en este momento”.
-  </td>
-  <td>2</td>
-</tr>
-
-<tr>
-  <td colspan="5" style="padding: 15px;">
-    <strong>Epic 3: Facturación y Suscripciones</strong>
-  </td>
-</tr>
-
-<tr>
-  <td>E3-HU013</td>
-  <td>Pasarela de pago</td>
-  <td>
-    <strong>Como</strong> usuario,<br>
-    <strong>Quiero</strong> realizar mis pagos a través de una pasarela segura,<br>
-    <strong>Para</strong> completar mis compras o suscripciones de manera confiable.
-  </td>
-  <td>
-    <strong>Escenario 1: Acceso a pasarela</strong><br>
-    <strong>Dado</strong> que el usuario selecciona un plan o producto,<br>
-    <strong>Cuando</strong> elija “Pagar”,<br>
-    <strong>Entonces</strong> será redirigido a la pasarela de pago integrada.<br><br>
-    <strong>Escenario 2: Confirmación de pago</strong><br>
-    <strong>Dado</strong> que el usuario ingresa sus datos correctamente,<br>
-    <strong>Cuando</strong> confirme la transacción,<br>
-    <strong>Entonces</strong> recibirá un comprobante de pago válido.<br><br>
-  </td>
-  <td>3</td>
-</tr>
-
-
-<tr>
-  <td>E3-HU014</td>
-  <td>Lista de suscripciones</td>
-  <td>
-    <strong>Como</strong> usuario,<br>
-    <strong>Quiero</strong> visualizar una lista de mis suscripciones,<br>
-    <strong>Para</strong> conocer el estado de cada plan o servicio adquirido.
-  </td>
-  <td>
-    <strong>Escenario 1: Acceso a suscripciones</strong><br>
-    <strong>Dado</strong> que el usuario está autenticado,<br>
-    <strong>Cuando</strong> acceda a “Mis suscripciones”,<br>
-    <strong>Entonces</strong> verá un listado con los planes contratados.<br><br>
-    <strong>Escenario 2: Estado de suscripción</strong><br>
-    <strong>Dado</strong> que la lista se muestra,<br>
-    <strong>Cuando</strong> el usuario consulte los detalles,<br>
-    <strong>Entonces</strong> podrá visualizar fechas de inicio, vencimiento y estado (activo/inactivo).<br><br>
-  </td>
-  <td>3</td>
-</tr>
-
-<tr>
-  <td>E3-HU017</td>
-  <td>Suscripciones activas</td>
-  <td>
-    <strong>Como</strong> usuario,<br>
-    <strong>Quiero</strong> visualizar mis suscripciones activas,<br>
-    <strong>Para</strong> saber qué servicios tengo actualmente en uso.
-  </td>
-  <td>
-    <strong>Escenario 1: Acceso a suscripciones activas</strong><br>
-    <strong>Dado</strong> que el usuario inició sesión,<br>
-    <strong>Cuando</strong> acceda a “Suscripciones activas”,<br>
-    <strong>Entonces</strong> verá únicamente las suscripciones vigentes.<br><br>
-    <strong>Escenario 2: Detalle de suscripción activa</strong><br>
-    <strong>Dado</strong> que el usuario consulta una suscripción activa,<br>
-    <strong>Cuando</strong> la seleccione,<br>
-    <strong>Entonces</strong> visualizará detalles como plan, fecha de inicio y fecha de vencimiento.<br><br>
-  </td>
-  <td>3</td>
-</tr>
-
-<tr>
-  <td>E3-HU016</td>
-  <td>Historial de pagos</td>
-  <td>
-    <strong>Como</strong> usuario,<br>
-    <strong>Quiero</strong> visualizar mi historial de pagos,<br>
-    <strong>Para</strong> llevar un control de mis transacciones realizadas en la plataforma.
-  </td>
-  <td>
-    <strong>Escenario 1: Acceso a historial</strong><br>
-    <strong>Dado</strong> que el usuario está autenticado,<br>
-    <strong>Cuando</strong> ingrese a “Historial de pagos”,<br>
-    <strong>Entonces</strong> verá una lista con todas sus transacciones.<br><br>
-    <strong>Escenario 2: Detalle de transacción</strong><br>
-    <strong>Dado</strong> que el usuario consulta una transacción,,<br>
-    <strong>Cuando</strong> seleccione un registro,<br>
-    <strong>Entonces</strong> visualizará la fecha, monto, método de pago y estado de la operación.<br><br>
-  </td>
-  <td>3</td>
-</tr>
-<tr>
-  <td colspan="5" style="padding: 15px;">
-    <strong>Epic 4: Control de Parámetros y Respuesta IoT</strong>
-  </td>
-</tr>
-<tr>
-  <td>E4-HU009</td>
-  <td>Edición de parámetros de respuesta</td>
-  <td>
-    <strong>Como</strong> usuario quiero poder editar los parámetros de respuesta del dispositivo IoT en función a lo que detecta, para controlar a qué nivel de contaminante la aplicación realiza la acción correspondiente.
-  </td>
-  <td>
-    <strong>Escenario 1: Acceso y edición exitosa</strong><br>
-    <strong>Dado</strong> que el usuario se encuentra en la vista principal de la aplicación,<br>
-    <strong>Cuando</strong> seleccione "Ajustes" y acceda a "Editar parámetros de respuesta",<br>
-    <strong>Entonces</strong> podrá elegir el nivel de contaminante y guardar los cambios de forma exitosa.<br><br>
-    <strong>Escenario 2: Edición fallida</strong><br>
-    <strong>Dado</strong> que el usuario intenta guardar parámetros inválidos o incompletos,<br>
-    <strong>Cuando</strong> confirme la acción,<br>
-    <strong>Entonces</strong> el sistema muestra un mensaje de error indicando el problema y no se aplican los cambios.
-  </td>
-  <td>4</td>
-</tr>
-
-<tr>
-  <td colspan="5" style="padding: 15px;">
-    <strong>Epic 5: Control de Acceso y Políticas</strong>
-  </td>
-</tr>
-<tr>
-  <td>E5-HU015</td>
-  <td>Gestión de roles</td>
-  <td>
-    <strong>Como</strong> administrador, <strong>Quiero</strong> asignar y gestionar roles de usuario, <strong>Para</strong> controlar el acceso y permisos dentro de la aplicación.
-  </td>
-  <td>
-    <strong>Escenario 1: Asignación de roles</strong><br>
-    <strong>Dado</strong> que el administrador gestiona usuarios,<br>
-    <strong>Cuando</strong> edite un perfil,<br>
-    <strong>Entonces</strong> podrá asignar un rol (ej. usuario, administrador, soporte).<br><br>
-    <strong>Escenario 2: Restricción por rol</strong><br>
-    <strong>Dado</strong> que un usuario tiene un rol específico,<br>
-    <strong>Cuando</strong> intente acceder a una función restringida,<br>
-    <strong>Entonces</strong> el sistema validará si tiene permisos suficientes.
-  </td>
-  <td>5</td>
-</tr>
-<tr>
-  <td>E5-HU019</td>
-  <td>Restricciones de la aplicación</td>
-  <td>
-    <strong>Como</strong> administrador, <strong>Quiero</strong> configurar restricciones en la aplicación, <strong>Para</strong> controlar el acceso y uso de ciertas funciones según políticas definidas.
-  </td>
-  <td>
-    <strong>Escenario 1: Restricción por rol</strong><br>
-    <strong>Dado</strong> que un usuario intenta acceder a una función,<br>
-    <strong>Cuando</strong> no tenga permisos,<br>
-    <strong>Entonces</strong> el sistema mostrará un mensaje de restricción.<br><br>
-    <strong>Escenario 2: Restricción por suscripción</strong><br>
-    <strong>Dado</strong> que un usuario con plan básico intenta usar una función premium,<br>
-    <strong>Cuando</strong> lo intente,<br>
-    <strong>Entonces</strong> el sistema le notificará que necesita actualizar su plan.
-  </td>
-  <td>5</td>
-</tr>
-
-</tbody>
+<b>Escenario 2:</b> Acceso fallido
+Dado que el servicio de chat no está disponible,
+Cuando el usuario intente abrirlo,
+Entonces el sistema mostrará un mensaje indicando “El chat no está disponible en este momento, inténtelo más tarde”.</td>
+    </tr>
+    <tr>
+      <td>E3-HU011</td>
+      <td>FAQ</td>
+      <td>Como usuario quiero acceder a una sección de preguntas frecuentes (FAQ), para resolver dudas comunes sin necesidad de contactar soporte.</td>
+      <td><b>Escenario 1:</b> Visualización de preguntas frecuentes
+Dado que el usuario accede a la sección de FAQ desde el menú,
+Cuando la página cargue correctamente,
+Entonces se muestran las preguntas y respuestas disponibles.<br><br>
+<b>Escenario 2:</b> FAQ no disponible
+Dado que el sistema tiene un problema de carga de contenido,
+Cuando el usuario intente acceder,
+Entonces se mostrará un mensaje de error indicando que “El contenido no está disponible temporalmente”.</td>
+    </tr>
+    <tr>
+      <td>E3-HU012</td>
+      <td>Información de soporte	</td>
+      <td>Como usuario quiero visualizar la información de contacto del soporte (teléfono, correo, horarios de atención), para comunicarme de manera directa si lo necesito.</td>
+      <td><b>Escenario 1:</b> Visualización correcta
+Dado que el usuario accede a la sección de soporte,
+Cuando se cargue la información,
+Entonces verá los datos de contacto actualizados de soporte.<br><br>
+<b>Escenario 2:</b> Información no disponible
+Dado que el sistema no puede recuperar los datos,
+Cuando el usuario ingrese a soporte,
+Entonces se mostrará un mensaje indicando “La información de soporte no está disponible en este momento”.</td>
+    </tr>
+    <tr>
+      <td colspan="4">EPIC-4: Pagos y Suscripciones</td>
+    </tr>
+    <tr>
+      <td>E4-HU013</td>
+      <td>Pasarela de pago</td>
+      <td>Como usuario, Quiero realizar mis pagos a través de una pasarela segura, Para completar mis compras o suscripciones de manera confiable.</td>
+      <td><b>Escenario 1:</b> Acceso a pasarela
+Dado que el usuario selecciona un plan o producto,
+Cuando elija “Pagar”,
+Entonces será redirigido a la pasarela de pago integrada.
+<br><br>
+<b>Escenario 2:</b> Confirmación de pago
+Dado que el usuario ingresa sus datos correctamente,
+Cuando confirme la transacción,
+Entonces recibirá un comprobante de pago válido.</td>
+    </tr>
+    <tr>
+      <td>E4-HU014</td>
+      <td>Lista de suscripciones</td>
+      <td>Como usuario, Quiero visualizar una lista de mis suscripciones, Para conocer el estado de cada plan o servicio adquirido.</td>
+      <td><b>Escenario 1:</b> Acceso a suscripciones
+Dado que el usuario está autenticado,
+Cuando acceda a “Mis suscripciones”,
+Entonces verá un listado con los planes contratados.
+<br><br>
+<b>Escenario 2:</b> Estado de suscripción
+Dado que la lista se muestra,
+Cuando el usuario consulte los detalles,
+Entonces podrá visualizar fechas de inicio, vencimiento y estado (activo/inactivo).</td>
+    </tr>
+    <tr>
+      <td>E4-HU016</td>
+      <td>Historial de pagos</td>
+      <td>Como usuario, Quiero visualizar mi historial de pagos, Para llevar un control de mis transacciones realizadas en la plataforma.</td>
+      <td><b>Escenario 1:</b> Acceso a historial
+Dado que el usuario está autenticado,
+Cuando ingrese a “Historial de pagos”,
+Entonces verá una lista con todas sus transacciones.
+<br><br>
+<b>Escenario 2:</b> Detalle de transacción
+Dado que el usuario consulta una transacción,
+Cuando seleccione un registro,
+Entonces visualizará la fecha, monto, método de pago y estado de la operación.</td>
+    </tr>
+    <tr>
+      <td>E4-HU017</td>
+      <td>Suscripciones activas</td>
+      <td>Como usuario, Quiero visualizar mis suscripciones activas, Para saber qué servicios tengo actualmente en uso.</td>
+      <td><b>Escenario 1:</b> Acceso a suscripciones activas
+Dado que el usuario inició sesión,
+Cuando acceda a “Suscripciones activas”,
+Entonces verá únicamente las suscripciones vigentes.
+<br><br>
+<b>Escenario 2:</b> Detalle de suscripción activa
+Dado que el usuario consulta una suscripción activa,
+Cuando la seleccione,
+Entonces visualizará detalles como plan, fecha de inicio y fecha de vencimiento.</td>
+    </tr>
+    <tr>
+      <td colspan="4">EPIC-5: Administración</td>
+    </tr>
+    <tr>
+      <td>E5-HU003</td>
+      <td>Gestión de perfil de usuario</td>
+      <td>Como usuario autenticado, Quiero ver y editar mi información de perfil, Para mantener mis datos actualizados</td>
+      <td><b>Escenario 1:</b> Visualización de perfil
+Dado que el usuario ha iniciado sesión, 
+Cuando acceda a “Mi perfil”, 
+Entonces verá su información registrada.
+<br><br>
+<b>Escenario 2:</b>Edición de perfil
+Dado que el usuario desea actualizar sus datos, 
+Cuando haga clic en “Editar” y guarde cambios, 
+Entonces la nueva información se muestra correctamente en el perfil.</td>
+    </tr>
+    <tr>
+      <td>E5-HU015</td>
+      <td>Gestión de roles</td>
+      <td>Como administrador, Quiero asignar y gestionar roles de usuario, Para controlar el acceso y permisos dentro de la aplicación.</td>
+      <td><b>Escenario 1:</b> Asignación de roles
+Dado que el administrador gestiona usuarios,
+Cuando edite un perfil,
+Entonces podrá asignar un rol (ej. usuario, administrador, soporte).
+<br><br>
+<b>Escenario 2:</b> Restricción por rol
+Dado que un usuario tiene un rol específico,
+Cuando intente acceder a una función restringida,
+Entonces el sistema validará si tiene permisos suficientes.</td>
+    </tr>
+    <tr>
+      <td>E5-HU018</td>
+      <td>Información de Contacto</td>
+      <td>Como usuario, Quiero visualizar y actualizar mi información de contacto, Para mantener mis datos al día y recibir notificaciones correctas.</td>
+      <td><b>Escenario 1:</b> Visualización de información
+Dado que el usuario está autenticado,
+Cuando acceda a “Información de contacto”,
+Entonces verá su correo, teléfono y dirección registrados.
+<br><br>
+<b>Escenario 2:</b> Edición de información
+Dado que el usuario quiere actualizar un dato,
+Cuando lo modifique y guarde,
+Entonces el sistema mostrará la nueva información correctamente.</td>
+    </tr>
+    <tr>
+      <td colspan="4">EPIC-6: Respuesta y Restricciones</td>
+    </tr>
+    <tr>
+      <td>E6-HU005</td>
+      <td>Control manual de respuesta</td>
+      <td>Como usuario de AirQ, quiero activar manualmente medidas de respuesta (p. ej., encender purificador o activar ventilación) desde la app/web, para reducir mi exposición a contaminantes cuando lo necesite.</td>
+      <td><b>Escenario 1:</b> Visualización de acciones disponibles
+Dado que estoy autenticado y hay un dispositivo asociado al ambiente,
+Cuando ingreso al panel “Acciones”,
+Entonces visualizo las acciones manuales disponibles según las capacidades del dispositivo.</td>
+<br><br>
+<b>Escenario 2:</b> Ejecución exitosa de acción
+Dado que el dispositivo está en línea y el purificador está apagado,
+Cuando toco “Encender purificador”,
+Entonces el estado cambia a “Encendido” y veo la confirmación “Purificador encendido”.
+<b>Escenario 3:</b> Registro en historial
+Dado que ejecuté una acción manual,
+Cuando consulto el historial del ambiente,
+Entonces encuentro un evento con acción, usuario, timestamp y resultado.
+<br><br>
+<b>Escenario 4:</b> Error por dispositivo no disponible
+Dado que el dispositivo está fuera de línea,
+Cuando intento “Activar ventilación”,
+Entonces veo “No se pudo ejecutar la acción. Dispositivo sin conexión.” y no se altera el estado.</td>
+    </tr>
+    <tr>
+      <td>E6-HU006</td>
+      <td>Control automático de respuesta</td>
+      <td>Como usuario de AirQ, quiero que se ejecuten acciones automáticas cuando un contaminante supere su umbral, para mitigar riesgos sin intervención constante.</td>
+      <td><b>Escenario 1:</b> Disparo por cruce de umbral
+Dado que el umbral de PM2.5 está configurado en 35 µg/m³ y la regla es “Encender purificador”,
+Cuando la medición de PM2.5 alcanza 45 µg/m³,
+Entonces el sistema enciende el purificador, envía notificación “Automático: purificador encendido por PM2.5=45” y registra el evento.
+<br><br>
+<b>Escenario 2:</b> Desactivar automatización
+Dado que la automatización de PM2.5 está habilitada,
+Cuando la desactivo desde “Reglas automáticas”,
+Entonces ante un nuevo cruce de umbral no se ejecuta acción ni se envía notificación y se registra “Regla deshabilitada”.<br><br>
+<b>Escenario 3:</b> Ajuste de umbral
+Dado que el umbral actual de PM2.5 es 35 µg/m³,
+Cuando lo actualizo a 25 µg/m³ y guardo,
+Entonces el nuevo umbral efectivo es 25 µg/m³ y el cambio queda registrado con usuario y timestamp.
+<br><br>
+<b>Escenario 4:</b> Falla al ejecutar acción automática
+Dado que la regla está activa pero el dispositivo está fuera de línea,
+Cuando PM2.5 supera el umbral,
+Entonces no se ejecuta la acción, recibo “Fallo en acción automática (dispositivo sin conexión)” y se registra el error.</td>
+    </tr>
+    <tr>
+      <td>E6-HU019</td>
+      <td>Restricciones de la aplicación</td>
+      <td>Como administrador, Quiero configurar restricciones en la aplicación, Para controlar el acceso y uso de ciertas funciones según políticas definidas.</td>
+      <td><b>Escenario 1:</b> Restricción por rol
+Dado que un usuario intenta acceder a una función,
+Cuando no tenga permisos,
+Entonces el sistema mostrará un mensaje de restricción.
+<br><br>
+<b>Escenario 2:</b> Restricción por suscripción
+Dado que un usuario con plan básico intenta usar una función premium,
+Cuando lo intente,
+Entonces el sistema le notificará que necesita actualizar su plan.</td>
+    </tr>
+  </tbody>
 </table>
+
 
 ## 3.2. Impact Mapping
 
