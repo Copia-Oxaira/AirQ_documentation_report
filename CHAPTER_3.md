@@ -845,6 +845,14 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
 
 ## 3.2. Impact Mapping
 
+**Segmento 1:**
+
+<img src= "img/Impact_map_1.png">
+
+**Segmento 2:**
+
+<img src= "img/Impact_map_2.png">
+
 ## 3.3. Product Backlog
 
 | Orden | User Story / Technical Story Id | Título                             | Descripción                                                                                                                                  | Story Points |
@@ -868,6 +876,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
 | 17    | E3-US016                        | Detalle de transacción             | Como usuario, quiero ver fecha, monto, método de pago y estado de cada transacción al revisar mi historial.                                  | 2            |
 | 18    | E2-US010                        | Acceso fallido al chat             | Como usuario, quiero ver un mensaje claro si el chat de soporte no está disponible.                                                          | 1            |
 | 19    | E4-US009                        | Edición fallida de parámetros      | Como usuario, quiero recibir errores claros si ingreso parámetros inválidos al editar los valores del IoT.                                   | 2            |
+
 
 
 
