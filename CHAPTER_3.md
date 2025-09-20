@@ -137,32 +137,30 @@ Entonces la nueva información se muestra correctamente en el perfil. </span>
 
 <table> 
     <thead> 
-    <th><b>Title</b><br><span style="font-weight: 200">Control manual de respuesta</span></th> 
-    <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th> <th><b>Estimate</b><br><span style="font-weight: 200">5 pts</span></th> 
-    <th><b>Story ID</b><br><span style="font-weight: 200">HU005</span></th> 
+      <th><b>Title</b><br><span style="font-weight: 200">Control manual de respuesta</span></th> 
+      <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th> <th><b>Estimate</b><br><span style="font-weight: 200">5 pts</span></th> 
+      <th><b>Story ID</b><br><span style="font-weight: 200">HU005</span></th> 
     </thead> 
     <tr> 
-    <td colspan="4"><b>User Story:</b><br> 
-    <span>Como usuario de AirQ, quiero activar manualmente medidas de respuesta (p. ej., encender purificador o activar ventilación) desde la app/web, para reducir mi exposición a contaminantes cuando lo necesite.</span> 
-    </td> 
+      <td colspan="4"><b>User Story:</b><br> 
+      <span>Como usuario de AirQ, quiero activar manualmente medidas de respuesta (p. ej., encender purificador o activar ventilación) desde la app/web, para reducir mi exposición a contaminantes cuando lo necesite.</span> 
+      </td> 
     </tr>
     <tr> 
-    <td colspan="4"> 
-        <b>Acceptance Criteria:</b><br> 
-        <span>- Escenario 1: Visualización de acciones disponibles<br> 
-        <b>Dado</b> que estoy autenticado y hay un dispositivo asociado al ambiente,<br> <b>Cuando</b> ingreso al panel “Acciones”,<br> 
-        <b>Entonces</b> visualizo las acciones manuales disponibles según las capacidades del dispositivo.</span>
-    <br><br> 
-        <span>- Escenario 2: Ejecución exitosa de acción<br> 
-        <b>Dado</b> que el dispositivo está en línea y el purificador está apagado,<br> <b>Cuando</b> toco “Encender purificador”,<br> 
-        <b>Entonces</b> el estado cambia a “Encendido” y veo la confirmación “Purificador encendido”.</span>
-    <br><br> 
-        <span>- Escenario 3: Registro en historial<br> <b>Dado</b> que ejecuté una acción manual,<br> <b>Cuando</b> consulto el historial del ambiente,<br> <b>Entonces</b> encuentro un evento con acción, usuario, timestamp y resultado.</span><br><br> 
-        <span>- Escenario 4: Error por dispositivo no disponible<br> 
-        <b>Dado</b> que el dispositivo está fuera de línea,<br> 
-        <b>Cuando</b> intento “Activar ventilación”,<br> 
-        <b>Entonces</b> veo “No se pudo ejecutar la acción. Dispositivo sin conexión.” y no se altera el estado.</span> 
-    </td> 
+      <td colspan="4"> 
+          <b>Acceptance Criteria:</b><br> 
+          Escenario 1: Visualización de acciones disponibles<br> 
+          <b>Dado</b> que estoy autenticado y hay un dispositivo asociado al ambiente,<br> <b>Cuando</b> ingreso al panel “Acciones”,<br> 
+          <b>Entonces</b> visualizo las acciones manuales disponibles según las capacidades del dispositivo.<br><br> 
+          Escenario 2: Ejecución exitosa de acción<br> 
+          <b>Dado</b> que el dispositivo está en línea y el purificador está apagado,<br> <b>Cuando</b> toco “Encender purificador”,<br> 
+          <b>Entonces</b> el estado cambia a “Encendido” y veo la confirmación “Purificador encendido”.<br><br> 
+          Escenario 3: Registro en historial<br> <b>Dado</b> que ejecuté una acción manual,<br> <b>Cuando</b> consulto el historial del ambiente,<br> <b>Entonces</b> encuentro un evento con acción, usuario, timestamp y resultado.</span><br><br> 
+          Escenario 4: Error por dispositivo no disponible<br> 
+          <b>Dado</b> que el dispositivo está fuera de línea,<br> 
+          <b>Cuando</b> intento “Activar ventilación”,<br> 
+          <b>Entonces</b> veo “No se pudo ejecutar la acción. Dispositivo sin conexión.” y no se altera el estado.
+      </td> 
     </tr> 
 </table> <br>
 
