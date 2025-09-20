@@ -107,13 +107,81 @@ Después de identificar nuestros bounded contexts a través del EventStorming, p
 
 ### 4.2.1. Bounded Context: <Bounded Context IAM>
 #### 4.2.1.1. Domain Layer.
-#### 4.2.1.2. Interface Layer.
-#### 4.2.1.3. Application Layer.
-#### 4.2.1.4. Infrastructure Layer.
+
+* **Entidades principales**
+
+  * `User`: representa a un usuario autenticado.
+  * `Role`: define los permisos y accesos.
+  * `Permission`: reglas específicas de autorización.
+  * `AuthToken`: credenciales temporales (JWT o similar).
+
+* **Servicios de dominio**
+
+  * `AuthenticationService`: lógica de login/registro.
+  * `AuthorizationService`: validación de permisos y roles.
+
+* **Value Objects**
+
+  * `Email`, `PasswordHash`.
+
+---
+
+#### 4.2.1.2. Interface Layer
+
+* **Controladores REST**
+
+  * `AuthController` → `/auth/register`, `/auth/login`
+  * `RoleController` → `/roles`
+
+* **DTOs**
+
+  * `RegisterRequest`, `LoginRequest`, `AuthResponse`, `RoleDTO`.
+
+---
+
+#### 4.2.1.3. Application Layer
+
+* **Casos de uso**
+
+  * `RegisterUserCommand`
+  * `LoginUserCommand`
+  * `AssignRoleCommand`
+
+* **Puertos (interfaces)**
+
+  * `UserRepositoryPort`
+  * `TokenProviderPort`
+
+---
+
+#### 4.2.1.4. Infrastructure Layer
+
+* **Adaptadores**
+
+  * `JpaUserRepository`
+  * `JwtProvider`
+  * `BCryptPasswordEncoder`
+
+* **Persistencia**
+
+  * Tabla `users`
+  * Tabla `roles`
+  * Tabla `permissions`
+  * Tabla intermedia `user_roles`
+
+
 #### 4.2.1.5. Bounded Context Software Architecture Component Level Diagrams.
+
+<img src="img/BC1_Component.JPG">
+
 #### 4.2.1.6. Bounded Context Software Architecture Code Level Diagrams.
 #### 4.2.1.6.1. Bounded Context Domain Layer Class Diagrams.
+
+<img src="img/BC1_ClassDiagram.JPG">
+
 #### 4.2.1.6.2. Bounded Context Database Design Diagram.
+
+<img src="img/BC1_DatabaseDiagram.JPG">
 
 ### 4.2.2. Bounded Context: <Bounded Context Subscription>
 #### 4.2.2.1. Domain Layer.
@@ -288,33 +356,225 @@ Después de identificar nuestros bounded contexts a través del EventStorming, p
 
 ### 4.2.5. Bounded Context: <Bounded Context Content>
 #### 4.2.5.1. Domain Layer.
+- **Entidades principales:**
+  - `ContentRestriction`: define políticas y reglas sobre qué contenido puede ser accedido según rol, suscripción o condiciones del sistema.
+  - `ContentResource`: representa un recurso o material disponible (ej. guía, documento, módulo).
+  - `Policy`: conjunto de reglas aplicables sobre los contenidos.
+
+- **Agregados:**
+  - `ContentPolicyAggregate`: agrupa restricciones y reglas que determinan la visibilidad de materiales.
+  
+- **Servicios de dominio:**
+  - `ContentAccessService`: determina si un usuario puede acceder a un recurso en base a suscripción, rol y restricciones.
+  - `RestrictionValidationService`: valida políticas aplicadas a usuarios.
+
+- **Eventos de dominio:**
+  - `RestrictionApplied`
+  - `RestrictionUpdated`
+  - `ContentAccessDenied`
+
 #### 4.2.5.2. Interface Layer.
+
+- **REST API Endpoints:**
+  - `GET /content/resources/{id}` → obtener recurso si el usuario tiene permisos.
+  - `POST /content/restrictions` → crear una nueva restricción.
+  - `PUT /content/restrictions/{id}` → modificar restricción.
+  - `GET /content/restrictions` → listar restricciones aplicadas.
+
+- **DTOs (Data Transfer Objects):**
+  - `ContentResourceDTO { id, title, type, accessLevel }`
+  - `RestrictionDTO { id, type, condition, value }`
+  - `PolicyDTO { id, restrictions[] }`
+
+- **Adaptadores:**
+  - REST Controller → traduce requests HTTP en comandos.
+  - DTO Mapper → transforma entidades ↔ DTOs.
+
 #### 4.2.5.3. Application Layer.
+
+- **Casos de uso:**
+  - `ApplyRestrictionCommand`
+  - `UpdateRestrictionCommand`
+  - `GetContentResourceQuery`
+  - `ListRestrictionsQuery`
+
+- **Servicios de aplicación:**
+  - `ContentRestrictionAppService`: orquesta la lógica de aplicación de restricciones.
+  - `ContentAccessAppService`: consulta y valida acceso a materiales.
+
+- **Manejadores de comandos/eventos:**
+  - `ApplyRestrictionHandler`
+  - `UpdateRestrictionHandler`
+  - `ContentAccessDeniedHandler`
+
 #### 4.2.5.4. Infrastructure Layer.
+
+- **Persistencia:**
+  - Repositorios:  
+    - `ContentResourceRepository` (ej. tablas `content_resources`)  
+    - `RestrictionRepository` (ej. tablas `restrictions`)  
+    - `PolicyRepository` (ej. tablas `policies`)  
+
+- **Integraciones:**
+  - Conexión con **IAM BC** para validar roles y permisos.
+  - Conexión con **Subscription BC** para validar estado de la suscripción activa.
+  
+- **Proveedores externos:**
+  - Base de datos relacional (PostgreSQL / MySQL).
+  - Cache (Redis) para validar accesos rápidos.
+
 #### 4.2.5.5. Bounded Context Software Architecture Component Level Diagrams.
+
+<img src="img/BC5_ComponentDiagram.JPG">
+
 #### 4.2.5.6. Bounded Context Software Architecture Code Level Diagrams.
 #### 4.2.5.6.1. Bounded Context Domain Layer Class Diagrams.
+
+<img src="img/BC5_ClassDiagram.JPG">
+
 #### 4.2.5.6.2. Bounded Context Database Design Diagram.
+
+<img src="img/BC5_DatabaseDiagram.JPG">
 
 ### 4.2.6. Bounded Context: <Bounded Context Notification>
 #### 4.2.6.1. Domain Layer.
+- **Aggregates / Entities**:
+  - **Notification**: representa una notificación individual enviada al usuario (app push, email, alerta).
+  - **NotificationChannel**: enumera y gestiona los canales disponibles (APP, EMAIL, SMS).
+  - **NotificationTemplate**: define plantillas reutilizables para notificaciones.
+  - **AlertRule**: define condiciones para generar alertas (ej. contaminante > umbral).
+- **Domain Services**:
+  - **NotificationService**: aplica lógica de envío según canal y preferencia del usuario.
+  - **AlertEvaluatorService**: evalúa eventos recibidos (ej. datos de sensores) para generar notificaciones.
+
 #### 4.2.6.2. Interface Layer.
+- **Controllers / Endpoints**:
+  - `NotificationController`  
+    - `POST /notifications/send` (envía notificación manual)  
+    - `GET /notifications/user/{id}` (consulta notificaciones de un usuario)
+  - `AlertController`  
+    - `POST /alerts/evaluate` (evalúa evento para notificación)
+- **DTOs / Resources**:
+  - `NotificationDTO`, `AlertDTO`, `ChannelDTO`
+
 #### 4.2.6.3. Application Layer.
+- **Commands / Queries**:
+  - `SendNotificationCommand`
+  - `ListUserNotificationsQuery`
+  - `EvaluateAlertCommand`
+- **App Services**:
+  - `NotificationAppService`: orquesta envío, consulta y almacenamiento de notificaciones.
+  - `AlertAppService`: ejecuta lógica de alertas en base a reglas.
+
 #### 4.2.6.4. Infrastructure Layer.
+- **Repositories**:
+  - `NotificationRepository`
+  - `TemplateRepository`
+  - `AlertRuleRepository`
+- **Adapters / Integrations**:
+  - `EmailAdapter` (SMTP, SendGrid, etc.)
+  - `PushAdapter` (Firebase Cloud Messaging, OneSignal)
+  - `MessageBrokerAdapter` (para orquestación entre microservicios)
+- **Database**:
+  - Postgres para persistencia de notificaciones, reglas y plantillas.
+  - Redis opcional para colas de envío rápido.
+
 #### 4.2.6.5. Bounded Context Software Architecture Component Level Diagrams.
+
+<img src="img/BC6_ComponentDiagram.JPG">
+
 #### 4.2.6.6. Bounded Context Software Architecture Code Level Diagrams.
 #### 4.2.6.6.1. Bounded Context Domain Layer Class Diagrams.
+
+<img src="img/BC6_ClassDiagram.JPG">
+
 #### 4.2.6.6.2. Bounded Context Database Design Diagram.
 
+<img src="img/BC6_DatabaseDiagram.JPG">
 
-### 4.2.X. Bounded Context: <Bounded Context Support>
-#### 4.2.X.1. Domain Layer.
-#### 4.2.X.2. Interface Layer.
-#### 4.2.X.3. Application Layer.
-#### 4.2.X.4. Infrastructure Layer.
-#### 4.2.X.5. Bounded Context Software Architecture Component Level Diagrams.
-#### 4.2.X.6. Bounded Context Software Architecture Code Level Diagrams.
-#### 4.2.X.6.1. Bounded Context Domain Layer Class Diagrams.
-#### 4.2.X.6.2. Bounded Context Database Design Diagram.
+
+### 4.2.7. Bounded Context: <Bounded Context Support>
+#### 4.2.7.1. Domain Layer.
+
+El **Domain Layer** define las entidades, objetos de valor y servicios de dominio que representan el conocimiento central del contexto de soporte.
+
+## Clases principales
+
+- **SupportRequest**
+  - Representa una solicitud de soporte en el chat.
+  - Atributos: `id`, `userId`, `message`, `timestamp`, `status`.
+
+- **FAQ**
+  - Representa una pregunta frecuente y su respuesta.
+  - Atributos: `id`, `question`, `answer`, `category`.
+
+- **SupportContact**
+  - Representa la información de contacto del equipo de soporte.
+  - Atributos: `id`, `phone`, `email`, `hours`.
+
+- **SupportService**
+  - Servicio de dominio que gestiona las solicitudes de soporte, FAQs y datos de contacto.
+  - Métodos: `createSupportRequest`, `getFAQs`, `getSupportContacts`.
+
+
+#### 4.2.7.2. Interface Layer.
+
+El **Interface Layer** se encarga de exponer los endpoints de interacción entre los usuarios y el sistema de soporte.
+
+## Elementos principales
+
+- **SupportController**
+  - Proporciona endpoints REST o GraphQL.
+  - Métodos: `startChat(userId, message)`, `getFAQs()`, `getContactInfo()`.
+
+#### 4.2.7.3. Application Layer.
+
+El **Application Layer** contiene la lógica de casos de uso del sistema de soporte.
+
+## Servicios principales
+
+- **ChatService**
+  - Maneja la comunicación en tiempo real entre usuario y soporte.
+  - Métodos: `sendMessage(userId, message)`, `receiveMessage(supportId, message)`.
+
+- **FAQService**
+  - Gestiona las consultas sobre preguntas frecuentes.
+  - Métodos: `listFAQs()`, `searchFAQ(query)`.
+
+- **ContactInfoService**
+  - Expone la información de contacto del soporte.
+  - Métodos: `getSupportContacts()`.
+
+
+#### 4.2.7.4. Infrastructure Layer.
+
+El **Infrastructure Layer** se encarga de la persistencia de datos y la integración con otros sistemas de soporte.
+
+## Repositorios principales
+
+- **SupportRepository**
+  - Persiste las solicitudes de soporte.
+  - Métodos: `saveRequest(SupportRequest)`, `findByUserId(userId)`.
+
+- **FAQRepository**
+  - Persiste y recupera preguntas frecuentes.
+  - Métodos: `findAll()`, `findByCategory(category)`.
+
+- **ContactRepository**
+  - Persiste y recupera datos de contacto.
+  - Métodos: `findAll()`.
+
+#### 4.2.7.5. Bounded Context Software Architecture Component Level Diagrams.
+
+<img src="img/BC7_ComponentDiagram.JPG">
+
+#### 4.2.7.6. Bounded Context Software Architecture Code Level Diagrams.
+#### 4.2.7.6.1. Bounded Context Domain Layer Class Diagrams.
+
+<img src="img/BC7_ClassDiagram.JPG">
+
+#### 4.2.7.6.2. Bounded Context Database Design Diagram.
+
+<img src="img/BC7_DatabaseDiagram.JPG">
 
 
