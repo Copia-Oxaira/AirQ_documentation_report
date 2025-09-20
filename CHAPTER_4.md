@@ -109,7 +109,68 @@ Después de identificar nuestros bounded contexts a través del EventStorming, p
 
 ## 4.2. Tactical-Level Domain-Driven Design
 
-### 4.2.X. Bounded Context: <Bounded Context Name>
+### 4.2.1. Bounded Context: <Bounded Context IAM>
+#### 4.2.1.1. Domain Layer.
+#### 4.2.1.2. Interface Layer.
+#### 4.2.1.3. Application Layer.
+#### 4.2.1.4. Infrastructure Layer.
+#### 4.2.1.5. Bounded Context Software Architecture Component Level Diagrams.
+#### 4.2.1.6. Bounded Context Software Architecture Code Level Diagrams.
+#### 4.2.1.6.1. Bounded Context Domain Layer Class Diagrams.
+#### 4.2.1.6.2. Bounded Context Database Design Diagram.
+
+### 4.2.2. Bounded Context: <Bounded Context Subscription>
+#### 4.2.2.1. Domain Layer.
+#### 4.2.2.2. Interface Layer.
+#### 4.2.2.3. Application Layer.
+#### 4.2.2.4. Infrastructure Layer.
+#### 4.2.2.5. Bounded Context Software Architecture Component Level Diagrams.
+#### 4.2.2.6. Bounded Context Software Architecture Code Level Diagrams.
+#### 4.2.2.6.1. Bounded Context Domain Layer Class Diagrams.
+#### 4.2.2.6.2. Bounded Context Database Design Diagram.
+
+### 4.2.3. Bounded Context: <Bounded Context Payment>
+#### 4.2.3.1. Domain Layer.
+#### 4.2.3.2. Interface Layer.
+#### 4.2.3.3. Application Layer.
+#### 4.2.3.4. Infrastructure Layer.
+#### 4.2.3.5. Bounded Context Software Architecture Component Level Diagrams.
+#### 4.2.3.6. Bounded Context Software Architecture Code Level Diagrams.
+#### 4.2.3.6.1. Bounded Context Domain Layer Class Diagrams.
+#### 4.2.3.6.2. Bounded Context Database Design Diagram.
+
+### 4.2.4. Bounded Context: <Bounded Context User Profile>
+#### 4.2.4.1. Domain Layer.
+#### 4.2.4.2. Interface Layer.
+#### 4.2.4.3. Application Layer.
+#### 4.2.4.4. Infrastructure Layer.
+#### 4.2.4.5. Bounded Context Software Architecture Component Level Diagrams.
+#### 4.2.4.6. Bounded Context Software Architecture Code Level Diagrams.
+#### 4.2.4.6.1. Bounded Context Domain Layer Class Diagrams.
+#### 4.2.4.6.2. Bounded Context Database Design Diagram.
+
+### 4.2.5. Bounded Context: <Bounded Context Content>
+#### 4.2.5.1. Domain Layer.
+#### 4.2.5.2. Interface Layer.
+#### 4.2.5.3. Application Layer.
+#### 4.2.5.4. Infrastructure Layer.
+#### 4.2.5.5. Bounded Context Software Architecture Component Level Diagrams.
+#### 4.2.5.6. Bounded Context Software Architecture Code Level Diagrams.
+#### 4.2.5.6.1. Bounded Context Domain Layer Class Diagrams.
+#### 4.2.5.6.2. Bounded Context Database Design Diagram.
+
+### 4.2.6. Bounded Context: <Bounded Context Notification>
+#### 4.2.6.1. Domain Layer.
+#### 4.2.6.2. Interface Layer.
+#### 4.2.6.3. Application Layer.
+#### 4.2.6.4. Infrastructure Layer.
+#### 4.2.6.5. Bounded Context Software Architecture Component Level Diagrams.
+#### 4.2.6.6. Bounded Context Software Architecture Code Level Diagrams.
+#### 4.2.6.6.1. Bounded Context Domain Layer Class Diagrams.
+#### 4.2.6.6.2. Bounded Context Database Design Diagram.
+
+
+### 4.2.X. Bounded Context: <Bounded Context Support>
 #### 4.2.X.1. Domain Layer.
 #### 4.2.X.2. Interface Layer.
 #### 4.2.X.3. Application Layer.
