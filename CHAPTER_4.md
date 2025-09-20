@@ -306,6 +306,121 @@ Después de identificar nuestros bounded contexts a través del EventStorming, p
 #### 4.2.6.6.1. Bounded Context Domain Layer Class Diagrams.
 #### 4.2.6.6.2. Bounded Context Database Design Diagram.
 
+### 4.2.6. Bounded Context: <Bounded Context Notification>
+
+En este contexto, **AirQ** define los elementos fundamentales para la gestión de **notificaciones y comunicación** dentro del producto.
+
+Este Bounded Context se encarga de:
+* Entregar información relevante a los usuarios.
+* Enviar alertas internas (*in-app*) y externas (*correo electrónico*).
+* Garantizar que los usuarios reciban recordatorios y avisos oportunos relacionados con la **calidad del aire** y otros eventos importantes.
+
+Este contexto está directamente relacionado con la **experiencia del usuario**, ya que asegura la difusión de mensajes críticos como alertas ambientales, recordatorios de suscripción y actualizaciones de estado.
+
+---
+
+#### 4.2.6.1. Domain Layer.
+
+La capa de dominio encapsula las reglas de negocio relacionadas con notificaciones:
+
+* **Notification** : entidad que representa una notificación, con atributos:
+
+  * `notificationId`
+  * `userId`
+  * `message`
+  * `type`
+  * `status`
+  * `createdAt`
+
+* **NotificationId**: objeto de valor que encapsula el identificador único de la notificación.
+
+* **NotificationType**: enumeración → `IN_APP`, `EMAIL`, `ALERT`.
+
+* **NotificationStatus**: enumeración → `PENDING`, `SENT`, `READ`.
+
+* **AlertRule** : entidad que define condiciones para generar notificaciones automáticas (ejemplo: *cuando la calidad del aire supere cierto umbral*).
+
+* **NotificationAggregate**: agregado raíz que asegura consistencia en la creación y actualización de notificaciones.
+
+* **NotificationFactory**: fábrica que crea instancias válidas de `Notification`.
+
+* **INotificationRepository**: interfaz para persistencia y consulta de notificaciones.
+
+* **INotificationDomainService**: servicio de dominio que encapsula lógica transversal (ej. programación de recordatorios, validación de duplicados).
+
+---
+
+#### 4.2.6.2. Interface Layer.
+
+Capa que expone la funcionalidad al exterior:
+
+* **NotificationController**: controlador REST para:
+
+  * Crear notificaciones.
+  * Listar notificaciones de un usuario.
+  * Marcar como leídas.
+
+* **CommunicationController**: controlador REST para envío de correos y recordatorios externos.
+
+**DTOs principales:**
+
+* `CreateNotificationRequest` → datos para crear una notificación.
+* `SendEmailRequest` → destinatario, asunto y cuerpo del correo.
+* `NotificationResponse` → datos devueltos al cliente con la info de la notificación.
+
+---
+
+#### 4.2.6.3. Application Layer.
+
+Coordina los casos de uso del dominio:
+
+**Commands:**
+
+* `CreateNotificationCommand` → crear una notificación (*in-app* o alerta).
+* `SendEmailCommand` → enviar un correo.
+* `MarkNotificationAsReadCommand` → actualizar estado a *READ*.
+
+**Handlers:**
+
+* `CreateNotificationHandler` → crea y persiste notificaciones.
+* `SendEmailHandler` → orquesta el envío de correos.
+* `MarkNotificationAsReadHandler` → actualiza estado de notificaciones.
+
+**Events:**
+
+* `NotificationCreatedEvent`
+* `NotificationSentEvent`
+* `NotificationReadEvent`
+
+**Event Handler:**
+
+* `NotificationEventHandler` → escucha eventos y dispara acciones (ej. alertas automáticas cuando la calidad del aire es crítica).
+
+---
+
+#### 4.2.6.4. Infrastructure Layer.
+
+Implementación de persistencia y servicios externos:
+
+* **NotificationRepositoryPostgres** → implementación de `INotificationRepository` en PostgreSQL.
+* **EmailSenderSMTP** → servicio para envío de correos electrónicos (SMTP, SendGrid, Mailgun).
+* **InAppNotificationService** → entrega notificaciones internas mediante WebSockets o Firebase.
+* **SchedulerService** → programación de recordatorios periódicos (ej. alertas diarias de calidad del aire).
+
+---
+
+#### 4.2.6.5. Bounded Context Software Architecture Component Level Diagrams.
+
+<img src="img/BoundedContextNotification_ArchitectureComponentLevelDiagrams.jpg">
+
+#### 4.2.5.6. Bounded Context Software Architecture Code Level Diagrams.
+#### 4.2.X.6.1. Domain Layer Class Diagram
+
+<img src="img/BoundedContextNotification_LayerClassDiagram.jpg">
+
+#### 4.2.X.6.2. Database Design Diagram
+
+<img src="img/BoundedContextNotification_Database Design Diagram.jpg">
 
 ### 4.2.X. Bounded Context: <Bounded Context Support>
 #### 4.2.X.1. Domain Layer.
