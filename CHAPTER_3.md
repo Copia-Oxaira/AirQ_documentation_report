@@ -816,7 +816,7 @@ Entonces el sistema mostrará la nueva información correctamente.</td>
       <td><b>Escenario 1:</b> Visualización de acciones disponibles
 Dado que estoy autenticado y hay un dispositivo asociado al ambiente,
 Cuando ingreso al panel “Acciones”,
-Entonces visualizo las acciones manuales disponibles según las capacidades del dispositivo.</td>
+Entonces visualizo las acciones manuales disponibles según las capacidades del dispositivo.
 <br><br>
 <b>Escenario 2:</b> Ejecución exitosa de acción
 Dado que el dispositivo está en línea y el purificador está apagado,
