@@ -92,11 +92,20 @@ Después de identificar nuestros bounded contexts a través del EventStorming, p
 ### 4.1.3. Software Architecture.
 #### 4.1.3.1. Software Architecture System Landscape Diagram.
 
-
+<img src="img/landscapeDiagram.JPG">
 
 #### 4.1.3.2. Software Architecture Context Level Diagrams.
+
+<img src="img/ContextDiagram.JPG">
+
 #### 4.1.3.2. Software Architecture Container Level Diagrams.
+
+<img src="img/ContainerDiagram.JPG">
+
 #### 4.1.3.3. Software Architecture Deployment Diagrams.
+
+<img src="img/DeploymentDiagram.JPG">
+
 
 ## 4.2. Tactical-Level Domain-Driven Design
 
