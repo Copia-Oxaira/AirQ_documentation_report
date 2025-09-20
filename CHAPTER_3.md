@@ -96,7 +96,6 @@ Entonces la nueva información se muestra correctamente en el perfil. </span>
 </table>
 <br>
 
-<!-- US009 - Edición de parámetros de respuesta -->
 <table>
   <thead>
     <th><b>Title</b><br><span style="font-weight: 200">Edición de parámetros de respuesta</span></th>
@@ -125,7 +124,6 @@ Entonces la nueva información se muestra correctamente en el perfil. </span>
 </table>
 <br>
 
-<!-- US010 - Chat con soporte -->
 <table>
   <thead>
     <th><b>Title</b><br><span style="font-weight: 200">Chat con soporte</span></th>
@@ -154,7 +152,6 @@ Entonces la nueva información se muestra correctamente en el perfil. </span>
 </table>
 <br>
 
-<!-- US011 - FAQ -->
 <table>
   <thead>
     <th><b>Title</b><br><span style="font-weight: 200">FAQ</span></th>
@@ -183,7 +180,6 @@ Entonces la nueva información se muestra correctamente en el perfil. </span>
 </table>
 <br>
 
-<!-- US012 - Información de soporte -->
 <table>
   <thead>
     <th><b>Title</b><br><span style="font-weight: 200">Información de soporte</span></th>
