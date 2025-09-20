@@ -847,4 +847,28 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
 
 ## 3.3. Product Backlog
 
+| Orden | User Story / Technical Story Id | Título                             | Descripción                                                                                                                                  | Story Points |
+| ----- | ------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| 1     | E1-US001                        | Registro de usuario                | Como nuevo usuario, quiero registrarme con mis datos personales y correo electrónico para crear una cuenta y acceder a la plataforma.        | 5            |
+| 2     | E1-US002                        | Inicio de sesión                   | Como usuario registrado, quiero iniciar sesión con mi correo y contraseña, para acceder a mi cuenta de forma segura.                         | 3            |
+| 3     | E1-US003                        | Gestión de perfil de usuario       | Como usuario autenticado, quiero ver y editar mi información de perfil, para mantener mis datos actualizados.                                | 3            |
+| 4     | E3-US013                        | Pasarela de pago                   | Como usuario, quiero realizar pagos a través de una pasarela segura, para completar mis compras o suscripciones de manera confiable.         | 8            |
+| 5     | E3-US017                        | Suscripciones activas              | Como usuario, quiero visualizar mis suscripciones activas, para saber qué servicios tengo actualmente en uso.                                | 3            |
+| 6     | E3-US014                        | Lista de suscripciones             | Como usuario, quiero visualizar una lista de mis suscripciones, para conocer el estado de cada plan o servicio adquirido.                    | 3            |
+| 7     | E3-US016                        | Historial de pagos                 | Como usuario, quiero visualizar mi historial de pagos, para llevar un control de mis transacciones realizadas en la plataforma.              | 5            |
+| 8     | E5-US015                        | Gestión de roles                   | Como administrador, quiero asignar y gestionar roles de usuario, para controlar el acceso y permisos dentro de la aplicación.                | 5            |
+| 9     | E5-US019                        | Restricciones de la aplicación     | Como administrador, quiero configurar restricciones en la aplicación, para controlar el acceso y uso de funciones según políticas definidas. | 5            |
+| 10    | E4-US009                        | Edición de parámetros de respuesta | Como usuario quiero editar los parámetros del dispositivo IoT para controlar a qué nivel de contaminante se activa una respuesta.            | 8            |
+| 11    | E2-US010                        | Chat con soporte                   | Como usuario, deseo acceder a una ventana de chat con soporte para consultas personalizadas y solicitar apoyo en caso de averías.            | 5            |
+| 12    | E2-US012                        | Información de soporte             | Como usuario, quiero ver la información de contacto del soporte (teléfono, correo, horarios), para comunicarme si lo necesito.               | 2            |
+| 13    | E2-US011                        | FAQ                                | Como usuario, quiero acceder a una sección de preguntas frecuentes (FAQ), para resolver dudas comunes sin contactar soporte.                 | 3            |
+| 14    | E5-US019                        | Restricciones por suscripción      | Como usuario con plan básico, quiero saber si intento acceder a funciones premium, para saber si necesito actualizar mi plan.                | 2            |
+| 15    | E5-US019                        | Restricción por rol                | Como usuario, quiero recibir un mensaje si intento usar funciones para las que no tengo permiso por mi rol.                                  | 2            |
+| 16    | E3-US013                        | Confirmación de pago               | Como usuario, quiero recibir un comprobante válido después de completar una transacción de pago.                                             | 2            |
+| 17    | E3-US016                        | Detalle de transacción             | Como usuario, quiero ver fecha, monto, método de pago y estado de cada transacción al revisar mi historial.                                  | 2            |
+| 18    | E2-US010                        | Acceso fallido al chat             | Como usuario, quiero ver un mensaje claro si el chat de soporte no está disponible.                                                          | 1            |
+| 19    | E4-US009                        | Edición fallida de parámetros      | Como usuario, quiero recibir errores claros si ingreso parámetros inválidos al editar los valores del IoT.                                   | 2            |
+
+
+
 
