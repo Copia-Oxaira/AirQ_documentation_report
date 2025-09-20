@@ -91,19 +91,15 @@ Después de identificar nuestros bounded contexts a través del EventStorming, p
 
 ### 4.1.3. Software Architecture.
 #### 4.1.3.1. Software Architecture System Landscape Diagram.
-
 <img src="img/landscapeDiagram.JPG">
 
 #### 4.1.3.2. Software Architecture Context Level Diagrams.
-
 <img src="img/ContextDiagram.JPG">
 
 #### 4.1.3.2. Software Architecture Container Level Diagrams.
-
 <img src="img/ContainerDiagram.JPG">
 
 #### 4.1.3.3. Software Architecture Deployment Diagrams.
-
 <img src="img/DeploymentDiagram.JPG">
 
 
@@ -121,23 +117,164 @@ Después de identificar nuestros bounded contexts a través del EventStorming, p
 
 ### 4.2.2. Bounded Context: <Bounded Context Subscription>
 #### 4.2.2.1. Domain Layer.
+
+### 4.2.2. Bounded Context: Subscription Management
+#### 4.2.2.1. Domain Layer.
+**Propósito:** Gestionar el ciclo de vida de las suscripciones (crear, activar, renovar, suspender, cancelar) y exponer el estado/plan vigente para habilitar o restringir funcionalidades.
+
+**Aggregates / Entidades**
+- **Subscription**: `id`, `userId`, `planId`, `status` (PENDING|ACTIVE|SUSPENDED|CANCELLED|EXPIRED), `startAt`, `endAt`, `renewalPolicy` (AUTO|MANUAL), `lastPaymentId`.
+- **Plan**: `planId`, `name`, `price` (Money), `currency`, `billingCycle` (MONTHLY|YEARLY), `features[]`, `limits{ key:value }`.
+- **FeatureFlag** (opcional catálogo): `code`, `description`, `isPremium`, `constraints`.
+
+**Value Objects (opcionales)**
+- **Money**: `amount`, `currency`.
+- **Period**: `startAt`, `endAt`.
+
+**Servicios de Dominio**
+- **SubscriptionPolicyService**: reglas de activación/renovación/suspensión, cálculo de expiración.
+
+**Eventos de Dominio (emitidos)**
+- `SubscriptionCreated`, `SubscriptionActivated`, `SubscriptionRenewed`, `SubscriptionSuspended`, `SubscriptionCancelled`, `SubscriptionExpired`, `SubscriptionUpdated`.
+
+**Comandos (use cases)**
+- `CreateSubscription(userId, planId)`
+- `ActivateSubscription(subscriptionId, paymentId?)`
+- `RenewSubscription(subscriptionId)`
+- `SuspendSubscription(subscriptionId, reason)`
+- `CancelSubscription(subscriptionId)`
+- `UpdateSubscriptionPlan(subscriptionId, newPlanId)`
+
 #### 4.2.2.2. Interface Layer.
+**APIs (REST/GraphQL sugeridos)**
+- **Queries**
+  - `GET /subscriptions` → lista todas las suscripciones del usuario (US014).
+  - `GET /subscriptions/active` → lista suscripciones activas (US017).
+  - `GET /plans` → lista de planes disponibles.
+- **Commands**
+  - `POST /subscriptions` → crea suscripción con `userId`, `planId`.
+  - `POST /subscriptions/{id}:activate`
+  - `POST /subscriptions/{id}:renew`
+  - `POST /subscriptions/{id}:suspend`
+  - `POST /subscriptions/{id}:cancel`
+  - `PATCH /subscriptions/{id}/plan` → cambiar plan.
+
+**Mensajería**
+- **In**: `payment.succeeded`, `payment.failed` (desde Payment Management).
+- **Out**: `subscription.*` (para Roles & Restricciones y Notificaciones).
+
+**DTOs**
+- `SubscriptionViewDTO`, `PlanViewDTO`.
+
 #### 4.2.2.3. Application Layer.
+**Servicios de Aplicación**
+- **SubscriptionAppService**
+  - Orquesta casos de uso.
+  - Maneja consistencia con pagos (idempotencia por `lastPaymentId`).
+  - Publica eventos `subscription.*`.
+
+**Handlers**
+- **PaymentSucceededHandler**: activa/renueva suscripción.
+- **PaymentFailedHandler**: deja suscripción en `PENDING` o dispara suspensión si corresponde.
+
+**Transaccionalidad**
+- Outbox/Transactional Events para publicar `subscription.*` sin perder eventos.
+
 #### 4.2.2.4. Infrastructure Layer.
+**Adapters / Repositorios**
+- `SubscriptionRepository`, `PlanRepository`.
+- **Event Bus** (Kafka/RabbitMQ) para `subscription.*`.
+- **Outbox** (tabla `outbox_events`).
+- **Persistencia**: PostgreSQL.
+
+**Observabilidad**
+- Métricas: altas/renovaciones/suspensiones por periodo.
+- Trazas: correlación por `subscriptionId` y `userId`.
+
+
+
 #### 4.2.2.5. Bounded Context Software Architecture Component Level Diagrams.
+<img src= "img/Subscription%20Management%20—%20Component%20Level.png">
+
 #### 4.2.2.6. Bounded Context Software Architecture Code Level Diagrams.
 #### 4.2.2.6.1. Bounded Context Domain Layer Class Diagrams.
-#### 4.2.2.6.2. Bounded Context Database Design Diagram.
+<img src= "img/Subscription%20Management%20—%20Class%20Diagram.png">
 
-### 4.2.3. Bounded Context: <Bounded Context Payment>
+#### 4.2.2.6.2. Bounded Context Database Design Diagram.
+<img src= "img/Subscription%20Management%20—%20ER.png">
+
+
+### 4.2.3. Bounded Context: Payment Management
 #### 4.2.3.1. Domain Layer.
+**Propósito:** Orquestar el checkout con el PSP, registrar transacciones, emitir comprobantes y exponer el historial de pagos.
+
+**Aggregates / Entidades**
+- **Payment**: `paymentId`, `userId`, `subscriptionId`, `amount` (Money), `currency`, `method`, `status` (INITIATED|SUCCEEDED|FAILED), `pspRef`, `createdAt`, `updatedAt`.
+- **Receipt**: `paymentId`, `receiptNumber`, `issuedAt`, `pdfUrl|blobRef`.
+- **CheckoutSession** (transitoria): `sessionId`, `userId`, `subscriptionId`, `expiresAt`, `pspSessionRef`.
+
+**Eventos de Dominio**
+- `PaymentInitiated`, `PaymentSucceeded`, `PaymentFailed`, `PaymentRecorded`, `ReceiptGenerated`.
+
+**Servicios de Dominio**
+- **PaymentPolicy**: idempotencia por `pspRef`, validaciones de monto/moneda.
+
+**Comandos (use cases)**
+- `MakePayment(userId, subscriptionId, planSnapshot)`
+- `RecordPayment(pspRef, status, amount, currency)` *(webhook)*
+- `RequestReceipt(paymentId)`
+
 #### 4.2.3.2. Interface Layer.
+**APIs (REST sugeridos)**
+- **Commands**
+  - `POST /payments/checkout` → crea sesión de pago y redirige al PSP (US013).
+  - `POST /payments/webhook` → endpoint para notificaciones del PSP.
+  - `POST /payments/{id}/receipt` → genera/descarga comprobante.
+- **Queries**
+  - `GET /payments/history` → historial de pagos del usuario (US016).
+
+**Mensajería**
+- **Out**: `payment.succeeded`, `payment.failed`, `payment.recorded` (para Subscription Management y Auditoría).
+- **In**: notificaciones **server-to-server** del PSP (webhook).
+
+**DTOs**
+- `PaymentViewDTO`, `ReceiptDTO`, `CheckoutSessionDTO`.
+
 #### 4.2.3.3. Application Layer.
+**Servicios de Aplicación**
+- **PaymentAppService**
+  - Crea **checkout** con el PSP (tarjeta/billetera).
+  - Procesa **webhooks** con idempotencia (`pspRef`).
+  - Publica eventos `payment.*`.
+  - Dispara generación de **Receipt** si `SUCCEEDED`.
+
+**Handlers**
+- **WebhookHandler**: valida firma/secret del PSP, registra y actualiza `Payment.status`.
+
+**Transaccionalidad**
+- Outbox para asegurar publicación de `payment.*` tras confirmar persistencia.
+
 #### 4.2.3.4. Infrastructure Layer.
+**Adapters / Integraciones**
+- **PSPClient** (Stripe/MercadoPago/Culqi, etc.): creación de sesiones, validación de firma de webhook.
+- `PaymentRepository`, `ReceiptRepository`, `CheckoutSessionStore`.
+- **Storage** de comprobantes: S3/Blob + `pdfUrl`.
+- **Event Bus** (Kafka/RabbitMQ) + **Outbox**.
+- **DB**: PostgreSQL.
+
+**Seguridad / Cumplimiento**
+- No almacenar PAN/CVV (PCI-DSS). Usar **tokens** del PSP.
+- Webhook con **firma HMAC** y rotación de secrets.
+
 #### 4.2.3.5. Bounded Context Software Architecture Component Level Diagrams.
+<img src= "img/Payment%20Management%20—%20Component%20Level.png">
+
 #### 4.2.3.6. Bounded Context Software Architecture Code Level Diagrams.
 #### 4.2.3.6.1. Bounded Context Domain Layer Class Diagrams.
+ <img src= "img/Payment%20Management%20—%20Class%20Diagram.png">
+ 
 #### 4.2.3.6.2. Bounded Context Database Design Diagram.
+<img src= "img/Payment%20Management%20—%20ER.png">
 
 ### 4.2.4. Bounded Context: <Bounded Context User Profile>
 #### 4.2.4.1. Domain Layer.
@@ -179,4 +316,5 @@ Después de identificar nuestros bounded contexts a través del EventStorming, p
 #### 4.2.X.6. Bounded Context Software Architecture Code Level Diagrams.
 #### 4.2.X.6.1. Bounded Context Domain Layer Class Diagrams.
 #### 4.2.X.6.2. Bounded Context Database Design Diagram.
+
 
