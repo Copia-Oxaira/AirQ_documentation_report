@@ -314,6 +314,20 @@ Ahora, le hablamos un poco de la propuesta:
 
 
 ### 2.2.2. Registro de entrevistas
+
+
+| **Entrevista 1** |
+|------------------|
+| <strong>Nombre:</strong> Fatima Urbina |
+| <strong>Edad:</strong> 24 |
+| <strong>Procedencia:</strong> Lima |
+| <strong>Segmento:</strong> Empleados de oficina en Lima |
+| <strong>Resumen:</strong> El entrevistado reconoce que la calidad del aire en Lima es un problema, pero afirma que en su entorno laboral casi no se conversa del tema, salvo cuando alguien menciona que “el aire está cargado”. Identifica que el aire es peor en la oficina que en la calle, ya que permanecen muchas horas con ventanas cerradas y aire acondicionado, lo que genera un ambiente “viciado”. Sus medidas actuales son improvisadas, como abrir ventanas cuando lo sienten necesario, sin purificadores ni sistemas de control. Señala que varios compañeros sufren molestias como dolor de cabeza, sequedad en la garganta, cansancio y falta de aire tras varias horas. Califica la calidad del aire en la oficina como “mala” y en su casa como “buena” (aunque solo por percepción). Frente a la posibilidad de saber que el aire en la oficina está contaminado, expresa preocupación y frustración, pues depende de que la empresa actúe. Le gustaría monitorear principalmente niveles de CO₂, seguidos por humedad y temperatura, y espera que un sistema en tiempo real no solo muestre gráficos, sino que envíe alertas y automatice ventilación o purificadores. Considera que una solución así sería útil y daría argumentos para convencer a la gerencia, siempre que los datos sean confiables y científicamente validados. Prefiere una compra única del dispositivo y una suscripción para reportes y alertas. Imagina usar el sistema con pantallas visibles en la oficina y acceso desde laptop o celular. Reconoce como principales obstáculos la confianza en los datos y la falta de voluntad de inversión de la empresa. Finalmente, resalta que aún falta conciencia sobre la contaminación del aire en interiores, pese a que es donde se pasa la mayor parte del tiempo. |
+| <strong>Enlace de video:</strong> [https://drive.google.com/file/d/1CH1QeU9kzvGa-IdbT46NIyWzq4bDmZ4m/view?usp=sharing](https://drive.google.com/file/d/1CH1QeU9kzvGa-IdbT46NIyWzq4bDmZ4m/view?usp=sharing) |
+| <strong>Foto del entrevistado:</strong><br><img src="img/entrevista_FatimaUrbina.png" alt="Entrevista - FatimaUrbina" height="200"/> |
+
+&nbsp;
+
 ### 2.2.3. Analisis de entrevistas
 
 ## 2.3. Needfindig
@@ -399,6 +413,7 @@ En esta sección se presentan los Empathy Mapping, esta herramienta nos ayudará
 
 5. **Ambientes Saludables:**
 Espacios en los que la calidad del aire está regulada y monitoreada constantemente para cumplir con los estándares de salud, lo que incluye niveles seguros de CO₂, humedad, y partículas en el aire.
+
 
 
 
