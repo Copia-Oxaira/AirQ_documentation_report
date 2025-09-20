@@ -437,60 +437,6 @@ Después de identificar nuestros bounded contexts a través del EventStorming, p
 <img src="img/BC5_DatabaseDiagram.JPG">
 
 ### 4.2.6. Bounded Context: <Bounded Context Notification>
-#### 4.2.6.1. Domain Layer.
-- **Aggregates / Entities**:
-  - **Notification**: representa una notificación individual enviada al usuario (app push, email, alerta).
-  - **NotificationChannel**: enumera y gestiona los canales disponibles (APP, EMAIL, SMS).
-  - **NotificationTemplate**: define plantillas reutilizables para notificaciones.
-  - **AlertRule**: define condiciones para generar alertas (ej. contaminante > umbral).
-- **Domain Services**:
-  - **NotificationService**: aplica lógica de envío según canal y preferencia del usuario.
-  - **AlertEvaluatorService**: evalúa eventos recibidos (ej. datos de sensores) para generar notificaciones.
-
-#### 4.2.6.2. Interface Layer.
-- **Controllers / Endpoints**:
-  - `NotificationController`  
-    - `POST /notifications/send` (envía notificación manual)  
-    - `GET /notifications/user/{id}` (consulta notificaciones de un usuario)
-  - `AlertController`  
-    - `POST /alerts/evaluate` (evalúa evento para notificación)
-- **DTOs / Resources**:
-  - `NotificationDTO`, `AlertDTO`, `ChannelDTO`
-
-#### 4.2.6.3. Application Layer.
-- **Commands / Queries**:
-  - `SendNotificationCommand`
-  - `ListUserNotificationsQuery`
-  - `EvaluateAlertCommand`
-- **App Services**:
-  - `NotificationAppService`: orquesta envío, consulta y almacenamiento de notificaciones.
-  - `AlertAppService`: ejecuta lógica de alertas en base a reglas.
-
-#### 4.2.6.4. Infrastructure Layer.
-- **Repositories**:
-  - `NotificationRepository`
-  - `TemplateRepository`
-  - `AlertRuleRepository`
-- **Adapters / Integrations**:
-  - `EmailAdapter` (SMTP, SendGrid, etc.)
-  - `PushAdapter` (Firebase Cloud Messaging, OneSignal)
-  - `MessageBrokerAdapter` (para orquestación entre microservicios)
-- **Database**:
-  - Postgres para persistencia de notificaciones, reglas y plantillas.
-  - Redis opcional para colas de envío rápido.
-
-#### 4.2.6.5. Bounded Context Software Architecture Component Level Diagrams.
-
-<img src="img/BC6_ComponentDiagram.JPG">
-
-#### 4.2.6.6. Bounded Context Software Architecture Code Level Diagrams.
-#### 4.2.6.6.1. Bounded Context Domain Layer Class Diagrams.
-
-<img src="img/BC6_ClassDiagram.JPG">
-
-#### 4.2.6.6.2. Bounded Context Database Design Diagram.
-
-### 4.2.6. Bounded Context: <Bounded Context Notification>
 
 En este contexto, **AirQ** define los elementos fundamentales para la gestión de **notificaciones y comunicación** dentro del producto.
 
@@ -597,12 +543,12 @@ Implementación de persistencia y servicios externos:
 
 <img src="img/BoundedContextNotification_ArchitectureComponentLevelDiagrams.jpg">
 
-#### 4.2.5.6. Bounded Context Software Architecture Code Level Diagrams.
-#### 4.2.X.6.1. Domain Layer Class Diagram
+#### 4.2.6.6. Bounded Context Software Architecture Code Level Diagrams.
+#### 4.2.6.6.1. Domain Layer Class Diagram
 
 <img src="img/BoundedContextNotification_LayerClassDiagram.jpg">
 
-#### 4.2.X.6.2. Database Design Diagram
+#### 4.2.6.6.2. Database Design Diagram
 
 <img src="img/BoundedContextNotification_Database Design Diagram.jpg">
 
