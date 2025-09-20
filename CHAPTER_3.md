@@ -8,7 +8,7 @@
     <th><b>Title</b><br><span style="font-weight: 200">Registro de usuario</span></th>
     <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th>
     <th><b>Estimate</b><br><span style="font-weight: 200">Estimacion</span></th>
-    <th><b>Story ID</b><br><span style="font-weight: 200">US001</span></th>
+    <th><b>Story ID</b><br><span style="font-weight: 200">HU001</span></th>
   </thead>
   <tr>
     <td colspan="4"><b>User Story:</b><br>  
@@ -39,7 +39,7 @@ Entonces el sistema muestra mensajes de error claros. </span>
     <th><b>Title</b><br><span style="font-weight: 200">Inicio de sesión</span></th>
     <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th>
     <th><b>Estimate</b><br><span style="font-weight: 200">Estimacion</span></th>
-    <th><b>Story ID</b><br><span style="font-weight: 200">US002</span></th>
+    <th><b>Story ID</b><br><span style="font-weight: 200">HU002</span></th>
   </thead>
   <tr>
     <td colspan="4"><b>User Story:</b><br>  
@@ -70,7 +70,7 @@ Entonces recibe un mensaje de error que indica “usuario o contraseña inválid
     <th><b>Title</b><br><span style="font-weight: 200">Gestión de perfil de usuario</span></th>
     <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th>
     <th><b>Estimate</b><br><span style="font-weight: 200">Estimacion</span></th>
-    <th><b>Story ID</b><br><span style="font-weight: 200">US003</span></th>
+    <th><b>Story ID</b><br><span style="font-weight: 200">HU003</span></th>
   </thead>
   <tr>
     <td colspan="4"><b>User Story:</b><br>  
@@ -96,12 +96,50 @@ Entonces la nueva información se muestra correctamente en el perfil. </span>
 </table>
 <br>
 
-<!-- US005 - Edición de parámetros de respuesta -->
+<table> 
+    <thead> 
+        <th><b>Title</b><br><span style="font-weight: 200">Recepción de información de Sensores</span></th> 
+        <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th> 
+        <th><b>Estimate</b><br><span style="font-weight: 200">5 pts</span></th> 
+        <th><b>Story ID</b><br><span style="font-weight: 200">HU004</span></th> 
+    </thead> 
+    <tr> 
+        <td colspan="4"><b>User Story:</b><br> 
+            <span>Como usuario de AirQ, quiero que el sensor de calidad de aire envíe datos periódicos a las aplicaciones móviles y web y poder visualizarlas en tiempo real en un dashboard.</span> 
+        </td> 
+    </tr>
+    <tr> 
+        <td colspan="4"> 
+            <b>Acceptance Criteria:</b><br> 
+            <span>- Escenario 1: Recepción de datos en tiempo real<br> 
+            <b>Dado</b> que el sensor está encendido y vinculado a un ambiente,<br> 
+            <b>Cuando</b> el sensor envía lecturas periódicas de calidad de aire,<br> 
+            <b>Entonces</b> la aplicación recibe los datos y los muestra en el dashboard sin retrasos perceptibles.</span>
+            <br><br> 
+            <span>- Escenario 2: Visualización en el dashboard<br> 
+            <b>Dado</b> que existen lecturas recibidas de un sensor,<br> 
+            <b>Cuando</b> el usuario accede al dashboard,<br> 
+            <b>Entonces</b> visualiza los valores actualizados de calidad de aire (ej. CO₂, PM2.5, humedad, temperatura).</span>
+            <br><br> 
+            <span>- Escenario 3: Manejo de pérdida de conexión<br> 
+            <b>Dado</b> que el sensor pierde conexión,<br> 
+            <b>Cuando</b> el dashboard intenta actualizar la información,<br> 
+            <b>Entonces</b> muestra un estado “Sin conexión” y mantiene la última lectura recibida.</span>
+            <br><br> 
+            <span>- Escenario 4: Registro histórico de lecturas<br> 
+            <b>Dado</b> que el sensor envía lecturas periódicas,<br> 
+            <b>Cuando</b> el usuario consulta el historial del ambiente,<br> 
+            <b>Entonces</b> encuentra un registro de las mediciones con timestamp y valores reportados.</span> 
+        </td> 
+    </tr> 
+</table> <br>
+
+
 <table> 
     <thead> 
     <th><b>Title</b><br><span style="font-weight: 200">Control manual de respuesta</span></th> 
     <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th> <th><b>Estimate</b><br><span style="font-weight: 200">5 pts</span></th> 
-    <th><b>Story ID</b><br><span style="font-weight: 200">US005</span></th> 
+    <th><b>Story ID</b><br><span style="font-weight: 200">HU005</span></th> 
     </thead> 
     <tr> 
     <td colspan="4"><b>User Story:</b><br> 
@@ -131,7 +169,7 @@ Entonces la nueva información se muestra correctamente en el perfil. </span>
 <table> 
     <thead>
     <th><b>Title</b><br><span style="font-weight: 200">Control automático de respuesta</span></th> 
-    <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th> <th><b>Estimate</b><br><span style="font-weight: 200">8 pts</span></th> <th><b>Story ID</b><br><span style="font-weight: 200">US006</span></th>
+    <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th> <th><b>Estimate</b><br><span style="font-weight: 200">8 pts</span></th> <th><b>Story ID</b><br><span style="font-weight: 200">HU006</span></th>
     </thead> 
     <tr>
     <td colspan="4"><b>User Story:</b><br> <span>Como usuario de AirQ, quiero que se ejecuten acciones automáticas cuando un contaminante supere su umbral, para mitigar riesgos sin intervención constante.</span> 
@@ -168,7 +206,7 @@ Entonces la nueva información se muestra correctamente en el perfil. </span>
  <table> 
     <thead> 
         <th><b>Title</b><br><span style="font-weight: 200">Reportes periódicos de resultados</span></th> 
-        <th><b>Priority</b><br><span style="font-weight: 200">Media</span></th> <th><b>Estimate</b><br><span style="font-weight: 200">5 pts</span></th> <th><b>Story ID</b><br><span style="font-weight: 200">US007</span></th> 
+        <th><b>Priority</b><br><span style="font-weight: 200">Media</span></th> <th><b>Estimate</b><br><span style="font-weight: 200">5 pts</span></th> <th><b>Story ID</b><br><span style="font-weight: 200">HU007</span></th> 
     </thead> 
     <tr> 
     <td colspan="4">
@@ -206,18 +244,18 @@ Entonces la nueva información se muestra correctamente en el perfil. </span>
  <table> 
     <thead> 
     <th><b>Title</b><br><span style="font-weight: 200">Notificaciones de calidad del aire</span></th> 
-    <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th> <th><b>Estimate</b><br><span style="font-weight: 200">5 pts</span></th> <th><b>Story ID</b><br><span style="font-weight: 200">US008</span></th> 
+    <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th> <th><b>Estimate</b><br><span style="font-weight: 200">5 pts</span></th> <th><b>Story ID</b><br><span style="font-weight: 200">HU008</span></th> 
     </thead> 
     <tr> 
     <td colspan="4"><b>User Story:</b><br> <span>Como usuario de AirQ, quiero recibir notificaciones inmediatas cuando un contaminante cruce o regrese bajo su umbral, para actuar a tiempo y proteger mi salud.</span> </td> </tr> <tr> <td colspan="4"> <b>Acceptance Criteria:</b><br> <span>- Escenario 1: Alerta por cruce de umbral<br> <b>Dado</b> que el umbral de PM2.5 es 35 µg/m³ y tengo notificaciones activas,<br> <b>Cuando</b> la medición llega a 42 µg/m³ en dos lecturas consecutivas,<br> <b>Entonces</b> recibo una notificación con título “PM2.5 en nivel alto” y recomendación de acción, y queda registrado el evento.</span><br><br> <span>- Escenario 2: Retorno a nivel seguro<br> <b>Dado</b> que recibí una alerta por PM2.5 alto,<br> <b>Cuando</b> el valor se mantiene por debajo del umbral durante 10 minutos,<br> <b>Entonces</b> recibo la notificación “PM2.5 volvió a nivel seguro” y se registra la normalización.</span><br><br> <span>- Escenario 3: Preferencias por tipo de contaminante<br> <b>Dado</b> que desactivé notificaciones para CO,<br> <b>Cuando</b> CO supera su umbral,<br> <b>Entonces</b> no recibo notificación y el evento se marca en historial como “silenciado por preferencia”.</span><br><br> <span>- Escenario 4: Antispam (debounce)<br> <b>Dado</b> que recibí una alerta por PM2.5 en los últimos 5 minutos,<br> <b>Cuando</b> el valor vuelve a oscilar cruzando el umbral en ese periodo,<br> <b>Entonces</b> no se envía una alerta duplicada y se agrupan los eventos bajo un mismo registro con contador.</span> </td> </tr> </table> <br>
 
-<!-- US009 - Edición de parámetros de respuesta -->
+
 <table>
   <thead>
     <th><b>Title</b><br><span style="font-weight: 200">Edición de parámetros de respuesta</span></th>
     <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th>
     <th><b>Estimate</b><br><span style="font-weight: 200">Estimación</span></th>
-    <th><b>Story ID</b><br><span style="font-weight: 200">US009</span></th>
+    <th><b>Story ID</b><br><span style="font-weight: 200">HU009</span></th>
   </thead>
   <tr>
     <td colspan="4"><b>User Story:</b><br>  
@@ -245,7 +283,7 @@ Entonces la nueva información se muestra correctamente en el perfil. </span>
     <th><b>Title</b><br><span style="font-weight: 200">Chat con soporte</span></th>
     <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th>
     <th><b>Estimate</b><br><span style="font-weight: 200">Estimación</span></th>
-    <th><b>Story ID</b><br><span style="font-weight: 200">US010</span></th>
+    <th><b>Story ID</b><br><span style="font-weight: 200">HU010</span></th>
   </thead>
   <tr>
     <td colspan="4"><b>User Story:</b><br>  
@@ -273,7 +311,7 @@ Entonces la nueva información se muestra correctamente en el perfil. </span>
     <th><b>Title</b><br><span style="font-weight: 200">FAQ</span></th>
     <th><b>Priority</b><br><span style="font-weight: 200">Media</span></th>
     <th><b>Estimate</b><br><span style="font-weight: 200">Estimación</span></th>
-    <th><b>Story ID</b><br><span style="font-weight: 200">US011</span></th>
+    <th><b>Story ID</b><br><span style="font-weight: 200">HU011</span></th>
   </thead>
   <tr>
     <td colspan="4"><b>User Story:</b><br>  
@@ -301,7 +339,7 @@ Entonces la nueva información se muestra correctamente en el perfil. </span>
     <th><b>Title</b><br><span style="font-weight: 200">Información de soporte</span></th>
     <th><b>Priority</b><br><span style="font-weight: 200">Media</span></th>
     <th><b>Estimate</b><br><span style="font-weight: 200">Estimación</span></th>
-    <th><b>Story ID</b><br><span style="font-weight: 200">US012</span></th>
+    <th><b>Story ID</b><br><span style="font-weight: 200">HU012</span></th>
   </thead>
   <tr>
     <td colspan="4"><b>User Story:</b><br>  
@@ -329,7 +367,7 @@ Entonces la nueva información se muestra correctamente en el perfil. </span>
     <th><b>Title</b><br><span style="font-weight: 200">Pasarela de pago</span></th>
     <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th>
     <th><b>Estimate</b><br><span style="font-weight: 200">Estimación</span></th>
-    <th><b>Story ID</b><br><span style="font-weight: 200">US013</span></th>
+    <th><b>Story ID</b><br><span style="font-weight: 200">HU013</span></th>
   </thead>
   <tr>
     <td colspan="4"><b>User Story:</b><br>
@@ -359,7 +397,7 @@ Entonces recibirá un comprobante de pago válido.</span>
     <th><b>Title</b><br><span style="font-weight: 200">Lista de suscripciones</span></th>
     <th><b>Priority</b><br><span style="font-weight: 200">Media</span></th>
     <th><b>Estimate</b><br><span style="font-weight: 200">Estimación</span></th>
-    <th><b>Story ID</b><br><span style="font-weight: 200">US014</span></th>
+    <th><b>Story ID</b><br><span style="font-weight: 200">HU014</span></th>
   </thead>
   <tr>
     <td colspan="4"><b>User Story:</b><br>
@@ -389,7 +427,7 @@ Entonces podrá visualizar fechas de inicio, vencimiento y estado (activo/inacti
     <th><b>Title</b><br><span style="font-weight: 200">Gestión de roles</span></th>
     <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th>
     <th><b>Estimate</b><br><span style="font-weight: 200">Estimación</span></th>
-    <th><b>Story ID</b><br><span style="font-weight: 200">US015</span></th>
+    <th><b>Story ID</b><br><span style="font-weight: 200">HU015</span></th>
   </thead>
   <tr>
     <td colspan="4"><b>User Story:</b><br>
@@ -419,7 +457,7 @@ Entonces el sistema validará si tiene permisos suficientes.</span>
     <th><b>Title</b><br><span style="font-weight: 200">Historial de pagos</span></th>
     <th><b>Priority</b><br><span style="font-weight: 200">Media</span></th>
     <th><b>Estimate</b><br><span style="font-weight: 200">Estimación</span></th>
-    <th><b>Story ID</b><br><span style="font-weight: 200">US016</span></th>
+    <th><b>Story ID</b><br><span style="font-weight: 200">HU016</span></th>
   </thead>
   <tr>
     <td colspan="4"><b>User Story:</b><br>
@@ -449,7 +487,7 @@ Entonces visualizará la fecha, monto, método de pago y estado de la operación
     <th><b>Title</b><br><span style="font-weight: 200">Suscripciones activas</span></th>
     <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th>
     <th><b>Estimate</b><br><span style="font-weight: 200">Estimación</span></th>
-    <th><b>Story ID</b><br><span style="font-weight: 200">US017</span></th>
+    <th><b>Story ID</b><br><span style="font-weight: 200">HU017</span></th>
   </thead>
   <tr>
     <td colspan="4"><b>User Story:</b><br>
@@ -479,7 +517,7 @@ Entonces visualizará detalles como plan, fecha de inicio y fecha de vencimiento
     <th><b>Title</b><br><span style="font-weight: 200">Información de Contacto</span></th>
     <th><b>Priority</b><br><span style="font-weight: 200">Media</span></th>
     <th><b>Estimate</b><br><span style="font-weight: 200">Estimación</span></th>
-    <th><b>Story ID</b><br><span style="font-weight: 200">US018</span></th>
+    <th><b>Story ID</b><br><span style="font-weight: 200">HU018</span></th>
   </thead>
   <tr>
     <td colspan="4"><b>User Story:</b><br>
@@ -509,7 +547,7 @@ Entonces el sistema mostrará la nueva información correctamente.</span>
     <th><b>Title</b><br><span style="font-weight: 200">Restricciones de la aplicación</span></th>
     <th><b>Priority</b><br><span style="font-weight: 200">Alta</span></th>
     <th><b>Estimate</b><br><span style="font-weight: 200">Estimación</span></th>
-    <th><b>Story ID</b><br><span style="font-weight: 200">US019</span></th>
+    <th><b>Story ID</b><br><span style="font-weight: 200">HU019</span></th>
   </thead>
   <tr>
     <td colspan="4"><b>User Story:</b><br>
@@ -558,7 +596,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
   </td>
 </tr>
 <tr>
-  <td>E1-US001</td>
+  <td>E1-HU001</td>
   <td>Registro de usuario</td>
   <td>
     <strong>Como</strong> nuevo usuario,<br>
@@ -578,7 +616,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
   <td>1</td>
 </tr>
 <tr>
-  <td>E1-US002</td>
+  <td>E1-HU002</td>
   <td>Inicio de sesión</td>
   <td>
     <strong>Como</strong> usuario registrado,<br>
@@ -598,7 +636,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
   <td>1</td>
 </tr>
 <tr>
-  <td>E1-US003</td>
+  <td>E1-HU003</td>
   <td>Gestión de perfil de usuario</td>
   <td>
     <strong>Como</strong> usuario autenticado,<br>
@@ -625,7 +663,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
 </tr>
 
 <tr>
-  <td>E2-US010</td>
+  <td>E2-HU010</td>
   <td>Chat con soporte</td>
   <td>
     <strong>Como</strong> usuario deseo poder acceder a una ventana de chat con personal de soporte para consultas personalizadas relacionadas con el dispositivo, <strong>para</strong> resolver dudas y solicitar apoyo en caso de averías.
@@ -644,7 +682,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
 </tr>
 
 <tr>
-  <td>E2-US011</td>
+  <td>E2-HU011</td>
   <td>FAQ</td>
   <td>
     <strong>Como</strong> usuario quiero acceder a una sección de preguntas frecuentes (FAQ), <strong>para</strong> resolver dudas comunes sin necesidad de contactar soporte.
@@ -663,7 +701,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
 </tr>
 
 <tr>
-  <td>E2-US012</td>
+  <td>E2-HU012</td>
   <td>Información de soporte</td>
   <td>
     <strong>Como</strong> usuario quiero visualizar la información de contacto del soporte (teléfono, correo, horarios de atención), <strong>para</strong> comunicarme de manera directa si lo necesito.
@@ -688,7 +726,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
 </tr>
 
 <tr>
-  <td>E3-US013</td>
+  <td>E3-HU013</td>
   <td>Pasarela de pago</td>
   <td>
     <strong>Como</strong> usuario,<br>
@@ -710,7 +748,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
 
 
 <tr>
-  <td>E3-US014</td>
+  <td>E3-HU014</td>
   <td>Lista de suscripciones</td>
   <td>
     <strong>Como</strong> usuario,<br>
@@ -731,7 +769,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
 </tr>
 
 <tr>
-  <td>E3-US017</td>
+  <td>E3-HU017</td>
   <td>Suscripciones activas</td>
   <td>
     <strong>Como</strong> usuario,<br>
@@ -752,7 +790,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
 </tr>
 
 <tr>
-  <td>E3-US016</td>
+  <td>E3-HU016</td>
   <td>Historial de pagos</td>
   <td>
     <strong>Como</strong> usuario,<br>
@@ -777,7 +815,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
   </td>
 </tr>
 <tr>
-  <td>E4-US009</td>
+  <td>E4-HU009</td>
   <td>Edición de parámetros de respuesta</td>
   <td>
     <strong>Como</strong> usuario quiero poder editar los parámetros de respuesta del dispositivo IoT en función a lo que detecta, para controlar a qué nivel de contaminante la aplicación realiza la acción correspondiente.
@@ -801,7 +839,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
   </td>
 </tr>
 <tr>
-  <td>E5-US015</td>
+  <td>E5-HU015</td>
   <td>Gestión de roles</td>
   <td>
     <strong>Como</strong> administrador, <strong>Quiero</strong> asignar y gestionar roles de usuario, <strong>Para</strong> controlar el acceso y permisos dentro de la aplicación.
@@ -819,7 +857,7 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
   <td>5</td>
 </tr>
 <tr>
-  <td>E5-US019</td>
+  <td>E5-HU019</td>
   <td>Restricciones de la aplicación</td>
   <td>
     <strong>Como</strong> administrador, <strong>Quiero</strong> configurar restricciones en la aplicación, <strong>Para</strong> controlar el acceso y uso de ciertas funciones según políticas definidas.
@@ -854,25 +892,25 @@ Entonces el sistema le notificará que necesita actualizar su plan.</span>
 
 | Orden | User Story / Technical Story Id | Título                             | Descripción                                                                                                                                  | Story Points |
 | ----- | ------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
-| 1     | E1-US001                        | Registro de usuario                | Como nuevo usuario, quiero registrarme con mis datos personales y correo electrónico para crear una cuenta y acceder a la plataforma.        | 5            |
-| 2     | E1-US002                        | Inicio de sesión                   | Como usuario registrado, quiero iniciar sesión con mi correo y contraseña, para acceder a mi cuenta de forma segura.                         | 3            |
-| 3     | E1-US003                        | Gestión de perfil de usuario       | Como usuario autenticado, quiero ver y editar mi información de perfil, para mantener mis datos actualizados.                                | 3            |
-| 4     | E3-US013                        | Pasarela de pago                   | Como usuario, quiero realizar pagos a través de una pasarela segura, para completar mis compras o suscripciones de manera confiable.         | 8            |
-| 5     | E3-US017                        | Suscripciones activas              | Como usuario, quiero visualizar mis suscripciones activas, para saber qué servicios tengo actualmente en uso.                                | 3            |
-| 6     | E3-US014                        | Lista de suscripciones             | Como usuario, quiero visualizar una lista de mis suscripciones, para conocer el estado de cada plan o servicio adquirido.                    | 3            |
-| 7     | E3-US016                        | Historial de pagos                 | Como usuario, quiero visualizar mi historial de pagos, para llevar un control de mis transacciones realizadas en la plataforma.              | 5            |
-| 8     | E5-US015                        | Gestión de roles                   | Como administrador, quiero asignar y gestionar roles de usuario, para controlar el acceso y permisos dentro de la aplicación.                | 5            |
-| 9     | E5-US019                        | Restricciones de la aplicación     | Como administrador, quiero configurar restricciones en la aplicación, para controlar el acceso y uso de funciones según políticas definidas. | 5            |
-| 10    | E4-US009                        | Edición de parámetros de respuesta | Como usuario quiero editar los parámetros del dispositivo IoT para controlar a qué nivel de contaminante se activa una respuesta.            | 8            |
-| 11    | E2-US010                        | Chat con soporte                   | Como usuario, deseo acceder a una ventana de chat con soporte para consultas personalizadas y solicitar apoyo en caso de averías.            | 5            |
-| 12    | E2-US012                        | Información de soporte             | Como usuario, quiero ver la información de contacto del soporte (teléfono, correo, horarios), para comunicarme si lo necesito.               | 2            |
-| 13    | E2-US011                        | FAQ                                | Como usuario, quiero acceder a una sección de preguntas frecuentes (FAQ), para resolver dudas comunes sin contactar soporte.                 | 3            |
-| 14    | E5-US019                        | Restricciones por suscripción      | Como usuario con plan básico, quiero saber si intento acceder a funciones premium, para saber si necesito actualizar mi plan.                | 2            |
-| 15    | E5-US019                        | Restricción por rol                | Como usuario, quiero recibir un mensaje si intento usar funciones para las que no tengo permiso por mi rol.                                  | 2            |
-| 16    | E3-US013                        | Confirmación de pago               | Como usuario, quiero recibir un comprobante válido después de completar una transacción de pago.                                             | 2            |
-| 17    | E3-US016                        | Detalle de transacción             | Como usuario, quiero ver fecha, monto, método de pago y estado de cada transacción al revisar mi historial.                                  | 2            |
-| 18    | E2-US010                        | Acceso fallido al chat             | Como usuario, quiero ver un mensaje claro si el chat de soporte no está disponible.                                                          | 1            |
-| 19    | E4-US009                        | Edición fallida de parámetros      | Como usuario, quiero recibir errores claros si ingreso parámetros inválidos al editar los valores del IoT.                                   | 2            |
+| 1     | E1-HU001                        | Registro de usuario                | Como nuevo usuario, quiero registrarme con mis datos personales y correo electrónico para crear una cuenta y acceder a la plataforma.        | 5            |
+| 2     | E1-HU002                        | Inicio de sesión                   | Como usuario registrado, quiero iniciar sesión con mi correo y contraseña, para acceder a mi cuenta de forma segura.                         | 3            |
+| 3     | E1-HU003                        | Gestión de perfil de usuario       | Como usuario autenticado, quiero ver y editar mi información de perfil, para mantener mis datos actualizados.                                | 3            |
+| 4     | E3-HU013                        | Pasarela de pago                   | Como usuario, quiero realizar pagos a través de una pasarela segura, para completar mis compras o suscripciones de manera confiable.         | 8            |
+| 5     | E3-HU017                        | Suscripciones activas              | Como usuario, quiero visualizar mis suscripciones activas, para saber qué servicios tengo actualmente en uso.                                | 3            |
+| 6     | E3-HU014                        | Lista de suscripciones             | Como usuario, quiero visualizar una lista de mis suscripciones, para conocer el estado de cada plan o servicio adquirido.                    | 3            |
+| 7     | E3-HU016                        | Historial de pagos                 | Como usuario, quiero visualizar mi historial de pagos, para llevar un control de mis transacciones realizadas en la plataforma.              | 5            |
+| 8     | E5-HU015                        | Gestión de roles                   | Como administrador, quiero asignar y gestionar roles de usuario, para controlar el acceso y permisos dentro de la aplicación.                | 5            |
+| 9     | E5-HU019                        | Restricciones de la aplicación     | Como administrador, quiero configurar restricciones en la aplicación, para controlar el acceso y uso de funciones según políticas definidas. | 5            |
+| 10    | E4-HU009                        | Edición de parámetros de respuesta | Como usuario quiero editar los parámetros del dispositivo IoT para controlar a qué nivel de contaminante se activa una respuesta.            | 8            |
+| 11    | E2-HU010                        | Chat con soporte                   | Como usuario, deseo acceder a una ventana de chat con soporte para consultas personalizadas y solicitar apoyo en caso de averías.            | 5            |
+| 12    | E2-HU012                        | Información de soporte             | Como usuario, quiero ver la información de contacto del soporte (teléfono, correo, horarios), para comunicarme si lo necesito.               | 2            |
+| 13    | E2-HU011                        | FAQ                                | Como usuario, quiero acceder a una sección de preguntas frecuentes (FAQ), para resolver dudas comunes sin contactar soporte.                 | 3            |
+| 14    | E5-HU019                        | Restricciones por suscripción      | Como usuario con plan básico, quiero saber si intento acceder a funciones premium, para saber si necesito actualizar mi plan.                | 2            |
+| 15    | E5-HU019                        | Restricción por rol                | Como usuario, quiero recibir un mensaje si intento usar funciones para las que no tengo permiso por mi rol.                                  | 2            |
+| 16    | E3-HU013                        | Confirmación de pago               | Como usuario, quiero recibir un comprobante válido después de completar una transacción de pago.                                             | 2            |
+| 17    | E3-HU016                        | Detalle de transacción             | Como usuario, quiero ver fecha, monto, método de pago y estado de cada transacción al revisar mi historial.                                  | 2            |
+| 18    | E2-HU010                        | Acceso fallido al chat             | Como usuario, quiero ver un mensaje claro si el chat de soporte no está disponible.                                                          | 1            |
+| 19    | E4-HU009                        | Edición fallida de parámetros      | Como usuario, quiero recibir errores claros si ingreso parámetros inválidos al editar los valores del IoT.                                   | 2            |
 
 
 
