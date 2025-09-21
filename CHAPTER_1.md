@@ -107,18 +107,16 @@ A partir de las suposiciones, se formulan hipótesis que guiarán el diseño y v
 
 <img src="./img/LeanUxCanvas.JPG">
 
-
 ## 1.3 Segmento Objetivo
 
-Para el desarrollo de AirQ se han identificado dos segmentos objetivos principales que orientarán la validación del problema y de la propuesta de valor:
+Para el desarrollo de **AirQ** se han identificado dos segmentos objetivos principales que orientarán la validación del problema y de la propuesta de valor:
 
-### **1. Familias urbanas preocupadas por la salud en el hogar**
-- **Perfil:** Viven en ciudades con altos niveles de contaminación (ejemplo: Lima Metropolitana). Tienen hijos pequeños, adultos mayores o familiares con problemas respiratorios (asma, alergias, bronquitis).  
-- **Necesidades:** Garantizar un ambiente seguro y saludable dentro del hogar. Obtener información clara sobre la calidad del aire.  
-- **Motivación:** Prevenir enfermedades, proteger a los miembros más vulnerables y mejorar la calidad de vida en el hogar.  
+### **1. Instituciones educativas**  
+- **Perfil:** Colegios, universidades e institutos donde estudiantes y docentes pasan varias horas en aulas cerradas con escasa ventilación. La comunidad educativa está expuesta a altos niveles de dióxido de carbono y condiciones ambientales que afectan la concentración y la salud.  
+- **Necesidades:** Contar con herramientas que permitan monitorear la calidad del aire en tiempo real dentro de las aulas, especialmente niveles de CO₂, humedad y temperatura, con alertas que faciliten decisiones rápidas para ventilar o activar sistemas de purificación.  
+- **Motivación:** Mejorar el rendimiento académico, proteger la salud de los estudiantes y docentes, y crear conciencia sobre la importancia del aire limpio en espacios donde se pasa gran parte del día.  
 
-### **2. Profesionales y trabajadores en oficinas / espacios compartidos**
-- **Perfil:** Pasan la mayor parte del día en oficinas cerradas, coworkings o espacios con poca ventilación. Se preocupan por su bienestar y productividad laboral.  
-- **Necesidades:** Monitorear la calidad del aire para evitar fatiga, problemas respiratorios o bajo rendimiento.  
-- **Motivación:** Mantener un ambiente de trabajo saludable que favorezca el desempeño, la concentración y la productividad.  
-
+### **2. Instituciones corporativas**  
+- **Perfil:** Empresas que operan en oficinas cerradas donde los colaboradores permanecen largas jornadas expuestos a aire viciado por falta de ventilación o exceso de uso de aire acondicionado. Se trata de organizaciones que buscan cuidar la salud y productividad de sus empleados.  
+- **Necesidades:** Disponer de un sistema confiable que muestre indicadores de calidad del aire, emita alertas preventivas y genere reportes para respaldar la toma de decisiones de infraestructura y salud ocupacional.  
+- **Motivación:** Incrementar el bienestar y la productividad laboral, reducir el ausentismo por problemas de salud asociados al aire interior y demostrar compromiso con el cuidado del ambiente laboral.  
