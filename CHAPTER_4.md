@@ -439,13 +439,17 @@ Se identificaron en la capa del dominio un entidad/aggregate esencial para la ge
 - Tabla `password_reset_tokens` (opcional futuro).
 
 #### 4.2.4.5. Bounded Context Software Architecture Component Level Diagrams.
+<img src='img/B4_UserCont_Component.png'>
 
 #### 4.2.4.6. Bounded Context Software Architecture Code Level Diagrams.
 
 #### 4.2.4.6.1. Bounded Context Domain Layer Class Diagrams.
 
+<img src = 'img/B4_UserCont_DomainDiagram.png'>
+
 #### 4.2.4.6.2. Bounded Context Database Design Diagram.
 
+<img src = 'img/B4_UserCont_DataBaseDiagram.png'>
 
 ### 4.2.5. Bounded Context: <Bounded Context Content>
 #### 4.2.5.1. Domain Layer.
