@@ -316,17 +316,38 @@ Ahora, le hablamos un poco de la propuesta:
 ### 2.2.2. Registro de entrevistas
 
 
+#### Segmento Objetivo 1: Instituciones educativas
+
 | **Entrevista 1** |
+|------------------|
+| <strong>Nombre:</strong> Dayana Rojas Sosa |
+| <strong>Edad:</strong> 20 |
+| <strong>Procedencia:</strong> Lima |
+| <strong>Segmento:</strong> Instituciones Educativas |
+| **Resumen:** La entrevistada reconoce que a la hora de dar clases, la mayor parte del tiempo las ventanas están cerradas y siente molestias como alergias, mareos y dolores de cabeza. Menciona que tanto docentes como estudiantes suelen pasar varias horas en aulas con poca ventilación, lo que genera cansancio, falta de concentración y quejas frecuentes de sequedad en garganta. En general, afirma que no existe una cultura de preocuparse por la calidad del aire en la escuela, ya que rara vez se conversa del tema. Las medidas actuales son básicas, como abrir ventanas en los recreos o cuando el ambiente se siente “pesado”, sin sistemas de monitoreo ni purificación. Califica la calidad del aire en las aulas como “regular a mala”, mientras que en su casa la percibe como “mejor”, aunque solo por percepción. Si se confirmara que el aire en el aula está contaminado, expresaría preocupación por el impacto en el aprendizaje y la salud de los estudiantes. Considera importante monitorear niveles de CO₂, humedad y temperatura, ya que el exceso de dióxido de carbono puede afectar la atención. Espera que un sistema en tiempo real no solo muestre indicadores claros, sino que envíe alertas a docentes y directivos, e incluso pueda activar ventilación automática o recomendar pausas para ventilar. Señala que esta solución sería muy útil como herramienta pedagógica y de gestión, pues permitiría sensibilizar a la comunidad educativa y respaldar solicitudes de mejoras de infraestructura. Prefiere que la institución realice la inversión en los dispositivos y que exista una suscripción para reportes y alertas, con acceso desde pantallas en las aulas y aplicaciones móviles. Identifica como principales obstáculos la falta de presupuesto y la poca conciencia sobre la calidad del aire en interiores, pese a que en la escuela se pasa la mayor parte del día. |
+| <strong>Enlace de video:</strong> [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218664_upc_edu_pe/EdE1k7pQAmpIrnapz55HGJQBs9CxM6ZNVItXvDza7KO0_Q?e=AgIjc2&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218664_upc_edu_pe/EdE1k7pQAmpIrnapz55HGJQBs9CxM6ZNVItXvDza7KO0_Q?e=AgIjc2&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| <strong>Foto del entrevistado:</strong><br><img src="img/DayanaRojas.jpeg" alt="Entrevista - FatimaUrbina" height="200"/> |
+
+
+
+#### Segmento Objetivo 2: Instituciones coorporativas
+
+| **Entrevista 2** |
 |------------------|
 | <strong>Nombre:</strong> Fatima Urbina |
 | <strong>Edad:</strong> 24 |
 | <strong>Procedencia:</strong> Lima |
-| <strong>Segmento:</strong> Empleados de oficina en Lima |
+| <strong>Segmento:</strong> Instituciones Coorporativas |
 | <strong>Resumen:</strong> El entrevistado reconoce que la calidad del aire en Lima es un problema, pero afirma que en su entorno laboral casi no se conversa del tema, salvo cuando alguien menciona que “el aire está cargado”. Identifica que el aire es peor en la oficina que en la calle, ya que permanecen muchas horas con ventanas cerradas y aire acondicionado, lo que genera un ambiente “viciado”. Sus medidas actuales son improvisadas, como abrir ventanas cuando lo sienten necesario, sin purificadores ni sistemas de control. Señala que varios compañeros sufren molestias como dolor de cabeza, sequedad en la garganta, cansancio y falta de aire tras varias horas. Califica la calidad del aire en la oficina como “mala” y en su casa como “buena” (aunque solo por percepción). Frente a la posibilidad de saber que el aire en la oficina está contaminado, expresa preocupación y frustración, pues depende de que la empresa actúe. Le gustaría monitorear principalmente niveles de CO₂, seguidos por humedad y temperatura, y espera que un sistema en tiempo real no solo muestre gráficos, sino que envíe alertas y automatice ventilación o purificadores. Considera que una solución así sería útil y daría argumentos para convencer a la gerencia, siempre que los datos sean confiables y científicamente validados. Prefiere una compra única del dispositivo y una suscripción para reportes y alertas. Imagina usar el sistema con pantallas visibles en la oficina y acceso desde laptop o celular. Reconoce como principales obstáculos la confianza en los datos y la falta de voluntad de inversión de la empresa. Finalmente, resalta que aún falta conciencia sobre la contaminación del aire en interiores, pese a que es donde se pasa la mayor parte del tiempo. |
 | <strong>Enlace de video:</strong> [https://drive.google.com/file/d/1CH1QeU9kzvGa-IdbT46NIyWzq4bDmZ4m/view?usp=sharing](https://drive.google.com/file/d/1CH1QeU9kzvGa-IdbT46NIyWzq4bDmZ4m/view?usp=sharing) |
 | <strong>Foto del entrevistado:</strong><br><img src="img/entrevista_FatimaUrbina.png" alt="Entrevista - FatimaUrbina" height="200"/> |
 
+
+
 &nbsp;
+
+
+
 
 ### 2.2.3. Analisis de entrevistas
 
@@ -413,6 +434,7 @@ En esta sección se presentan los Empathy Mapping, esta herramienta nos ayudará
 
 5. **Ambientes Saludables:**
 Espacios en los que la calidad del aire está regulada y monitoreada constantemente para cumplir con los estándares de salud, lo que incluye niveles seguros de CO₂, humedad, y partículas en el aire.
+
 
 
 
