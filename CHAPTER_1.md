@@ -12,9 +12,9 @@ Oxaira es una startup que busca innovar en el campo de desarrollo de soluciones 
 | -------- | --------- | --------- | ---------- | ------------ |
 | <img src="img/renato-profile.JPG"> | Renato German Reyes Valenzuela | U20221B471 | La carrera de Ingeniería de Software en la UPC prepara a los estudiantes para poder desarrollar, mantener y gestionar soluciones basadas en Software | Soy Renato German Reyes Valenzuela, estudiante del 8vo ciclo de la carrera de Ingenieria de Software en la Universidad Peruana de Ciencias Aplicadas, a lo largo de la carrera adquirí habilidades para el desarrollo tanto de aplicaciones de Escritorio en C, C++, Java, Python; desarrollo y gestión de Base de Datos relacionales y no relacionales; Desarrollo de aplicaciones Web fullstack: Frontend (Vue, Angular, React, HTML, CSS y JavaScript); Backend (Java, python y C#) y gestión y administración de Bases de datos y Dispositivos cloud|
 ||Andres Fernando Rodriguez Zuluoeta|U202124213|La carrera de Ingeniería de Software de la UPC brinda las herramientas para que los alumnos conciban, desarrollen y lideren la implementación de sistemas software.|Tengo 21 años, tengo conocimiento de lenguaje de programación como C ++ y Python. Me considero una persona centrada y responsable al momento de realizar trabajos en equipo.||
-||Diego Miguel Ramirez Ortega| U202123548 | La Ingeniería de Software de la UPC prepara a los estudiantes para crear, desarrollar y dirigir la implementación de sistemas software. |Mi nombre es Diego Ramirez, tengo 22 años y estoy estudiando la carrera de Ingeniería de Software. Tengo conocimiento en C++, python y edición de vídeo. Estoy comprometido a completar las tareas que se me asignen a tiempo y apoyar en lo que pueda en el proyecto.||
-|||||||
-|||||||
+|<img src="img/Diego_Ramirez.jpeg"> |Diego Miguel Ramirez Ortega| U202123548 | La Ingeniería de Software de la UPC prepara a los estudiantes para crear, desarrollar y dirigir la implementación de sistemas software. |Mi nombre es Diego Ramirez, tengo 22 años y estoy estudiando la carrera de Ingeniería de Software. Tengo conocimiento en C++, python y edición de vídeo. Estoy comprometido a completar las tareas que se me asignen a tiempo y apoyar en lo que pueda en el proyecto.||
+|<img src="img/Luis_Angel.jpeg">| Luis Angel Anampa Lavado|u202218664|La carrera de Ingeniería de Software de la UPC brinda las bases para diseñar y construir soluciones de software de calidad.|Soy Luis Anampa, estudiante de Ing. de Software. Manejo Python, Angular y Spring Boot. Me gusta aprender nuevas tecnologías y trabajar en equipo.||
+||Johan Manuel Segura Martínez|u201910377|La carrera de Ingeniería de Software en la UPC forma ingenieros capaces de diseñar, implementar y escalar soluciones confiables y centradas en el usuario, integrando buenas prácticas de ingeniería, metodologías ágiles y servicios en la nube.|Estudiante de 9.º ciclo con enfoque en desarrollo full-stack y analítica de datos. Experiencia en PHP (Laravel), Angular, JavaScript/TypeScript, HTML/CSS, Node.js y Python; manejo de bases de datos relacionales (SQL Server, PostgreSQL). He trabajado en microservicios, APIs REST, integración con frontend moderno y construcción de dashboards. Intereses en IoT. Proactivo, orientado a resultados y a la mejora continua del código y la experiencia de usuario.||
 ## 1.2 Solution Profile
 AirQ es una propuesta de solución tecnológica orientada a enfrentar los problemas de evaluación de la calidad del aire en Lima, una de las ciudades más contaminadas del Perú y de América Latina. La propuesta busca monitorear ambientes cerrados utilizando dispositivos basados en IoT, capaces de capturar y transmitir datos sobre la calidad del aire en tiempo real. Posteriormente, los datos son procesados mediante una arquitectura en tres capas (presentación, aplicación y datos) para organizar la información y generar respuestas que faciliten la toma de decisiones en salud, confort y seguridad ambiental.
 
@@ -107,17 +107,16 @@ A partir de las suposiciones, se formulan hipótesis que guiarán el diseño y v
 
 <img src="./img/LeanUxCanvas.JPG">
 
-
 ## 1.3 Segmento Objetivo
 
-Para el desarrollo de AirQ se han identificado dos segmentos objetivos principales que orientarán la validación del problema y de la propuesta de valor:
+Para el desarrollo de **AirQ** se han identificado dos segmentos objetivos principales que orientarán la validación del problema y de la propuesta de valor:
 
-### **1. Familias urbanas preocupadas por la salud en el hogar**
-- **Perfil:** Viven en ciudades con altos niveles de contaminación (ejemplo: Lima Metropolitana). Tienen hijos pequeños, adultos mayores o familiares con problemas respiratorios (asma, alergias, bronquitis).  
-- **Necesidades:** Garantizar un ambiente seguro y saludable dentro del hogar. Obtener información clara sobre la calidad del aire.  
-- **Motivación:** Prevenir enfermedades, proteger a los miembros más vulnerables y mejorar la calidad de vida en el hogar.  
+### **1. Instituciones educativas**  
+- **Perfil:** Colegios, universidades e institutos donde estudiantes y docentes pasan varias horas en aulas cerradas con escasa ventilación. La comunidad educativa está expuesta a altos niveles de dióxido de carbono y condiciones ambientales que afectan la concentración y la salud.  
+- **Necesidades:** Contar con herramientas que permitan monitorear la calidad del aire en tiempo real dentro de las aulas, especialmente niveles de CO₂, humedad y temperatura, con alertas que faciliten decisiones rápidas para ventilar o activar sistemas de purificación.  
+- **Motivación:** Mejorar el rendimiento académico, proteger la salud de los estudiantes y docentes, y crear conciencia sobre la importancia del aire limpio en espacios donde se pasa gran parte del día.  
 
-### **2. Profesionales y trabajadores en oficinas / espacios compartidos**
-- **Perfil:** Pasan la mayor parte del día en oficinas cerradas, coworkings o espacios con poca ventilación. Se preocupan por su bienestar y productividad laboral.  
-- **Necesidades:** Monitorear la calidad del aire para evitar fatiga, problemas respiratorios o bajo rendimiento.  
-- **Motivación:** Mantener un ambiente de trabajo saludable que favorezca el desempeño, la concentración y la productividad.  
+### **2. Instituciones corporativas**  
+- **Perfil:** Empresas que operan en oficinas cerradas donde los colaboradores permanecen largas jornadas expuestos a aire viciado por falta de ventilación o exceso de uso de aire acondicionado. Se trata de organizaciones que buscan cuidar la salud y productividad de sus empleados.  
+- **Necesidades:** Disponer de un sistema confiable que muestre indicadores de calidad del aire, emita alertas preventivas y genere reportes para respaldar la toma de decisiones de infraestructura y salud ocupacional.  
+- **Motivación:** Incrementar el bienestar y la productividad laboral, reducir el ausentismo por problemas de salud asociados al aire interior y demostrar compromiso con el cuidado del ambiente laboral.  
