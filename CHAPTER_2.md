@@ -351,6 +351,18 @@ Ahora, le hablamos un poco de la propuesta:
 
 ### 2.2.3. Analisis de entrevistas
 
+**Segmento Objetivo 1: Instituciones Educativas**
+
+En este segmento se evidencia una baja conciencia institucional respecto a la calidad del aire, tratándose como un problema secundario frente a otras prioridades. Sin embargo, los síntomas reportados (cansancio, alergias, dolor de cabeza) muestran que el impacto es real en el aprendizaje y la salud. El interés de Dayana en indicadores como CO₂, humedad y temperatura refleja una apertura a soluciones tecnológicas, pero también un vacío: no existen mecanismos formales de monitoreo, solo acciones improvisadas.
+
+Esto revela una oportunidad clara: introducir sistemas de medición y alerta no solo como solución sanitaria, sino como herramienta pedagógica y de gestión. La barrera principal es presupuestal; sin embargo, si se vincula con beneficios académicos (mejora en la concentración, reducción de malestares) podría justificarse como inversión estratégica.
+
+**Segmento Objetivo 2: Instituciones Corporativas**
+
+En el entorno corporativo la situación es distinta: existe mayor conciencia de que el aire en oficinas es malo, pero la responsabilidad recae en la empresa, lo que genera frustración en los trabajadores. Aquí la demanda no es tanto la sensibilización, sino la credibilidad de los datos: si el sistema no tiene respaldo científico, difícilmente logrará convencer a la gerencia.
+
+Esto plantea que el valor no solo está en el monitoreo, sino en la validez técnica y la capacidad de convertir la información en argumentos de negocio (productividad, bienestar laboral, reducción de ausentismo). La barrera es doble: confianza en la tecnología y voluntad de inversión empresarial.
+
 ## 2.3. Needfindig
 ### 2.3.1. User Personas
 En esta sección, se incluyen las fichas de User Personas que representan arquetipos detallados de los segmentos objetivo definidos para nuestro sitio web. Estos arquetipos se han creado a partir de un análisis de las entrevistas que hemos realizado con usuarios reales y un estudio comparativo de la competenecia, con el objetivo de capturar las características, y comportamientos de nuestros usuarios.
@@ -434,6 +446,7 @@ En esta sección se presentan los Empathy Mapping, esta herramienta nos ayudará
 
 5. **Ambientes Saludables:**
 Espacios en los que la calidad del aire está regulada y monitoreada constantemente para cumplir con los estándares de salud, lo que incluye niveles seguros de CO₂, humedad, y partículas en el aire.
+
 
 
 
