@@ -24,7 +24,7 @@ En el mercado actual, varias soluciones buscan monitorear la calidad del aire en
       <th colspan="2">Competidores</th>
       <th>
         AirQ<br>
-        <img src="img/airq.png" width="200" alt="airq" />
+        <img src="img/LogoOxaira.jpeg" width="200" alt="airq" />
       </th>
       <th>
         Awair<br>
@@ -434,6 +434,7 @@ En esta sección se presentan los Empathy Mapping, esta herramienta nos ayudará
 
 5. **Ambientes Saludables:**
 Espacios en los que la calidad del aire está regulada y monitoreada constantemente para cumplir con los estándares de salud, lo que incluye niveles seguros de CO₂, humedad, y partículas en el aire.
+
 
 
 
