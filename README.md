@@ -19,8 +19,8 @@
 | Apellidos y Nombres      | Código de alumno |
 |--------------------------|------------------|
 | Reyes Valenzuela, Renato German     | u20221b471        |
-| [alumno2]  | [codigo2]        |
-| [alumno3]  | [codigo3]        |
+| Ramirez Ortega, Diego Miguel  | u202123548        |
+| Anampa Lavado, Luis Angel  | u202218664        |
 | [alumno4]  | [codigo4]        |
 | [alumno5]  | [codigo5]        |
 
@@ -30,7 +30,7 @@
 | Versión | Fecha | Autor | Descripción de modificación |
 |---------|-------|-------|-----------------------------|
 |   TB1   |    dd/09/2025   |   Renato German Reyes Valenzuela    |                             |
-|   TB1   |    dd/09/2025   |   Luis Angel Anampa Lavado          |                             |
+|   TB1   |    dd/09/2025   |   Luis Angel Anampa Lavado          | Impact Mapping, User Personas, event storming  |
 |   TB1   |    dd/09/2025   |   Andres Rodriguez                  |                             |
-|   TB1   |    dd/09/2025   |   Diego Ramirez                     |                             |
+|   TB1   |    dd/09/2025   |   Diego Miguel Ramirez Ortega       |                             |
 |   TB1   |    dd/09/2025   |   Johan segura                      |                             |
