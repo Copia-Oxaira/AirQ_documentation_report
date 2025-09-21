@@ -344,15 +344,108 @@ Después de identificar nuestros bounded contexts a través del EventStorming, p
 #### 4.2.3.6.2. Bounded Context Database Design Diagram.
 <img src= "img/Payment%20Management%20—%20ER.png">
 
-### 4.2.4. Bounded Context: <Bounded Context User Profile>
+### 4.2.4. Bounded Context: User Profile <Bounded Context User Profile>
+
 #### 4.2.4.1. Domain Layer.
+Se identificaron en la capa del dominio un entidad/aggregate esencial para la gestion del perfil del usuario:
+
+**Aggregate User:**
+| Nombre | Tipo              | Propósito                                               |
+|--------|-------------------|---------------------------------------------------------|
+| User   | Aggregate/Entity  | Define los datos a modificar en el perfil del usuario. |
+
+**Atributos de User:**
+| Nombre   | Tipo de dato | Visibilidad | Propósito                                     |
+|----------|--------------|-------------|-----------------------------------------------|
+| Id       | Long         | Private     | Identificador único del usuario dentro del Sistema. |
+| UserName | String       | Private     | Nombre de usuario único.                      |
+| Password | String       | Private     | Contraseña cifrada para autenticación.        |
+| Email    | String       | Private     | Correo electrónico asociado.                  |
+| PhoneNumber    | int       | Private     | Numero de contacto del usuario                 |
+| Role    | Enum       | Private     | Rol del usuario                |
+
+**Métodos de User:**
+| Nombre          | Tipo de retorno | Visibilidad | Propósito                                                |
+|-----------------|-----------------|-------------|----------------------------------------------------------|
+| updateProfile   | Void            | Public      | Actualiza los datos del Usuario                          |
+| getProfile      | User            | Public      | Retorna los datos del perfil del usuario                 |
+| changePassword  | Void            | Public      | Permite modificar la contraseña del usuario              |
+
+
+
+
+
 #### 4.2.4.2. Interface Layer.
+
+**Clase UserController:**
+
+| Nombre | Tipo              | Propósito                                               |
+|--------|-------------------|---------------------------------------------------------|
+| UserController   | Controller  | Permite acceder y modificar atributos del usuario autenticado en la plataforma.. |
+
+
+**Métodos de UserController:**
+| Nombre        | Tipo de retorno | Visibilidad | Propósito                                     |
+|---------------|-----------------|-------------|-----------------------------------------------|
+| getProfile    | IActionResult   | Public      | Retorna los datos del usuario autenticado.    |
+| upgradeToPremium  | IActionResult   | Public      | Cambia el tipo de cuenta del usuario a Premium.   |
+| changePassword  | IActionResult   | Public      | Cambia la contraseña del usuario autenticado.   |
+
 #### 4.2.4.3. Application Layer.
+### 4.2.4.3. Application Layer
+
+**Patrón:** CQRS liviano con *Use Cases* orquestando el dominio.
+
+**Use Cases (Commands/Queries):**
+- `GetProfileQuery` → `UserProfileDto`
+- `UpdateProfileCommand` → `UserProfileDto`
+- `ChangePasswordCommand` → `void`
+
+**Orquestación (ejemplos):**
+- **UpdateProfileCommandHandler**
+  1. Carga `User` por `UserId` (Repo).
+  2. Invoca `user.updateProfile(newEmail, newUserName, newPhone)`.
+  3. Verifica unicidad (`UserUniquenessChecker`).
+  4. Persiste (transacción).
+  5. Publica `UserProfileUpdated`.
+
+- **ChangePasswordCommandHandler**
+  1. Carga `User`.
+  2. `user.changePassword(current, new, passwordPolicy, hasher)`.
+  3. Persiste y publica `UserPasswordChanged`.
+
+**Servicios/Policies de aplicación:**
+- `PasswordHasher` (Argon2id/bcrypt)
+- `PasswordPolicy` (complejidad, historial opcional)
+- `UserUniquenessChecker` (consulta por username/email)
+- `AuditService` (graba eventos de auditoría)
+- `Mapper` (Domain → DTO)
+
+**Eventos de Dominio:**
+- `UserProfileUpdated { userId, changedFields }`
+- `UserPasswordChanged { userId}`
+
+**Cross-cutting:**
+- Autorización: *Owner* o *Admin* para auditoría.
+- Idempotencia (vía `If-Match` ETag opcional).
+- Observabilidad: métricas `user_profile_update_total`, latencias.
+
+
 #### 4.2.4.4. Infrastructure Layer.
+**Persistencia:**
+- `UserRepository` (ORM: Prisma/EF/Hibernate).
+- Tabla `users` (ver diagrama DB).
+- Índices únicos: `user_name`, `email`.
+- Tabla `password_reset_tokens` (opcional futuro).
+
 #### 4.2.4.5. Bounded Context Software Architecture Component Level Diagrams.
+
 #### 4.2.4.6. Bounded Context Software Architecture Code Level Diagrams.
+
 #### 4.2.4.6.1. Bounded Context Domain Layer Class Diagrams.
+
 #### 4.2.4.6.2. Bounded Context Database Design Diagram.
+
 
 ### 4.2.5. Bounded Context: <Bounded Context Content>
 #### 4.2.5.1. Domain Layer.
