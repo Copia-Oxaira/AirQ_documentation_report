@@ -5,7 +5,7 @@
 
 
 <p align="center">
-  <img src="img/UPC_logo_transparente.png" style="width:500px; height:auto;">
+  <img src="img/UPC_logo_transparente.png" style="width:250px; height:auto;">
 </p>
 
 # Desarrollo de Soluciones IOT
