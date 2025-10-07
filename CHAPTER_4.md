@@ -105,7 +105,7 @@ Después de identificar nuestros bounded contexts a través del EventStorming, p
 
 ## 4.2. Tactical-Level Domain-Driven Design
 
-### 4.2.1. Bounded Context: <Bounded Context IAM>
+### 4.2.1. Bounded Context: < Bounded Context IAM >
 #### 4.2.1.1. Domain Layer.
 
 * **Entidades principales**
