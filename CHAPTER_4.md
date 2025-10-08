@@ -105,7 +105,7 @@ Después de identificar nuestros bounded contexts a través del EventStorming, p
 
 ## 4.2. Tactical-Level Domain-Driven Design
 
-### 4.2.1. Bounded Context: <Bounded Context IAM>
+### 4.2.1. Bounded Context: Bounded Context IAM
 #### 4.2.1.1. Domain Layer.
 
 * **Entidades principales**
@@ -183,7 +183,7 @@ Después de identificar nuestros bounded contexts a través del EventStorming, p
 
 <img src="img/BC1_DatabaseDiagram.JPG">
 
-### 4.2.2. Bounded Context: <Bounded Context Subscription>
+### 4.2.2. Bounded Context: Subscription
 #### 4.2.2.1. Domain Layer.
 
 ### 4.2.2. Bounded Context: Subscription Management
@@ -272,7 +272,7 @@ Después de identificar nuestros bounded contexts a través del EventStorming, p
 <img src= "img/Subscription%20Management%20—%20ER.png">
 
 
-### 4.2.3. Bounded Context: Payment Management
+### 4.2.3. Bounded Context: Payment
 #### 4.2.3.1. Domain Layer.
 **Propósito:** Orquestar el checkout con el PSP, registrar transacciones, emitir comprobantes y exponer el historial de pagos.
 
@@ -344,7 +344,7 @@ Después de identificar nuestros bounded contexts a través del EventStorming, p
 #### 4.2.3.6.2. Bounded Context Database Design Diagram.
 <img src= "img/Payment%20Management%20—%20ER.png">
 
-### 4.2.4. Bounded Context: User Profile <Bounded Context User Profile>
+### 4.2.4. Bounded Context: User Profile
 
 #### 4.2.4.1. Domain Layer.
 Se identificaron en la capa del dominio un entidad/aggregate esencial para la gestion del perfil del usuario:
@@ -451,7 +451,7 @@ Se identificaron en la capa del dominio un entidad/aggregate esencial para la ge
 
 <img src = 'img/B4_UserCont_DataBaseDiagram.png'>
 
-### 4.2.5. Bounded Context: <Bounded Context Content>
+### 4.2.5. Bounded Context: Content
 #### 4.2.5.1. Domain Layer.
 - **Entidades principales:**
   - `ContentRestriction`: define políticas y reglas sobre qué contenido puede ser accedido según rol, suscripción o condiciones del sistema.
@@ -533,7 +533,7 @@ Se identificaron en la capa del dominio un entidad/aggregate esencial para la ge
 
 <img src="img/BC5_DatabaseDiagram.JPG">
 
-### 4.2.6. Bounded Context: <Bounded Context Notification>
+### 4.2.6. Bounded Context: Notification
 
 En este contexto, **AirQ** define los elementos fundamentales para la gestión de **notificaciones y comunicación** dentro del producto.
 
@@ -649,7 +649,7 @@ Implementación de persistencia y servicios externos:
 
 <img src="img/BoundedContextNotification_DatabaseDesignDiagram.png">
 
-### 4.2.7. Bounded Context: <Bounded Context Support>
+### 4.2.7. Bounded Context: Support
 #### 4.2.7.1. Domain Layer.
 
 El **Domain Layer** define las entidades, objetos de valor y servicios de dominio que representan el conocimiento central del contexto de soporte.
@@ -732,6 +732,7 @@ El **Infrastructure Layer** se encarga de la persistencia de datos y la integrac
 #### 4.2.7.6.2. Bounded Context Database Design Diagram.
 
 <img src="img/BC7_DatabaseDiagram.JPG">
+
 
 
 
