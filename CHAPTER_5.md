@@ -1,6 +1,15 @@
 # Capítulo V: Solution UI/UX Design
 ## 5.1. Style Guidelines.
 ### 5.1.1. General Style Guidelines.
+
+<img src="./img/style_guideline/style_guideline_1.JPG">
+<img src="./img/style_guideline/style_guideline_2.JPG">
+<img src="./img/style_guideline/style_guideline_3.JPG">
+<img src="./img/style_guideline/style_guideline_4.JPG">
+<img src="./img/style_guideline/style_guideline_5.JPG">
+<img src="./img/style_guideline/style_guideline_6.JPG">
+
+
 ### 5.1.2. Web, Mobile and IoT Style Guidelines.
 ## 5.2. Information Architecture.
 La arquitectura de información de **Oxaira – AirQ** se basa en la claridad, la coherencia y la facilidad de acceso al contenido.  
@@ -84,7 +93,47 @@ El modelo de navegación está orientado a la **eficiencia cognitiva del usuario
 
 ## 5.4. Applications UX/UI Design.
 ### 5.4.1. Applications Wireframes.
+
+<img src="./img/wireframes_front/Wireframe_login.JPG">
+<img src="./img/wireframes_front/Wireframe_register.JPG">
+<img src="./img/wireframes_front/Wireframe_dashboard.JPG">
+<img src="./img/wireframes_front/Wireframe_reporte.JPG">
+<img src="./img/wireframes_front/Wireframe_notificaciones.JPG">
+<img src="./img/wireframes_front/Wireframe_perfil.JPG">
+<img src="./img/wireframes_front/Wireframe_ajustes.JPG">
+
 ### 5.4.2. Applications Wireflow Diagrams.
+
+<img src="./img/Wireflow_diagram/wireflow_1.JPG">
+<img src="./img/Wireflow_diagram/wireflow_2.JPG">
+
 ### 5.4.2. Applications Mock-ups.
+
+<img src="./img/Mockups_front/Mockups_login.JPG">
+<img src="./img/Mockups_front/Mockups_login.JPG">
+<img src="./img/Mockups_front/Mockups_register.JPG">
+<img src="./img/Mockups_front/Mockups_dashboard.JPG">
+<img src="./img/Mockups_front/Mockups_reporte.JPG">
+<img src="./img/Mockups_front/Mockups_notificaciones.JPG">
+<img src="./img/Mockups_front/Mockups_ajustes.JPG">
+
 ### 5.4.3. Applications User Flow Diagrams.
+
+1. Ver Metricas de sensores:
+    - Register -> Dashboard 
+    - Login -> Dashboard
+2. Generar Reporte:
+    - Register -> Dashboard -> Reportes
+    - Login -> Dashboard -> Reportes
+3. Editar Perfil:
+    - Register -> Dashboard -> Mi Perfil
+    - Login -> Dashboard -> Mi Perfil
+3. Ajustes:
+    - Register -> Dashboard -> Ajustes
+    - Login -> Dashboard -> Ajustes
+3. Ver Notificaciones:
+    - Register -> Dashboard -> Notificaciones
+    - Login -> Dashboard -> Notificaciones
+
+
 ## 5.5. Applications Prototyping
