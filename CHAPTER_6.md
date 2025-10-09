@@ -496,6 +496,28 @@ En esta sección, se presentan los commits realizados en el repositorio de la la
 #### 6.2.1.6. Execution Evidence for Sprint Review.
 #### 6.2.1.7. Services Documentation Evidence for Sprint Review.
 #### 6.2.1.8. Software Deployment Evidence for Sprint Review.
+
+Durante el primer sprint, desarrollamos y desplegamos la landing page del proyecto. El despliegue lo llevó a cabo uno de nuestros integrantes, ya que el proceso no tomaba más de cinco minutos. Utilizamos **Vercel** como plataforma de despliegue, realizando varias pruebas en la rama "develop" antes de proceder con la rama "main".
+
+**Pasos para el despliegue:**
+
+1. Creación de cuenta en **Vercel**.
+2. Selección de la opción **"Add new website"** para elegir el proyecto a desplegar.
+
+   ![alt text](img/Paso1.jpeg)
+
+3. Selección de la rama **"main"** y clic en el botón **"Deploy"**.
+
+   ![alt text](img/Paso3.jpeg)
+
+4. Ultima pestaña con la **landing page** desplegada.
+
+   ![alt text](img/Paso4.jpeg)
+
+5. **Abrir el link del despliegue:**  
+[https://carpool-smoky.vercel.app/home](https://carpool-smoky.vercel.app/home) ![alt text](img/Paso6.jpeg)
+
+
 #### 6.2.1.9. Team Collaboration Insights during Sprint.
 
 
