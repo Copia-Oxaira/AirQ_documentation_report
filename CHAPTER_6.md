@@ -1,0 +1,440 @@
+# Capítulo VI: Product Implementation, Validation & Deployment
+## 6.1. Software Configuration Management.
+### 6.1.1. Software Development Environment Configuration.
+
+Para el desarrollo del proyecto AirQ, el equipo utilizó un conjunto específico de herramientas de software organizadas según las diferentes actividades del ciclo de vida del producto digital. A continuación se detallan los productos utilizados, su propósito específico y las rutas de acceso correspondientes:
+
+#### Project Management
+- **Trello**: Gestión de tareas y sprints
+  - **Propósito**: Organización del backlog, seguimiento de historias de usuario y gestión de sprints del proyecto AirQ
+  - **URL**: https://trello.com/invite/b/68b268f6cd7670e33854ce0b/ATTI324dcc1725980d7b50db48028f9a9c94A35B2753/airq
+
+#### Requirements Management  
+- **Documentación en Markdown**: Especificación de requerimientos
+  - **Propósito**: Documentación detallada de historias de usuario (HU) y criterios de aceptación según metodología ágil
+  - **Ubicación**: CHAPTER_3.md del repositorio de documentación
+  - **Referencia**: User Stories HU001-HU019 organizadas por epics (Autenticación, Monitoreo, Soporte, Pagos, Administración, Respuesta y Restricciones)
+
+#### Product UX/UI Design
+- **Figma**: Diseño de interfaces y wireframes
+  - **Propósito**: Creación de wireframes para Landing Page, diseño de componentes UI y prototipado de interfaces de usuario
+  - **URL**: https://www.figma.com/design/Gz6XZWUKpGD1uiN7xEQgWa/Landing-Page---Wireframes?node-id=0-1&t=cHcWThcImZzHrM6d-1
+
+#### Software Development
+
+**IDEs y Editores:**
+- **Visual Studio Code**: IDE principal para desarrollo frontend
+  - **Propósito**: Desarrollo de componentes Angular con TypeScript, HTML, CSS y JavaScript
+  - **Descarga**: https://code.visualstudio.com/
+- **IntelliJ IDEA**: IDE para desarrollo backend
+  - **Propósito**: Desarrollo del backend con Spring Boot y Java
+  - **Descarga**: https://www.jetbrains.com/idea/
+- **pgAdmin4**: Administración de base de datos
+  - **Propósito**: Gestión y administración de la base de datos PostgreSQL
+  - **Descarga**: https://www.pgadmin.org/download/
+
+**Tecnologías y Frameworks:**
+- **Angular con TypeScript**: Framework frontend
+- **Spring Boot**: Framework backend
+- **HTML, CSS, JavaScript**: Tecnologías web estándar
+- **PostgreSQL**: Sistema de gestión de base de datos
+
+#### Software Testing
+- **Postman**: Testing de APIs REST
+  - **Propósito**: Pruebas de integración, documentación de endpoints y validación de servicios REST
+  - **Descarga**: https://www.postman.com/downloads/
+
+#### Software Deployment
+- **Estado actual**: No se ha implementado despliegue automático aún
+- **Próximos pasos**: Implementación de CI/CD pipeline con GitHub Actions
+
+#### Software Documentation
+- **Markdown en GitHub**: Documentación técnica
+  - **Propósito**: Documentación de código, README files y documentación técnica del proyecto
+  - **Ubicación**: Repositorios GitHub del proyecto AirQ
+
+#### Productos Desarrollados en el Sprint
+
+Los productos desarrollados en este Sprint fueron los siguientes:
+
+1. **Landing page (100%)**: Página de presentación del proyecto, usada para mostrar la descripción del producto, de los integrantes del equipo, preguntas frecuentes y métodos de contacto para adquirir el producto AirQ.
+
+2. **Base de datos (60%)**: Usada para el almacenamiento y persistencia de datos de la aplicación, guarda los datos tanto del frontend como de los sensores a utilizar
+
+3. **Frontend (30%)**: La capa de Presentación, donde se puede interactuar con la información de los sensores y la manipulación de los mismos. Es la interfaz principal por medio del cual el usuario puede interactuar con el funcionamiento de la aplicación
+
+4. **Backend (30%)**: Es la capa de Aplicación, comunica el frontend con la base de datos y permite los procedimientos internos de cálculo de parámetros de los sensores, edición de permisos, generación de archivos y demás.
+
+
+
+### 6.1.2. Source Code Management.
+
+Para el desarrollo del Sprint 1 se utilizó GitHub como plataforma de gestión de los repositorios, así como los comandos git. El equipo implementó un esquema de organización basado en GitFlow para el control de versiones y gestión de código fuente.
+
+#### URLs de Repositorios GitHub
+
+- **Landing Page**: https://github.com/Oxaira/AirQ_LandingPage.git
+- **Frontend Web Application**: https://github.com/Oxaira/AirQ_Frontend.git
+- **Backend Web Services**: https://github.com/Oxaira/AirQ_Backend.git
+- **Mobile Application**: No implementada aún (próximos sprints)
+
+#### GitFlow Workflow Implementation
+
+**Branch Structure:**
+- `main`: Rama principal para producción
+- `develop`: Rama de desarrollo integrado
+- `feature/*`: Ramas para nuevas funcionalidades
+- `release/*`: Ramas para preparar releases
+- `hotfix/*`: Ramas para correcciones urgentes
+
+**Feature Branch Conventions:**
+Las ramas de funcionalidades se organizan según los Bounded Contexts identificados en el proyecto:
+
+- `feature/BC1-user-management`: Para bounded context de gestión de usuarios y autenticación
+- `feature/BC2-sensor-monitoring`: Para bounded context de monitoreo de sensores
+- `feature/BC3-alert-system`: Para bounded context de sistema de alertas y notificaciones
+- `feature/BC4-report-generation`: Para bounded context de generación de reportes
+- `feature/BC5-payment-management`: Para bounded context de gestión de pagos
+- `feature/BC6-subscription-management`: Para bounded context de gestión de suscripciones
+
+**Release Branch Conventions:**
+- `release/v1.0.0`: Para release mayor
+- `release/v1.1.0`: Para release menor
+- `release/v1.0.1`: Para release de parche
+
+**Hotfix Branch Conventions:**
+- `hotfix/critical-security-fix`: Para correcciones críticas de seguridad
+- `hotfix/production-bug-fix`: Para bugs críticos en producción
+
+#### Semantic Versioning
+
+El proyecto AirQ implementa Semantic Versioning (SemVer) para el versionado de releases:
+
+- **Major (X.0.0)**: Cambios incompatibles con versiones anteriores
+- **Minor (X.Y.0)**: Nuevas funcionalidades compatibles hacia atrás
+- **Patch (X.Y.Z)**: Correcciones de bugs compatibles
+
+**Versión actual**: v1.0.0 (Sprint 1)
+
+#### Conventional Commits
+
+El equipo adoptó Conventional Commits para mantener mensajes de commit consistentes y automatizar la generación de changelogs:
+
+**Prefijos utilizados:**
+- `feat:`: Nueva funcionalidad
+- `fix:`: Corrección de bug
+
+**Ejemplos de uso:**
+- `feat(BC1): add user authentication system`
+- `fix(BC2): resolve sensor data parsing issue`
+- `feat(BC3): implement alert notification system`
+- `fix(BC4): correct report generation logic`
+
+#### Organización por Bounded Contexts
+
+La estructura de GitFlow se organiza según los Bounded Contexts identificados en el dominio del proyecto AirQ:
+
+- **BC1: User Management**: Gestión de usuarios, autenticación y autorización
+- **BC2: Sensor Monitoring**: Monitoreo en tiempo real de sensores de calidad del aire
+- **BC3: Alert System**: Sistema de notificaciones y alertas automáticas
+- **BC4: Report Generation**: Generación de reportes periódicos y análisis de datos
+- **BC5: Payment Management**: Gestión de pagos y transacciones (próximos sprints)
+- **BC6: Subscription Management**: Gestión de suscripciones y planes (próximos sprints)
+
+Esta organización permite un desarrollo modular y facilita la colaboración entre miembros del equipo asignados a diferentes contextos del dominio.
+
+
+### 6.1.3. Source Code Style Guide & Conventions.
+
+En el proyecto **AirQ**, el equipo adoptó un conjunto de convenciones y guías de estilo que garantizan la **consistencia, legibilidad y mantenibilidad** del código fuente en todos los componentes del sistema, incluyendo el *Landing Page*, el *Frontend* y el *Backend*.
+
+Todos los identificadores, variables y elementos del código se nombran en **idioma inglés**, siguiendo prácticas recomendadas para desarrollo colaborativo internacional y estándares globales de programación.
+
+### **General Naming Conventions**
+
+Se estableció el uso de **camelCase** para variables, funciones y atributos, mientras que las clases y componentes siguen la convención **PascalCase**.
+Las constantes se nombran utilizando **UPPER_SNAKE_CASE** y los nombres de archivos en **kebab-case**.
+Los nombres deben ser descriptivos, concisos y representar claramente la función o responsabilidad del elemento.
+
+| Elemento                  | Convención de nombre | Ejemplo                      |
+| ------------------------- | -------------------- | ---------------------------- |
+| Variables y funciones     | camelCase            | `passwordSalt`, `getEmail()` |
+| Clases y componentes      | PascalCase           | `IAMController`, `UsersRepository` |
+| Archivos                  | kebab-case           | `login.component.ts`            |
+| Tablas en base de datos   | snake_case           | `registros_sensor`              |
+| Columnas en base de datos | snake_case           | `is_active`, `password_hash`   |
+
+---
+
+### **Landing Page (HTML, CSS, JavaScript)**
+
+Para la Landing Page se aplicaron convenciones de estilo basadas en estándares reconocidos:
+
+* **HTML Style Guide and Coding Conventions**
+* **Google HTML/CSS Style Guide**
+
+**Buenas prácticas aplicadas:**
+
+* Uso correcto de etiquetas semánticas (`<header>`, `<main>`, `<section>`, `<footer>`).
+* Clases CSS en minúsculas y separadas por guiones (`.main-container`, `.button-primary`).
+* Separación clara entre contenido (HTML), estilo (CSS) y comportamiento (JS).
+* Comentarios descriptivos en inglés.
+* Código validado según estándares HTML5 y CSS3.
+
+---
+
+### **Frontend (Angular con TypeScript)**
+
+En el Frontend se aplicaron las convenciones de:
+
+* **Angular Style Guide**
+* **Google TypeScript Style Guide**
+
+**Buenas prácticas aplicadas:**
+
+* Organización modular en carpetas `/components`, `/services`, `/models` y `/views`.
+* Componentes terminan con el sufijo `Component` (`LoginComponent`, `HomeComponent`).
+* Evitar variables globales, preferir inyección de dependencias.
+* Documentación de componentes con comentarios JSDoc (`/** */`).
+
+---
+
+### **Backend (Java Spring Boot)**
+
+El Backend se desarrolló en **Java 17 con Spring Boot**, siguiendo:
+
+* **Google Java Style Guide**
+* Principios de **Domain-Driven Design (DDD)**, con organización por *bounded contexts*.
+
+**Buenas prácticas aplicadas:**
+
+* Clases y servicios nombrados con patrón `Entidad + Tipo` (`UsersRepository`, `IAMService`).
+* Métodos descriptivos con verbos (`findByUsername()`, `existsByUsername()`).
+* Anotaciones estándar de Spring (`@Service`, `@Repository`, `@Controller`).
+* Documentación con Javadoc para clases y métodos críticos.
+* Código estructurado según SOLID y Clean Architecture.
+
+**Estructura de carpetas típica por bounded context:**
+
+```
+/domain
+/application
+/infrastructure
+/interfaces
+```
+
+---
+
+### **Base de Datos (PostgreSQL)**
+
+El modelo de datos sigue convenciones SQL:
+
+* **snake_case** para tablas y columnas.
+* Nombres en inglés y en plural para tablas (`users`, `reportes_generados`).
+* Claves primarias con sufijo `_id` (`roles_id`, `permisos_id`).
+* Claves foráneas siguiendo patrón: `fk_<tabla>_<columna>`.
+
+---
+
+### **Resumen**
+
+La adopción de estas guías y convenciones asegura que **todo el código de AirQ sea consistente, legible, escalable y fácil de mantener**, facilitando la colaboración entre los desarrolladores y reduciendo errores en futuras iteraciones del proyecto.
+
+
+### 6.1.4. Software Deployment Configuration.
+
+Para este Sprint solo se considera el despliegue del landing page por medio de Github.
+
+- URL: 
+
+## 6.2. Landing Page, Services & Applications Implementation.
+### 6.2.1. Sprint 1
+#### 6.2.1.1. Sprint Planning 1.
+
+| Sprint 1                  | Sprint 1 |
+| ------------------------- | -------- |
+| Sprint Planning Background | Desarrollo del MVP para validación inicial del concepto AirQ |
+| Date | 27/09/2024 |
+| Time | 8:00 PM |
+| Location | Discord (Virtual) |
+| Prepared By | Renato German Reyes Valenzuela |
+| Attendees (to planning meeting) | Renato German Reyes Valenzuela, Andres Fernando Rodriguez Zuluoeta, Diego Miguel Ramirez Ortega, Luis Angel Anampa Lavado, Johan Manuel Segura Martínez |
+| Sprint n – 1 Review Summary | N/A (Primer sprint) |
+| Sprint n – 1 Retrospective Summary | N/A (Primer sprint) |
+| Sprint Goal & User Stories | Implementar Landing Page funcional (100%) y arquitectura base del sistema (30% Frontend y Backend) |
+| Sprint 1 Goal | Completar Landing Page y establecer la base técnica para el sistema de monitoreo de calidad del aire |
+| Sprint 1 Velocity | 25 story points |
+| Sum of Story Points | 25 |
+
+#### User Stories Incluidas en Sprint 1
+
+| User Story ID | Título | Story Points | Prioridad | Descripción |
+|---------------|--------|--------------|-----------|-------------|
+| HU001 | Registro de usuario | 5 | Alta | Sistema de registro con validación de datos |
+| HU002 | Inicio de sesión | 3 | Alta | Autenticación segura de usuarios |
+| HU003 | Gestión de perfil de usuario | 3 | Alta | Visualización y edición de información personal |
+| HU004 | Recepción de información de Sensores | 8 | Alta | Dashboard básico para visualización de datos |
+| HU008 | Notificaciones de calidad del aire | 5 | Alta | Sistema de alertas básico |
+| HU011 | FAQ | 1 | Media | Sección de preguntas frecuentes |
+
+**Total Story Points**: 25
+**Objetivo del Sprint**: Establecer la base funcional del sistema con Landing Page completa y funcionalidades core de autenticación y monitoreo básico.
+
+
+#### 6.2.1.2. Aspect Leaders and Collaborators.
+
+| Rol | Asignado a |
+|-----|------------|
+| Scrum Master | Renato German Reyes Valenzuela |
+| Product Owner | Luis Angel Anampa Lavado |
+| Developers | Andres Fernando Rodriguez Zuluoeta, Diego Miguel Ramirez Ortega, Johan Manuel Segura Martínez |
+#### 6.2.1.3. Sprint Backlog 1.
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="8">Sprint 1 - AirQ Development</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Estimation (Hours)</th>
+            <th>Story Points</th>
+            <th>Assigned To</th>
+            <th>Bounded Context</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>SB001</td>
+            <td>Landing Page Development</td>
+            <td>Desarrollo completo de la página de presentación con información del producto, equipo y contacto</td>
+            <td>16</td>
+            <td>5</td>
+            <td>Renato German Reyes Valenzuela</td>
+            <td>Marketing</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>SB002</td>
+            <td>User Registration System</td>
+            <td>Implementar sistema de registro de usuarios con validación de datos (HU001)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>BC1 - User Management</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>SB003</td>
+            <td>User Authentication System</td>
+            <td>Desarrollar sistema de inicio de sesión seguro (HU002)</td>
+            <td>8</td>
+            <td>3</td>
+            <td>Luis Angel Anampa Lavado</td>
+            <td>BC1 - User Management</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>SB004</td>
+            <td>User Profile Management</td>
+            <td>Crear funcionalidad de gestión de perfil de usuario (HU003)</td>
+            <td>8</td>
+            <td>3</td>
+            <td>Andres Fernando Rodriguez Zuluoeta</td>
+            <td>BC1 - User Management</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>SB005</td>
+            <td>Sensor Data Dashboard</td>
+            <td>Desarrollar dashboard básico para visualización de datos de sensores (HU004)</td>
+            <td>20</td>
+            <td>8</td>
+            <td>Diego Miguel Ramirez Ortega</td>
+            <td>BC2 - Sensor Monitoring</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>SB006</td>
+            <td>Air Quality Notifications</td>
+            <td>Implementar sistema básico de notificaciones de calidad del aire (HU008)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Renato German Reyes Valenzuela</td>
+            <td>BC3 - Alert System</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>SB007</td>
+            <td>FAQ Section</td>
+            <td>Crear sección de preguntas frecuentes en Landing Page (HU011)</td>
+            <td>4</td>
+            <td>1</td>
+            <td>Andres Fernando Rodriguez Zuluoeta</td>
+            <td>Support</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>SB008</td>
+            <td>Database Schema Design</td>
+            <td>Diseñar esquema de base de datos para usuarios y sensores</td>
+            <td>8</td>
+            <td>3</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>Infrastructure</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>SB009</td>
+            <td>Backend API Development</td>
+            <td>Desarrollar APIs REST básicas para autenticación y datos de sensores</td>
+            <td>16</td>
+            <td>6</td>
+            <td>Luis Angel Anampa Lavado</td>
+            <td>Backend Services</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td>SB010</td>
+            <td>Frontend Components</td>
+            <td>Crear componentes Angular básicos para dashboard y autenticación</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Diego Miguel Ramirez Ortega</td>
+            <td>Frontend</td>
+            <td>Done</td>
+        </tr>
+        <tr>
+            <td colspan="3"><strong>Total Sprint 1</strong></td>
+            <td><strong>116 hours</strong></td>
+            <td><strong>25 story points</strong></td>
+            <td colspan="3"><strong>All tasks completed successfully</strong></td>
+        </tr>
+    </tbody>
+</table>
+
+#### Sprint 1 Summary
+- **Total Tasks**: 10
+- **Total Hours**: 116
+- **Total Story Points**: 25
+- **Team Members**: 5
+- **Average Hours per Member**: 23.2
+- **Completion Rate**: 100%
+
+
+#### 6.2.1.4. Development Evidence for Sprint Review.
+#### 6.2.1.5. Testing Suite Evidence for Sprint Review.
+#### 6.2.1.6. Execution Evidence for Sprint Review.
+#### 6.2.1.7. Services Documentation Evidence for Sprint Review.
+#### 6.2.1.8. Software Deployment Evidence for Sprint Review.
+#### 6.2.1.9. Team Collaboration Insights during Sprint.
+
+
+## 6.3. Validation Interviews.
+### 6.3.1. Diseño de Entrevistas.
+### 6.3.2. Registro de Entrevistas.
+### 6.3.3. Evaluaciones según heurísticas.
+### 6.4. Video About-the-Product.
