@@ -243,9 +243,36 @@ La adopción de estas guías y convenciones asegura que **todo el código de Air
 
 ### 6.1.4. Software Deployment Configuration.
 
-Para este Sprint solo se considera el despliegue del landing page por medio de Github.
+Para configurar el despliegue del proyecto, seguimos los pasos detallados a continuación utilizando **Vercel** como plataforma:
 
-- URL: 
+1. **Entrar a Vercel y seleccionar la opción "Import an existing project"**  
+   ![alt text](img/page1.jpeg)
+
+
+2. **Seleccionar la opción "Deploy with GitHub"**  
+   ![alt text](img/page2.jpeg)
+
+
+3. **Seleccionar la organización y el repositorio del proyecto**  
+   Dentro de la organización, buscar y seleccionar el repositorio del proyecto que se desea desplegar en producción.
+
+
+4. **Agregar la información necesaria para el despliegue**  
+   Proporcionar los datos requeridos por la plataforma, como configuraciones específicas o variables de entorno si es necesario.
+
+
+5. **Presionar el botón de despliegue**  
+   Finalmente, hacer clic en el botón correspondiente al nombre del proyecto para iniciar el proceso de despliegue.
+
+---
+
+#### **Enlace de la Landing Page:**
+
+Este enlace redirige a la landing page desarrollada con **Angular** y desplegada en **Vercel**. La página ofrece una introducción al proyecto, destacando sus características principales y facilitando el acceso a la aplicación web. Está diseñada para ser completamente responsiva y optimizada para dispositivos móviles, tabletas y computadoras de escritorio.
+
+[**https://air-q-landing-page.vercel.app/**](https://air-q-landing-page.vercel.app/)
+
+---
 
 ## 6.2. Landing Page, Services & Applications Implementation.
 ### 6.2.1. Sprint 1
@@ -426,6 +453,45 @@ Para este Sprint solo se considera el despliegue del landing page por medio de G
 
 
 #### 6.2.1.4. Development Evidence for Sprint Review.
+
+En esta sección, se presentan los commits realizados en el repositorio de la landing page, frontend y backend en GitHub. Estos commits reflejan el progreso y las mejoras implementadas durante el Sprint 1, proporcionando una visión detallada de las actividades de desarrollo y las contribuciones del equipo.
+
+**Repositorio de la Landing Page:**  
+[https://github.com/Oxaira/AirQ_LandingPage](https://github.com/Oxaira/AirQ_LandingPage)
+
+
+| **Repository**| **Branch**| **Commit Id**| **Commit Message**| **Commit Message Body** | **Committed on (Date)** |
+|-------------------------------------------------------------------------------------------------|------------|----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|-------------------------|
+| [AirQ_LandingPage](https://github.com/Oxaira/AirQ_LandingPage/) | `main`     | `eba1cfa7aa9a1bacaddfa65381c3ad6d5089780c` | [feat: added last version](https://github.com/Oxaira/AirQ_LandingPage/commit/eba1cfa7aa9a1bacaddfa65381c3ad6d5089780c)|-|9 Oct, 2025|
+
+---
+
+**Repositorio del Frontend:**  
+[https://github.com/Oxaira/AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend)
+
+| **Repository**| **Branch**| **Commit Id**| **Commit Message**| **Commit Message Body** | **Committed on (Date)** |
+|-------------------------------------------------------------------------------------------------|------------|----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|-------------------------|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `IAM`     | `a0ed941784ffe0184f6346d6e1519c90f77a1980` | [feat: added login and register](https://github.com/Oxaira/AirQ_Frontend/commit/a0ed941784ffe0184f6346d6e1519c90f77a1980)|-|8 Oct, 2025|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `IAM`     | `1e75549c5fd92a490f8d4ec3344c7e7b8b79433f` | [feat: added services IAM](https://github.com/Oxaira/AirQ_Frontend/commit/1e75549c5fd92a490f8d4ec3344c7e7b8b79433f)|-|9 Oct, 2025|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `ajustes`     | `9fe725c1b004e912a80596e647bada578191bd32` | [feat: add Ajustes page](https://github.com/Oxaira/AirQ_Frontend/commit/9fe725c1b004e912a80596e647bada578191bd32)|-|8 Oct, 2025|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `Analytics`     | `17a789df838cdfa984d17650725800907514801d` | [feat: add dashboard with static data](https://github.com/Oxaira/AirQ_Frontend/commit/17a789df838cdfa984d17650725800907514801d)|-|8 Oct, 2025|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `Notifications`     | `9c02bec8b5af1e617d882e632ccd91e6e632ce6c` | [feat(notifications): add structure BC Notifications](https://github.com/Oxaira/AirQ_Frontend/commit/9c02bec8b5af1e617d882e632ccd91e6e632ce6c)|-|8 Oct, 2025|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `Notifications`     | `138c460024d489c3926ec6b0563d2d66f6773838` | [feat: add service for notifications test](https://github.com/Oxaira/AirQ_Frontend/commit/138c460024d489c3926ec6b0563d2d66f6773838)|-|9 Oct, 2025|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `Notifications`     | `22d5789d0418c9768a12c80536cd28d52132ebde` | [feat: add report component with HTML, CSS, and TypeScript implementation](https://github.com/Oxaira/AirQ_Frontend/commit/22d5789d0418c9768a12c80536cd28d52132ebde)|-|9 Oct, 2025|
+
+---
+
+**Repositorio del backend:**  
+[https://github.com/Oxaira/AirQ_Backend](https://github.com/Oxaira/AirQ_Backend)
+
+
+| **Repository**| **Branch**| **Commit Id**| **Commit Message**| **Commit Message Body** | **Committed on (Date)** |
+|-------------------------------------------------------------------------------------------------|------------|----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|-------------------------|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `IAM_branch`     | `b63914bb32b0d460c521ab5b77604e1b54b5bcd6` | [feat: added BC IAM](https://github.com/Oxaira/AirQ_Backend/commit/b63914bb32b0d460c521ab5b77604e1b54b5bcd6)|-|8 Oct, 2025|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `notifications_branch`     | `110a5b9bc284c3d14ae29396d94b940c0e13ef8f` | [feat: add BC notifications test](https://github.com/Oxaira/AirQ_Backend/commit/110a5b9bc284c3d14ae29396d94b940c0e13ef8f)|-|9 Oct, 2025|
+
+---
+
 #### 6.2.1.5. Testing Suite Evidence for Sprint Review.
 #### 6.2.1.6. Execution Evidence for Sprint Review.
 #### 6.2.1.7. Services Documentation Evidence for Sprint Review.
