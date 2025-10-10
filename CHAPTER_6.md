@@ -533,6 +533,41 @@ Durante el primer sprint, desarrollamos y desplegamos la landing page del proyec
 
 ## 6.3. Validation Interviews.
 ### 6.3.1. Diseño de Entrevistas.
+
+# Preguntas para Validar el Diseño de una Landing Page
+
+## Propuesta de Valor y Mensaje
+
+1. ¿El mensaje principal es claro en los primeros 3 segundos?
+2. ¿La propuesta de valor responde claramente al "qué gano yo con esto"?
+3. ¿El titular es convincente y genera interés inmediato?
+4. ¿Los beneficios son evidentes sin necesidad de scroll?
+
+## Diseño Visual y Jerarquía
+
+5. ¿La jerarquía visual guía la mirada hacia lo más importante?
+6. ¿Los colores refuerzan la identidad de marca y generan la emoción deseada?
+7. ¿Hay suficiente espacio en blanco o el diseño se ve saturado?
+8. ¿Las imágenes/gráficos apoyan el mensaje o solo decoran?
+9. ¿El contraste permite leer todo el contenido fácilmente?
+
+## Experiencia de Usuario (UX)
+
+10. ¿El CTA (Call to Action) es obvio y está en lugares estratégicos?
+11. ¿La página carga rápidamente (menos de 3 segundos)?
+13. ¿La navegación es intuitiva o confusa?
+
+
+## Contenido y Copywriting
+
+16. ¿Hay demasiado texto o muy poco para tomar una decisión?
+17. ¿Los testimonios/pruebas sociales son creíbles y relevantes?
+
+
+
+
+
+
 ### 6.3.2. Registro de Entrevistas.
 ### 6.3.3. Evaluaciones según heurísticas.
 ### 6.4. Video About-the-Product.
