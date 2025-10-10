@@ -570,5 +570,17 @@ Durante el primer sprint, desarrollamos y desplegamos la landing page del proyec
 
 
 ### 6.3.2. Registro de Entrevistas.
+
+| **Entrevista 1** |
+|------------------|
+| <strong>Nombre:</strong> Maria Pilares |
+| <strong>Edad:</strong> 21 |
+| <strong>Procedencia:</strong> Lima |
+| <strong>Segmento:</strong> usuario |
+| **Resumen:** La entrevistada reconoce que La landing page de Oxaira tiene una base sólida con un mensaje claro sobre qué hace el producto, buena jerarquía visual y diseño limpio, pero enfrenta desafíos importantes en la conversión. El principal problema es que no responde el "por qué me importa" - falta conectar con problemas específicos del usuario (salud, familia, alergias) y los beneficios tangibles no son evidentes en el hero section. Además, hay confusión en el journey de conversión con dos CTAs principales sin prioridad clara, ausencia de información crucial como precio y métricas específicas, falta de prueba social real, y un formulario que pide datos prematuramente. El titular, aunque descriptivo, es funcional pero no emocional ni persuasivo. La recomendación principal es evolucionar la propuesta de valor de "qué hace" a "por qué lo necesito", agregando testimonios, clarificando el CTA prioritario, y visualizando mejor el problema que resuelve para generar conexión emocional y urgencia. |
+| <strong>Enlace de video:</strong> [enlace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218664_upc_edu_pe/EdE1k7pQAmpIrnapz55HGJQBs9CxM6ZNVItXvDza7KO0_Q?e=AgIjc2&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| <strong>Foto del entrevistado:</strong><br><img src="img/entrevista_maria.png" alt="Entrevista - FatimaUrbina" height="200"/> |
+
+
 ### 6.3.3. Evaluaciones según heurísticas.
 ### 6.4. Video About-the-Product.
