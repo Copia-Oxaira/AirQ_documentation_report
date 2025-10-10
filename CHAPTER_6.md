@@ -493,17 +493,39 @@ En esta sección, se presentan los commits realizados en el repositorio de la la
 ---
 
 #### 6.2.1.5. Testing Suite Evidence for Sprint Review.
+
+Durante este sprint no se llevaron a cabo pruebas unitarias, ya que el enfoque principal estuvo en el desarrollo de la landing page.
+
 #### 6.2.1.6. Execution Evidence for Sprint Review.
+
+En este sprint, como primera fase de AirQ, desarrollamos la landing page con HTML y CSS, incorporando un diseño responsive para dispositivos Android e iOS. Además, habilitamos las primeras pantallas del frontend (Login, Register y vista inicial) y realizamos el despliegue en Vercel, verificando su correcto funcionamiento en móviles y desktop.
+
+- **Landing Page**
+
+![alt text](img/Landing.jpeg)
+
+
+- **Frontend**
+
+![alt text](<img/ Login.jpeg>)
+
+![alt text](img/Register.jpeg)
+
+![alt text](img/Frontend1.jpeg)
+
+
+
+
 #### 6.2.1.7. Services Documentation Evidence for Sprint Review.
 
 A continuación, se detallará los endpoints que se han desarrollado en el API Restful. De esta manera, podemos realizar las operaciones CRUD necesarias para esta primera versión, logrando una aplicación web dinámica.
 
 | **Services** | **Evidencia** |**Descripción** |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-|
-| **Url Base**       |<img src="img/URL.jpeg">| Este es el Swagger de nuestra API, que documenta y gestiona todos los controladores de la aplicación, facilitando la interacción y pruebas del backend.|
-| **Autentication**      |<img src="img/Autentication.jpeg"> |Endpoint Autentication|
-| **users**     | <img src="img/Users.jpeg">|Endpoint Users|
-| **Notifications** | <img src="img/Notification.jpeg">|Endpoint Notifications|
+| **Url Base**       |https://github.com/Oxaira/AirQ_Backend| Este es el repositorio de nuestro backend, que documenta y gestiona todos los controladores de la aplicación, facilitando la interacción y pruebas del backend.|
+| **Autentication**      | |Endpoint Autentication|
+| **users**     ||Endpoint Users|
+| **Notifications** ||Endpoint Notifications|
 
 #### 6.2.1.8. Software Deployment Evidence for Sprint Review.
 
@@ -531,6 +553,30 @@ Durante el primer sprint, desarrollamos y desplegamos la landing page del proyec
 
 #### 6.2.1.9. Team Collaboration Insights during Sprint.
 
+A continuación, se presenta una descripción detallada de cómo el equipo trabajó de manera colaborativa durante este sprint. Esta sección destaca las herramientas y métodos utilizados para fomentar una comunicación efectiva, la coordinación de tareas y la resolución de problemas, asegurando que todos los miembros del equipo estuvieran alineados y comprometidos con los objetivos del sprint.
+
+
+
+**Distribución de aportes en el informe:**
+
+**URL del repositorio para el Project Report:**  
+[https://github.com/Open-Source-SW53-Group-2/Report](https://github.com/Open-Source-SW53-Group-2/Report)
+
+**¿Cómo se han desarrollado las actividades de elaboración del informe?**
+
+Para el desarrollo del informe en este sprint, se dividió el repositorio del informe por capítulos. Cada integrante realizó los siguientes aportes representados en la tabla y captura a continuación:
+                                                                         |
+![alt text](img/grupotrabajo.jpeg)
+
+---
+
+**Evidencia de los commits:**
+
+![alt text](img/Branchs.jpeg)
+
+Durante este sprint, se siguió la misma estrategia utilizada en el desarrollo de la landing page. Para proteger la rama `main`, se creó una rama `develop`, y cada integrante creó su propia sub-rama `feature` para subir un capítulo del informe, siguiendo las convenciones previamente establecidas (**Conventional Commit** y **Git Flow**).
+
+---
 
 ## 6.3. Validation Interviews.
 ### 6.3.1. Diseño de Entrevistas.
@@ -580,7 +626,3 @@ Durante el primer sprint, desarrollamos y desplegamos la landing page del proyec
 | **Resumen:** La entrevistada reconoce que La landing page de Oxaira tiene una base sólida con un mensaje claro sobre qué hace el producto, buena jerarquía visual y diseño limpio, pero enfrenta desafíos importantes en la conversión. El principal problema es que no responde el "por qué me importa" - falta conectar con problemas específicos del usuario (salud, familia, alergias) y los beneficios tangibles no son evidentes en el hero section. Además, hay confusión en el journey de conversión con dos CTAs principales sin prioridad clara, ausencia de información crucial como precio y métricas específicas, falta de prueba social real, y un formulario que pide datos prematuramente. El titular, aunque descriptivo, es funcional pero no emocional ni persuasivo. La recomendación principal es evolucionar la propuesta de valor de "qué hace" a "por qué lo necesito", agregando testimonios, clarificando el CTA prioritario, y visualizando mejor el problema que resuelve para generar conexión emocional y urgencia. |
 | <strong>Enlace de video:</strong> [enlace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218664_upc_edu_pe/EdE1k7pQAmpIrnapz55HGJQBs9CxM6ZNVItXvDza7KO0_Q?e=AgIjc2&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 | <strong>Foto del entrevistado:</strong><br><img src="img/entrevista_maria.png" alt="Entrevista - FatimaUrbina" height="200"/> |
-
-
-### 6.3.3. Evaluaciones según heurísticas.
-### 6.4. Video About-the-Product.
