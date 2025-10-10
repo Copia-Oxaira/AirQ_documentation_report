@@ -495,6 +495,16 @@ En esta sección, se presentan los commits realizados en el repositorio de la la
 #### 6.2.1.5. Testing Suite Evidence for Sprint Review.
 #### 6.2.1.6. Execution Evidence for Sprint Review.
 #### 6.2.1.7. Services Documentation Evidence for Sprint Review.
+
+A continuación, se detallará los endpoints que se han desarrollado en el API Restful. De esta manera, podemos realizar las operaciones CRUD necesarias para esta primera versión, logrando una aplicación web dinámica.
+
+| **Services** | **Evidencia** |**Descripción** |
+|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Url Base**       |<img src="img/URL.jpeg">| Este es el Swagger de nuestra API, que documenta y gestiona todos los controladores de la aplicación, facilitando la interacción y pruebas del backend.|
+| **Autentication**      |<img src="img/Autentication.jpeg"> |Endpoint Autentication|
+| **users**     | <img src="img/Users.jpeg">|Endpoint Users|
+| **Notifications** | <img src="img/Notification.jpeg">|Endpoint Notifications|
+
 #### 6.2.1.8. Software Deployment Evidence for Sprint Review.
 
 Durante el primer sprint, desarrollamos y desplegamos la landing page del proyecto. El despliegue lo llevó a cabo uno de nuestros integrantes, ya que el proceso no tomaba más de cinco minutos. Utilizamos **Vercel** como plataforma de despliegue, realizando varias pruebas en la rama "develop" antes de proceder con la rama "main".
