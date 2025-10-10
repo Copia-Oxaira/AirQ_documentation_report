@@ -532,6 +532,7 @@ Durante el primer sprint, desarrollamos y desplegamos la landing page del proyec
 #### 6.2.1.9. Team Collaboration Insights during Sprint.
 
 
+
 ## 6.3. Validation Interviews.
 ### 6.3.1. Diseño de Entrevistas.
 
@@ -583,4 +584,3 @@ Durante el primer sprint, desarrollamos y desplegamos la landing page del proyec
 
 
 ### 6.3.3. Evaluaciones según heurísticas.
-### 6.4. Video About-the-Product.
