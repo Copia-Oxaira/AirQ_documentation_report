@@ -524,8 +524,9 @@ Durante el primer sprint, desarrollamos y desplegamos la landing page del proyec
 
    ![alt text](img/Paso4.jpeg)
 
-5. **Abrir el link del despliegue:**  
-[https://carpool-smoky.vercel.app/home](https://carpool-smoky.vercel.app/home) ![alt text](img/Paso6.jpeg)
+5. **Abrir el link del despliegue:**
+
+[https://air-q-landing-page.vercel.app/](https://air-q-landing-page.vercel.app/) ![alt text](img/Paso6.jpeg)
 
 
 #### 6.2.1.9. Team Collaboration Insights during Sprint.
