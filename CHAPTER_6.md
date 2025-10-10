@@ -560,7 +560,7 @@ A continuación, se presenta una descripción detallada de cómo el equipo traba
 **Distribución de aportes en el informe:**
 
 **URL del repositorio para el Project Report:**  
-[https://github.com/Open-Source-SW53-Group-2/Report](https://github.com/Open-Source-SW53-Group-2/Report)
+[https://github.com/Oxaira/AirQ_documentation_report](https://github.com/Oxaira/AirQ_documentation_report)
 
 **¿Cómo se han desarrollado las actividades de elaboración del informe?**
 
