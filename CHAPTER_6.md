@@ -558,10 +558,10 @@ Durante el primer sprint, desarrollamos y desplegamos la landing page del proyec
 13. ¿La navegación es intuitiva o confusa?
 
 
-## Contenido y Copywriting
+## Contenido 
 
 13. ¿Hay demasiado texto o muy poco para tomar una decisión?
-14. ¿Los testimonios/pruebas sociales son creíbles y relevantes?
+
 
 
 
