@@ -10,7 +10,7 @@
 
 # Desarrollo de Soluciones IOT
 ### Profesor: Marco Antonio Leon Baca
-### INFORME TB1
+### INFORME TP
 ### Startup: Oxaira
 ### Producto: AirQ
 
@@ -24,7 +24,7 @@
 | Rodriguez Andres  | U202124213        |
 |  Johan segura  | u201910377	        |
 
-### Fecha: 30/08/2025
+### Fecha: 08/10/2025
 
 # Registro de Versiones del Informe
 | Versión | Fecha | Autor | Descripción de modificación |
@@ -33,7 +33,13 @@
 |   TB1   |    20/09/2025   |   Luis Angel Anampa Lavado          | Entrevista, event storming, impact mapping  |
 |   TB1   |    20/09/2025   |   Andres Rodriguez                  | Competidores, Análisis competitivo, Estrategias y tácticas frente a competidores, Bounded Context Notification                            |
 |   TB1   |    20/09/2025   |   Diego Miguel Ramirez Ortega       | Diseño de entrevistas, Bounded context 4, ppt                            |
-|   TB1   |    20/09/2025   |   Johan segura                      |                             |
+|   TB1   |    20/09/2025   |   Johan segura                      | Entrevistas, Bounded Context y HUs                          |
+|   TP   |    08/10/2025   |   Renato German Reyes Valenzuela    | C4 y Wireframes Login y Register                            |
+|   TP   |    08/10/2025   |   Luis Angel Anampa Lavado          | Entrevista, event storming, impact mapping  |
+|   TP   |    08/10/2025   |   Andres Rodriguez                  | Lading page                     |
+|   TP   |    08/10/2025   |   Diego Miguel Ramirez Ortega       | C4 y Frontend Report                         |
+|   TP   |    08/10/2025   |   Johan segura                      | Backend                          |
+
 
 
 # El curso contribuye al cumplimiento del Student Outcome ABET:
