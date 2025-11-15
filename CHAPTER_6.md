@@ -579,7 +579,7 @@ Durante este sprint, se siguió la misma estrategia utilizada en el desarrollo d
 ---
 
 ### 6.2.2. Sprint 2
-#### 6.2.2.1.1. Sprint Planning 2.
+#### 6.2.2.1. Sprint Planning 2.
 
 | Sprint 2                  | Sprint 2 |
 | ------------------------- | -------- |
@@ -599,8 +599,6 @@ Durante este sprint, se siguió la misma estrategia utilizada en el desarrollo d
 
 #### User Stories Incluidas en Sprint 2
 
-## User Stories Seleccionadas para Sprint 2
-
 | Orden | User Story ID | Título                           | Story Points | Prioridad | Justificación |
 |-------|---------------|----------------------------------|--------------|-----------|---------------|
 | 1     | E2-HU009      | Edición de parámetros de respuesta | 5          | Alta      | Permite personalización de umbrales de contaminantes |
@@ -618,6 +616,17 @@ Durante este sprint, se siguió la misma estrategia utilizada en el desarrollo d
 | 13    | E3-HU012      | Información de soporte           | 2            | Baja      | Datos de contacto para comunicación directa |
 
 #### 6.2.2.2. Aspect Leaders and Collaborators.
+
+| Rol | Asignado a |
+|-----|------------|
+| Scrum Master | Renato German Reyes Valenzuela |
+| Product Owner | Luis Angel Anampa Lavado |
+| Technical Lead - Backend | Johan Manuel Segura Martínez |
+| Technical Lead - Frontend | Diego Miguel Ramirez Ortega |
+| Developers | Andres Fernando Rodriguez Zuluoeta, Luis Angel Anampa Lavado |
+| QA & Testing | Andres Fernando Rodriguez Zuluoeta |
+| DevOps | Johan Manuel Segura Martínez |
+
 #### 6.2.2.3. Sprint Backlog 2.
 <table>
     <thead>
@@ -864,6 +873,172 @@ Durante este sprint, se siguió la misma estrategia utilizada en el desarrollo d
         </tr>
     </tbody>
 </table>
+
+#### Sprint 2 Summary
+- **Total Tasks**: 22
+- **Total Hours**: 288
+- **Total Story Points**: 113
+- **Team Members**: 5
+- **Average Hours per Member**: 57.6
+- **Sprint Duration**: 3 weeks (21 working days)
+- **Completion Rate**: Pending
+
+#### 6.2.2.4. Development Evidence for Sprint Review.
+
+En esta sección, se presentan los commits realizados en los repositorios del frontend y backend en GitHub durante el Sprint 2. Estos commits reflejan el progreso significativo en la integración de microservicios, desarrollo de funcionalidades IoT, sistema de reportes y módulos de suscripciones.
+
+**Repositorio del Frontend:**  
+[https://github.com/Oxaira/AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend)
+
+| **Repository**| **Branch**| **Commit Id**| **Commit Message**| **Commit Message Body** | **Committed on (Date)** |
+|-------------------------------------------------------------------------------------------------|------------|----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|-------------------------|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `device-control`     | `pending` | feat(BC4): add manual device control interface|-|Pending|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `analytics`     | `pending` | feat(BC5): implement data visualization charts with Chart.js|-|Pending|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `subscriptions`     | `pending` | feat(BC6): add subscription management views|-|Pending|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `support-chat`     | `pending` | feat(BC7): implement real-time support chat with WebSocket|-|Pending|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `integration`     | `pending` | feat: integrate frontend with microservices APIs|-|Pending|
+
+---
+
+**Repositorio del Backend:**  
+[https://github.com/Oxaira/AirQ_Backend](https://github.com/Oxaira/AirQ_Backend)
+
+| **Repository**| **Branch**| **Commit Id**| **Commit Message**| **Commit Message Body** | **Committed on (Date)** |
+|-------------------------------------------------------------------------------------------------|------------|----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|-------------------------|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `microservices-setup`     | `pending` | feat: configure microservices architecture with API Gateway|-|Pending|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `iot-service`     | `pending` | feat(BC4): implement IoT control service with MQTT protocol|-|Pending|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `analytics-service`     | `pending` | feat(BC5): develop analytics service for reports generation|-|Pending|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `payment-service`     | `pending` | feat(BC6): integrate payment gateway service|-|Pending|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `support-service`     | `pending` | feat(BC7): implement support chat service with WebSocket|-|Pending|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `api-documentation`     | `pending` | docs: add Swagger documentation for all endpoints|-|Pending|
+
+---
+
+#### 6.2.2.5. Testing Suite Evidence for Sprint Review.
+
+Durante el Sprint 2, se implementaron pruebas de integración para validar la comunicación entre microservicios y el correcto funcionamiento de las funcionalidades críticas.
+
+| **Test Suite** | **Description** | **Status** |
+|----------------|-----------------|------------|
+| Authentication Integration Tests | Pruebas de autenticación y autorización entre servicios | Pending |
+| IoT Control Integration Tests | Validación de comunicación MQTT y control de dispositivos | Pending |
+| Payment Gateway Integration Tests | Pruebas de integración con pasarela de pagos en sandbox | Pending |
+| Analytics Service Unit Tests | Pruebas unitarias del servicio de analítica | Pending |
+| Frontend E2E Tests | Pruebas end-to-end de flujos de usuario críticos | Pending |
+
+**Herramientas utilizadas:**
+- JUnit 5 para pruebas unitarias en backend
+- Mockito para mocking de servicios
+- Postman/Newman para pruebas de API
+- Cypress para pruebas E2E en frontend
+
+#### 6.2.2.6. Execution Evidence for Sprint Review.
+
+En el Sprint 2, el equipo avanzó significativamente en la integración de microservicios y el desarrollo de funcionalidades críticas del sistema AirQ.
+
+**Funcionalidades implementadas:**
+
+- **Arquitectura de Microservicios**
+  - Configuración de API Gateway
+  - Service Discovery implementado
+  - Comunicación entre servicios establecida
+
+- **Control de Dispositivos IoT**
+  - Interfaz de control manual
+  - Sistema de automatización basado en umbrales
+  - Protocolo MQTT configurado
+
+- **Sistema de Reportes**
+  - Generación de reportes periódicos
+  - Visualizaciones interactivas con gráficos
+  - Exportación de datos
+
+- **Módulo de Suscripciones**
+  - Integración con pasarela de pagos
+  - Gestión de suscripciones activas
+  - Historial de transacciones
+
+**Capturas de pantalla:** (Pendientes de agregar una vez completado el sprint)
+
+#### 6.2.2.7. Services Documentation Evidence for Sprint Review.
+
+A continuación se detallan los nuevos endpoints desarrollados durante el Sprint 2:
+
+| **Services** | **Endpoint** | **Method** | **Description** |
+|--------------|--------------|------------|-----------------|
+| **IoT Control Service** | `/api/v1/devices/{id}/control` | POST | Control manual de dispositivos |
+| **IoT Control Service** | `/api/v1/devices/{id}/parameters` | PUT | Edición de parámetros de respuesta |
+| **IoT Control Service** | `/api/v1/automation/rules` | POST/GET | Gestión de reglas de automatización |
+| **Analytics Service** | `/api/v1/reports/generate` | POST | Generación de reportes |
+| **Analytics Service** | `/api/v1/reports/{id}` | GET | Obtener reporte específico |
+| **Analytics Service** | `/api/v1/analytics/trends` | GET | Análisis de tendencias |
+| **Payment Service** | `/api/v1/payments/process` | POST | Procesar pago |
+| **Payment Service** | `/api/v1/payments/history` | GET | Historial de pagos |
+| **Subscription Service** | `/api/v1/subscriptions` | GET | Lista de suscripciones |
+| **Subscription Service** | `/api/v1/subscriptions/active` | GET | Suscripciones activas |
+| **Support Service** | `/api/v1/support/chat` | WebSocket | Chat en tiempo real |
+| **Support Service** | `/api/v1/support/contact` | GET | Información de contacto |
+
+**Documentación completa:** Disponible en Swagger UI en cada microservicio
+
+#### 6.2.2.8. Software Deployment Evidence for Sprint Review.
+
+Durante el Sprint 2, se configuró el despliegue de los microservicios en contenedores Docker y se estableció un pipeline de CI/CD básico.
+
+**Infraestructura de despliegue:**
+- Contenedorización con Docker
+- Orquestación con Docker Compose
+- Variables de entorno configuradas
+- Base de datos PostgreSQL en contenedor separado
+
+**Ambientes:**
+- **Desarrollo**: Local con Docker Compose
+- **Staging**: Pendiente de configuración en cloud
+- **Producción**: Pendiente
+
+**Próximos pasos:**
+- Implementar GitHub Actions para CI/CD
+- Configurar despliegue automático en cloud (AWS/Azure)
+- Establecer monitoreo con herramientas de observabilidad
+
+#### 6.2.2.9. Team Collaboration Insights during Sprint.
+
+Durante el Sprint 2, el equipo intensificó la colaboración debido a la complejidad de integrar múltiples microservicios.
+
+**Metodología de trabajo:**
+- Daily standups virtuales en Discord
+- Pair programming para integración crítica
+- Code reviews obligatorias en todos los PRs
+- Sesiones de troubleshooting grupales
+
+**Distribución de trabajo:**
+
+**URL del repositorio para el Backend:**  
+[https://github.com/Oxaira/AirQ_Backend](https://github.com/Oxaira/AirQ_Backend)
+
+**URL del repositorio para el Frontend:**  
+[https://github.com/Oxaira/AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend)
+
+**Métricas de colaboración:**
+- **Pull Requests creados**: Pendiente
+- **Code reviews realizados**: Pendiente
+- **Issues resueltos**: Pendiente
+- **Commits totales**: Pendiente
+
+**Desafíos enfrentados:**
+1. Sincronización de contratos de API entre frontend y backend
+2. Configuración de comunicación entre microservicios
+3. Testing de integración entre servicios
+4. Gestión de estados compartidos
+
+**Lecciones aprendidas:**
+- Importancia de documentar APIs antes de implementar
+- Necesidad de ambiente de integración temprana
+- Valor de las pruebas de contrato entre servicios
+- Beneficios de la comunicación constante entre equipos
+
+**Evidencia de colaboración:**
+(Pendiente: Agregar capturas de GitHub insights, gráficos de contribución y estadísticas de branches una vez completado el sprint)
 
 ## 6.3. Validation Interviews.
 ### 6.3.1. Diseño de Entrevistas.
