@@ -578,6 +578,293 @@ Durante este sprint, se siguió la misma estrategia utilizada en el desarrollo d
 
 ---
 
+### 6.2.2. Sprint 2
+#### 6.2.2.1.1. Sprint Planning 2.
+
+| Sprint 2                  | Sprint 2 |
+| ------------------------- | -------- |
+| Sprint Planning Background | Integración completa de Frontend-Backend y desarrollo de microservicios core del sistema AirQ |
+| Date | 11/10/2024 |
+| Time | 8:00 PM |
+| Location | Discord (Virtual) |
+| Prepared By | Renato German Reyes Valenzuela |
+| Attendees (to planning meeting) | Renato German Reyes Valenzuela, Andres Fernando Rodriguez Zuluoeta, Diego Miguel Ramirez Ortega, Luis Angel Anampa Lavado, Johan Manuel Segura Martínez |
+| Sprint 1 Review Summary | Se completó exitosamente la Landing Page (100%) y se estableció la arquitectura base del sistema con Frontend y Backend al 30%. La infraestructura técnica está lista para la integración. Se implementaron las funcionalidades de autenticación (HU001, HU002), gestión de perfil (HU003), dashboard de sensores básico (HU004), sistema de notificaciones (HU008) y FAQ (HU011). |
+| Sprint 1 Retrospective Summary | El equipo logró completar 25 story points según lo planificado. Se identificó la necesidad de mejorar la comunicación entre desarrolladores de frontend y backend para el siguiente sprint. Se establecieron protocolos de documentación de APIs y reuniones diarias de sincronización para facilitar la integración de microservicios. |
+| Sprint Goal & User Stories | Implementar control de dispositivos IoT, sistema de reportes, edición de parámetros de sensores, y módulo de suscripciones con pasarela de pagos |
+| Sprint 2 Goal | Desarrollar funcionalidades críticas de control IoT, análisis de datos y gestión comercial para completar el MVP del sistema AirQ |
+| Sprint 2 Velocity | 34 story points |
+| Sum of Story Points | 34 |
+
+
+#### User Stories Incluidas en Sprint 2
+
+## User Stories Seleccionadas para Sprint 2
+
+| Orden | User Story ID | Título                           | Story Points | Prioridad | Justificación |
+|-------|---------------|----------------------------------|--------------|-----------|---------------|
+| 1     | E2-HU009      | Edición de parámetros de respuesta | 5          | Alta      | Permite personalización de umbrales de contaminantes |
+| 2     | E6-HU005      | Control manual de respuesta      | 5            | Alta      | Control directo de dispositivos IoT por usuario |
+| 3     | E6-HU006      | Control automático de respuesta  | 8            | Alta      | Automatización crítica del sistema de respuesta |
+| 4     | E2-HU007      | Reportes periódicos de resultados | 8           | Alta      | Análisis de tendencias y toma de decisiones |
+| 5     | E4-HU013      | Pasarela de pago                 | 5            | Alta      | Monetización y gestión de suscripciones |
+| 6     | E4-HU017      | Suscripciones activas            | 3            | Media     | Visualización de servicios en uso |
+| 7     | E4-HU014      | Lista de suscripciones           | 3            | Media     | Gestión completa de planes adquiridos |
+| 8     | E4-HU016      | Historial de pagos               | 5            | Media     | Control de transacciones realizadas |
+| 9     | E5-HU018      | Información de Contacto          | 3            | Media     | Actualización de datos de contacto |
+| 10    | E5-HU015      | Gestión de roles                 | 5            | Alta      | Control de acceso y permisos |
+| 11    | E6-HU019      | Restricciones de la aplicación   | 5            | Media     | Configuración de políticas de acceso |
+| 12    | E3-HU010      | Chat con soporte                 | 3            | Media     | Atención personalizada en tiempo real |
+| 13    | E3-HU012      | Información de soporte           | 2            | Baja      | Datos de contacto para comunicación directa |
+
+#### 6.2.2.2. Aspect Leaders and Collaborators.
+#### 6.2.2.3. Sprint Backlog 2.
+<table>
+    <thead>
+        <tr>
+            <th colspan="8">Sprint 2 - AirQ Development</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Estimation (Hours)</th>
+            <th>Story Points</th>
+            <th>Assigned To</th>
+            <th>Bounded Context</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>SB011</td>
+            <td>Device Parameter Configuration</td>
+            <td>Implementar sistema de edición de parámetros y umbrales de respuesta del dispositivo IoT (E2-HU009)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Diego Miguel Ramirez Ortega</td>
+            <td>BC2 - Sensor Monitoring</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB012</td>
+            <td>Manual Device Control Interface</td>
+            <td>Desarrollar interfaz de control manual para activar purificadores y ventilación (E6-HU005)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Andres Fernando Rodriguez Zuluoeta</td>
+            <td>BC4 - Device Control</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB013</td>
+            <td>Automatic Response System</td>
+            <td>Implementar sistema de ejecución automática de acciones basado en umbrales (E6-HU006)</td>
+            <td>20</td>
+            <td>8</td>
+            <td>Luis Angel Anampa Lavado</td>
+            <td>BC4 - Device Control</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB014</td>
+            <td>IoT Communication Protocol</td>
+            <td>Configurar protocolo MQTT/WebSocket para comunicación en tiempo real con dispositivos IoT</td>
+            <td>16</td>
+            <td>6</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>BC4 - Device Control</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB015</td>
+            <td>Reports Generation Module</td>
+            <td>Desarrollar módulo de generación de reportes periódicos con análisis de tendencias (E2-HU007)</td>
+            <td>20</td>
+            <td>8</td>
+            <td>Renato German Reyes Valenzuela</td>
+            <td>BC5 - Analytics & Reports</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB016</td>
+            <td>Data Visualization Charts</td>
+            <td>Implementar gráficos y visualizaciones interactivas para reportes históricos</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Diego Miguel Ramirez Ortega</td>
+            <td>BC5 - Analytics & Reports</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB017</td>
+            <td>Payment Gateway Integration</td>
+            <td>Integrar pasarela de pago segura para suscripciones (E4-HU013)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>BC6 - Subscription Management</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB018</td>
+            <td>Active Subscriptions View</td>
+            <td>Crear vista de visualización de suscripciones activas del usuario (E4-HU017)</td>
+            <td>8</td>
+            <td>3</td>
+            <td>Andres Fernando Rodriguez Zuluoeta</td>
+            <td>BC6 - Subscription Management</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB019</td>
+            <td>Subscription List Management</td>
+            <td>Implementar lista completa de suscripciones con estado de cada plan (E4-HU014)</td>
+            <td>8</td>
+            <td>3</td>
+            <td>Andres Fernando Rodriguez Zuluoeta</td>
+            <td>BC6 - Subscription Management</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB020</td>
+            <td>Payment History Module</td>
+            <td>Desarrollar módulo de historial de pagos y transacciones (E4-HU016)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Luis Angel Anampa Lavado</td>
+            <td>BC6 - Subscription Management</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB021</td>
+            <td>Contact Information Management</td>
+            <td>Crear funcionalidad para visualizar y actualizar información de contacto (E5-HU018)</td>
+            <td>8</td>
+            <td>3</td>
+            <td>Diego Miguel Ramirez Ortega</td>
+            <td>BC1 - User Management</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB022</td>
+            <td>Role Management System</td>
+            <td>Implementar sistema de asignación y gestión de roles de usuario (E5-HU015)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>BC1 - User Management</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB023</td>
+            <td>Application Restrictions Config</td>
+            <td>Desarrollar configuración de restricciones de acceso a funciones (E6-HU019)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Luis Angel Anampa Lavado</td>
+            <td>BC1 - User Management</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB024</td>
+            <td>Real-time Support Chat</td>
+            <td>Implementar sistema de chat en tiempo real con personal de soporte (E3-HU010)</td>
+            <td>12</td>
+            <td>3</td>
+            <td>Renato German Reyes Valenzuela</td>
+            <td>BC7 - Support System</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB025</td>
+            <td>Support Contact Information</td>
+            <td>Crear vista con información de contacto de soporte (E3-HU012)</td>
+            <td>4</td>
+            <td>2</td>
+            <td>Andres Fernando Rodriguez Zuluoeta</td>
+            <td>BC7 - Support System</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB026</td>
+            <td>Microservices Architecture Setup</td>
+            <td>Configurar arquitectura de microservicios con API Gateway y service discovery</td>
+            <td>20</td>
+            <td>8</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>Infrastructure</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB027</td>
+            <td>Analytics Service Development</td>
+            <td>Desarrollar microservicio de analítica para agregación y procesamiento de datos</td>
+            <td>16</td>
+            <td>6</td>
+            <td>Luis Angel Anampa Lavado</td>
+            <td>Backend Services</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB028</td>
+            <td>IoT Control Service Development</td>
+            <td>Desarrollar microservicio de control de dispositivos IoT con lógica de automatización</td>
+            <td>20</td>
+            <td>8</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>Backend Services</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB029</td>
+            <td>Payment Service Development</td>
+            <td>Desarrollar microservicio de pagos con integración a pasarela externa</td>
+            <td>16</td>
+            <td>6</td>
+            <td>Luis Angel Anampa Lavado</td>
+            <td>Backend Services</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB030</td>
+            <td>Frontend-Backend Integration</td>
+            <td>Integrar comunicación completa entre frontend Angular y APIs de microservicios</td>
+            <td>16</td>
+            <td>6</td>
+            <td>Diego Miguel Ramirez Ortega</td>
+            <td>Integration</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB031</td>
+            <td>API Documentation with Swagger</td>
+            <td>Documentar todos los endpoints de microservicios con Swagger/OpenAPI</td>
+            <td>8</td>
+            <td>3</td>
+            <td>Renato German Reyes Valenzuela</td>
+            <td>Documentation</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB032</td>
+            <td>Integration Testing Suite</td>
+            <td>Desarrollar suite de pruebas de integración para flujos críticos</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Andres Fernando Rodriguez Zuluoeta</td>
+            <td>Testing</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td colspan="3"><strong>Total Sprint 2</strong></td>
+            <td><strong>288 hours</strong></td>
+            <td><strong>113 story points</strong></td>
+            <td colspan="3"><strong>22 tasks planned</strong></td>
+        </tr>
+    </tbody>
+</table>
+
 ## 6.3. Validation Interviews.
 ### 6.3.1. Diseño de Entrevistas.
 
