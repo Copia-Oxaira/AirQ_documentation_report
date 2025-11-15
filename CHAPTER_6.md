@@ -637,6 +637,36 @@ Durante este sprint, se siguió la misma estrategia utilizada en el desarrollo d
     </thead>
     <tbody>
         <tr>
+            <td>SB026</td>
+            <td>Microservices Architecture Setup</td>
+            <td>Configurar arquitectura de microservicios con API Gateway y service discovery</td>
+            <td>20</td>
+            <td>8</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>Infrastructure</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB030</td>
+            <td>Frontend-Backend Integration</td>
+            <td>Integrar comunicación completa entre frontend Angular y APIs de microservicios</td>
+            <td>16</td>
+            <td>6</td>
+            <td>Diego Miguel Ramirez Ortega</td>
+            <td>Integration</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB016</td>
+            <td>Data Visualization Charts</td>
+            <td>Implementar gráficos y visualizaciones interactivas para reportes históricos</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Diego Miguel Ramirez Ortega</td>
+            <td>BC5 - Analytics & Reports</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
             <td>SB011</td>
             <td>Device Parameter Configuration</td>
             <td>Implementar sistema de edición de parámetros y umbrales de respuesta del dispositivo IoT (E2-HU009)</td>
@@ -644,6 +674,16 @@ Durante este sprint, se siguió la misma estrategia utilizada en el desarrollo d
             <td>5</td>
             <td>Diego Miguel Ramirez Ortega</td>
             <td>BC2 - Sensor Monitoring</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB031</td>
+            <td>API Documentation with Swagger</td>
+            <td>Documentar todos los endpoints de microservicios con Swagger/OpenAPI</td>
+            <td>8</td>
+            <td>3</td>
+            <td>Renato German Reyes Valenzuela</td>
+            <td>Documentation</td>
             <td>To Do</td>
         </tr>
         <tr>
@@ -683,16 +723,6 @@ Durante este sprint, se siguió la misma estrategia utilizada en el desarrollo d
             <td>20</td>
             <td>8</td>
             <td>Renato German Reyes Valenzuela</td>
-            <td>BC5 - Analytics & Reports</td>
-            <td>To Do</td>
-        </tr>
-        <tr>
-            <td>SB016</td>
-            <td>Data Visualization Charts</td>
-            <td>Implementar gráficos y visualizaciones interactivas para reportes históricos</td>
-            <td>12</td>
-            <td>5</td>
-            <td>Diego Miguel Ramirez Ortega</td>
             <td>BC5 - Analytics & Reports</td>
             <td>To Do</td>
         </tr>
@@ -787,16 +817,6 @@ Durante este sprint, se siguió la misma estrategia utilizada en el desarrollo d
             <td>To Do</td>
         </tr>
         <tr>
-            <td>SB026</td>
-            <td>Microservices Architecture Setup</td>
-            <td>Configurar arquitectura de microservicios con API Gateway y service discovery</td>
-            <td>20</td>
-            <td>8</td>
-            <td>Johan Manuel Segura Martínez</td>
-            <td>Infrastructure</td>
-            <td>To Do</td>
-        </tr>
-        <tr>
             <td>SB027</td>
             <td>Analytics Service Development</td>
             <td>Desarrollar microservicio de analítica para agregación y procesamiento de datos</td>
@@ -824,26 +844,6 @@ Durante este sprint, se siguió la misma estrategia utilizada en el desarrollo d
             <td>6</td>
             <td>Luis Angel Anampa Lavado</td>
             <td>Backend Services</td>
-            <td>To Do</td>
-        </tr>
-        <tr>
-            <td>SB030</td>
-            <td>Frontend-Backend Integration</td>
-            <td>Integrar comunicación completa entre frontend Angular y APIs de microservicios</td>
-            <td>16</td>
-            <td>6</td>
-            <td>Diego Miguel Ramirez Ortega</td>
-            <td>Integration</td>
-            <td>To Do</td>
-        </tr>
-        <tr>
-            <td>SB031</td>
-            <td>API Documentation with Swagger</td>
-            <td>Documentar todos los endpoints de microservicios con Swagger/OpenAPI</td>
-            <td>8</td>
-            <td>3</td>
-            <td>Renato German Reyes Valenzuela</td>
-            <td>Documentation</td>
             <td>To Do</td>
         </tr>
         <tr>
