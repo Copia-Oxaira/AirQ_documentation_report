@@ -523,9 +523,9 @@ A continuación, se detallará los endpoints que se han desarrollado en el API R
 | **Services** | **Evidencia** |**Descripción** |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Url Base**       |https://github.com/Oxaira/AirQ_Backend| Este es el repositorio de nuestro backend, que documenta y gestiona todos los controladores de la aplicación, facilitando la interacción y pruebas del backend.|
-| **Autentication**      | |Endpoint Autentication|
-| **users**     ||Endpoint Users|
-| **Notifications** ||Endpoint Notifications|
+| **Autentication**      |<img src="img/backend3.jpeg">|Endpoint Autentication|
+| **users**     |<img src="img/backend4.jpeg">|Endpoint Users|
+| **Notifications** |<img src="img/backend1.jpeg">|Endpoint Notifications|
 
 #### 6.2.1.8. Software Deployment Evidence for Sprint Review.
 
@@ -881,7 +881,6 @@ Durante este sprint, se siguió la misma estrategia utilizada en el desarrollo d
 - **Team Members**: 5
 - **Average Hours per Member**: 57.6
 - **Sprint Duration**: 3 weeks (21 working days)
-- **Completion Rate**: Pending
 
 #### 6.2.2.4. Development Evidence for Sprint Review.
 
@@ -905,12 +904,12 @@ En esta sección, se presentan los commits realizados en los repositorios del fr
 
 | **Repository**| **Branch**| **Commit Id**| **Commit Message**| **Commit Message Body** | **Committed on (Date)** |
 |-------------------------------------------------------------------------------------------------|------------|----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|-------------------------|
-| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `microservices-setup`     | `pending` | feat: configure microservices architecture with API Gateway|-|Pending|
-| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `iot-service`     | `pending` | feat(BC4): implement IoT control service with MQTT protocol|-|Pending|
-| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `analytics-service`     | `pending` | feat(BC5): develop analytics service for reports generation|-|Pending|
-| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `payment-service`     | `pending` | feat(BC6): integrate payment gateway service|-|Pending|
-| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `support-service`     | `pending` | feat(BC7): implement support chat service with WebSocket|-|Pending|
-| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `api-documentation`     | `pending` | docs: add Swagger documentation for all endpoints|-|Pending|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `microservices-setup`     | `pending` | feat: configure microservices architecture with API Gateway|-|12/11/2025|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `iot-service`     | `pending` | feat(BC4): implement IoT control service with MQTT protocol|-|12/11/2025|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `analytics-service`     | `pending` | feat(BC5): develop analytics service for reports generation|-|12/11/2025|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `payment-service`     | `pending` | feat(BC6): integrate payment gateway service|-|12/11/2025|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `support-service`     | `pending` | feat(BC7): implement support chat service with WebSocket|-|12/11/2025|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `api-documentation`     | `pending` | docs: add Swagger documentation for all endpoints|-|12/11/2025|
 
 ---
 
