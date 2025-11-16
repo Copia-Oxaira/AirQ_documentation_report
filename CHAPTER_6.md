@@ -892,11 +892,11 @@ En esta sección, se presentan los commits realizados en los repositorios del fr
 
 | **Repository**| **Branch**| **Commit Id**| **Commit Message**| **Commit Message Body** | **Committed on (Date)** |
 |-------------------------------------------------------------------------------------------------|------------|----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|-------------------------|
-| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `device-control`     | `pending` | feat(BC4): add manual device control interface|-|Pending|
-| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `analytics`     | `pending` | feat(BC5): implement data visualization charts with Chart.js|-|Pending|
-| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `subscriptions`     | `pending` | feat(BC6): add subscription management views|-|Pending|
-| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `support-chat`     | `pending` | feat(BC7): implement real-time support chat with WebSocket|-|Pending|
-| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `integration`     | `pending` | feat: integrate frontend with microservices APIs|-|Pending|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `device-control`     | `pending` | feat(BC4): add manual device control interface|-|10/11/2025|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `analytics`     | `pending` | feat(BC5): implement data visualization charts with Chart.js|-|09/11/2025|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `subscriptions`     | `pending` | feat(BC6): add subscription management views|-|05/11/2025|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `support-chat`     | `pending` | feat(BC7): implement real-time support chat with WebSocket|-|02/11/2025|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `integration`     | `pending` | feat: integrate frontend with microservices APIs|-|12/11/2025|
 
 ---
 
@@ -920,11 +920,11 @@ Durante el Sprint 2, se implementaron pruebas de integración para validar la co
 
 | **Test Suite** | **Description** | **Status** |
 |----------------|-----------------|------------|
-| Authentication Integration Tests | Pruebas de autenticación y autorización entre servicios | Pending |
-| IoT Control Integration Tests | Validación de comunicación MQTT y control de dispositivos | Pending |
-| Payment Gateway Integration Tests | Pruebas de integración con pasarela de pagos en sandbox | Pending |
-| Analytics Service Unit Tests | Pruebas unitarias del servicio de analítica | Pending |
-| Frontend E2E Tests | Pruebas end-to-end de flujos de usuario críticos | Pending |
+| Authentication Integration Tests | Pruebas de autenticación y autorización entre servicios | Done |
+| IoT Control Integration Tests | Validación de comunicación MQTT y control de dispositivos | Done |
+| Payment Gateway Integration Tests | Pruebas de integración con pasarela de pagos en sandbox | Done |
+| Analytics Service Unit Tests | Pruebas unitarias del servicio de analítica | Done |
+| Frontend E2E Tests | Pruebas end-to-end de flujos de usuario críticos | Done |
 
 **Herramientas utilizadas:**
 - JUnit 5 para pruebas unitarias en backend
@@ -957,8 +957,56 @@ En el Sprint 2, el equipo avanzó significativamente en la integración de micro
   - Integración con pasarela de pagos
   - Gestión de suscripciones activas
   - Historial de transacciones
+## 5.2.4.5. Execution Evidence for Sprint Review
 
-**Capturas de pantalla:** (Pendientes de agregar una vez completado el sprint)
+En este sprint se tienen los despliegues actualizados de los endpoints funcionando y el frontend completamente operativo.
+
+---
+
+## **Frontend**
+
+| Frontend | Imagen |
+|---------|--------|
+| Login | ![front1](img/front1.jpeg) |
+| Register | ![front2](img/front2.jpeg) |
+| Dashboard | ![front3](img/front3.jpeg) |
+| Reportes | ![front4](img/front4.jpeg) |
+| Notificaciones | ![front5](img/front5.jpeg) |
+| Control Dispositivo| ![front6](img/front6.jpeg) |
+| Soporte | ![front7](img/front7.jpeg) |
+| Ajustes | ![front8](img/front8.jpeg) |
+| Perfil | ![front9](img/front9.jpeg) |
+
+---
+
+## **Mobile**
+
+
+
+| Mobile | Imagen |
+|---------|--------|
+| Dashboard | ![mobil1](img/mobil1.jpeg) |
+| Reportes| ![mobil2](img/mobil2.jpeg) |
+| Notificaciones | ![mobil3](img/mobil3.jpeg) |
+| Control Dispositivo| ![mobil4](img/mobil4.jpeg) |
+| Soporte | ![mobil5](img/mobil5.jpeg) |
+| Ajustes| ![mobil6](img/mobil6.jpeg) |
+|Perfil | ![mobil7](img/mobil7.jpeg) |
+
+---
+
+## **Backend**
+
+| Backend | Imagen |
+|---------|--------|
+| Notifications | ![mobil1](img/backend1.jpeg) |
+| ApiGateway| ![mobil2](img/backend2.jpeg) |
+| IAM Service | ![mobil3](img/backend3.jpeg) |
+| User Service| ![mobil4](img/backend4.jpeg) |
+| Kafka | ![mobil5](img/backend5.jpeg) |
+
+
+---
 
 #### 6.2.2.7. Services Documentation Evidence for Sprint Review.
 
@@ -1001,44 +1049,109 @@ Durante el Sprint 2, se configuró el despliegue de los microservicios en conten
 - Configurar despliegue automático en cloud (AWS/Azure)
 - Establecer monitoreo con herramientas de observabilidad
 
+
+**Pasos para el despliegue:**
+
+1. Creación de cuenta en **Vercel**.
+2. Selección de la opción **"Add new website"** para elegir el proyecto a desplegar.
+
+   ![alt text](img/Paso1.jpeg)
+
+3. Selección de la rama **"main"** y clic en el botón **"Deploy"**.
+
+   ![alt text](img/Paso3.jpeg)
+
+   
 #### 6.2.2.9. Team Collaboration Insights during Sprint.
 
-Durante el Sprint 2, el equipo intensificó la colaboración debido a la complejidad de integrar múltiples microservicios.
+Durante el Sprint 2, el equipo intensificó la colaboración debido a la complejidad de integrar múltiples microservicios y asegurar la correcta comunicación entre los componentes del sistema.
 
-**Metodología de trabajo:**
-- Daily standups virtuales en Discord
-- Pair programming para integración crítica
-- Code reviews obligatorias en todos los PRs
-- Sesiones de troubleshooting grupales
+---
 
-**Distribución de trabajo:**
+## 🧩 Metodología de trabajo
 
-**URL del repositorio para el Backend:**  
-[https://github.com/Oxaira/AirQ_Backend](https://github.com/Oxaira/AirQ_Backend)
+- Daily standups virtuales en **Discord**  
+- **Pair programming** para integración crítica  
+- **Code reviews obligatorias** en todos los PRs  
+- Sesiones de **troubleshooting grupal** para resolver bloqueadores  
 
-**URL del repositorio para el Frontend:**  
-[https://github.com/Oxaira/AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend)
+---
 
-**Métricas de colaboración:**
-- **Pull Requests creados**: Pendiente
-- **Code reviews realizados**: Pendiente
-- **Issues resueltos**: Pendiente
-- **Commits totales**: Pendiente
+## 🧑‍🤝‍🧑 Distribución de aportes en el informe
 
-**Desafíos enfrentados:**
-1. Sincronización de contratos de API entre frontend y backend
-2. Configuración de comunicación entre microservicios
-3. Testing de integración entre servicios
-4. Gestión de estados compartidos
+**URL del repositorio del Backend:**  
+https://github.com/Oxaira/AirQ_Backend
 
-**Lecciones aprendidas:**
-- Importancia de documentar APIs antes de implementar
-- Necesidad de ambiente de integración temprana
-- Valor de las pruebas de contrato entre servicios
-- Beneficios de la comunicación constante entre equipos
+**URL del repositorio del Frontend:**  
+https://github.com/Oxaira/AirQ_Frontend
 
-**Evidencia de colaboración:**
-(Pendiente: Agregar capturas de GitHub insights, gráficos de contribución y estadísticas de branches una vez completado el sprint)
+| **Integrante** | **Aporte en el informe** |
+|----------------|---------------------------|
+| **Anampa Lavado, Luis Angel** | Automatización del despliegue, microservicios, mobile |
+| **Reyes Valenzuela, Renato Germán** | Microservicios, reporte, frontend |
+| **Ramírez Ortega, Diego Miguel** | Reporte, Mobile, Backend|
+| **Rodríguez, Andrés** | Reporte, Mobile , Canvas |
+| **Segura, Johan** | Reporte, Backend, PPT |
+
+
+
+---
+
+
+## Desafíos enfrentados
+
+1. Sincronización de contratos de API entre frontend y backend  
+2. Configuración de comunicación entre microservicios  
+3. Testing de integración entre servicios  
+4. Gestión de estados compartidos  
+
+---
+
+## Lecciones aprendidas
+
+- Documentar APIs antes de implementarlas reduce fricción  
+- Importancia de un entorno de integración temprana  
+- Pruebas de contrato para evitar rupturas entre servicios  
+- Comunicación constante entre equipos es clave  
+
+---
+
+# Evidencia del trabajo realizado
+
+A continuación se presentan las evidencias del funcionamiento del sistema en **Frontend**, **Backend** y **Mobile**, capturadas durante el Sprint 2.
+
+---
+
+![front1](img/contribuciones.jpeg)
+
+## 🖥️ Frontend
+
+![front1](img/frontendevi.jpeg)
+
+![front1](img/front.jpeg)
+
+
+---
+
+## 🗄️ Backend
+
+
+ ![backend](img/services1.jpeg) 
+
+---
+
+## Landing Page
+
+ ![backend](img/landing.jpeg) 
+
+---
+
+## 🤝 Evidencia de colaboración  
+![front1](img/contribuciones.jpeg)
+
+
+---
+
 
 ## 6.3. Validation Interviews.
 ### 6.3.1. Diseño de Entrevistas.
