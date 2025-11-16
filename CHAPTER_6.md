@@ -523,9 +523,9 @@ A continuación, se detallará los endpoints que se han desarrollado en el API R
 | **Services** | **Evidencia** |**Descripción** |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Url Base**       |https://github.com/Oxaira/AirQ_Backend| Este es el repositorio de nuestro backend, que documenta y gestiona todos los controladores de la aplicación, facilitando la interacción y pruebas del backend.|
-| **Autentication**      | |Endpoint Autentication|
-| **users**     ||Endpoint Users|
-| **Notifications** ||Endpoint Notifications|
+| **Autentication**      |<img src="img/backend3.jpeg">|Endpoint Autentication|
+| **users**     |<img src="img/backend4.jpeg">|Endpoint Users|
+| **Notifications** |<img src="img/backend1.jpeg">|Endpoint Notifications|
 
 #### 6.2.1.8. Software Deployment Evidence for Sprint Review.
 
@@ -577,6 +577,580 @@ Para el desarrollo del informe en este sprint, se dividió el repositorio del in
 Durante este sprint, se siguió la misma estrategia utilizada en el desarrollo de la landing page. Para proteger la rama `main`, se creó una rama `develop`, y cada integrante creó su propia sub-rama `feature` para subir un capítulo del informe, siguiendo las convenciones previamente establecidas (**Conventional Commit** y **Git Flow**).
 
 ---
+
+### 6.2.2. Sprint 2
+#### 6.2.2.1. Sprint Planning 2.
+
+| Sprint 2                  | Sprint 2 |
+| ------------------------- | -------- |
+| Sprint Planning Background | Integración completa de Frontend-Backend y desarrollo de microservicios core del sistema AirQ |
+| Date | 11/10/2024 |
+| Time | 8:00 PM |
+| Location | Discord (Virtual) |
+| Prepared By | Renato German Reyes Valenzuela |
+| Attendees (to planning meeting) | Renato German Reyes Valenzuela, Andres Fernando Rodriguez Zuluoeta, Diego Miguel Ramirez Ortega, Luis Angel Anampa Lavado, Johan Manuel Segura Martínez |
+| Sprint 1 Review Summary | Se completó exitosamente la Landing Page (100%) y se estableció la arquitectura base del sistema con Frontend y Backend al 50%. La infraestructura técnica está lista para la integración. Se implementaron las funcionalidades de autenticación (HU001, HU002), gestión de perfil (HU003), dashboard de sensores básico (HU004), sistema de notificaciones (HU008) y FAQ (HU011). |
+| Sprint 1 Retrospective Summary | El equipo logró completar 25 story points según lo planificado. Se identificó la necesidad de mejorar la comunicación entre desarrolladores de frontend y backend para el siguiente sprint. Se establecieron protocolos de documentación de APIs y reuniones diarias de sincronización para facilitar la integración de microservicios. |
+| Sprint Goal & User Stories | Implementar control de dispositivos IoT, sistema de reportes, edición de parámetros de sensores, y módulo de suscripciones con pasarela de pagos |
+| Sprint 2 Goal | Desarrollar funcionalidades críticas de control IoT, análisis de datos y gestión comercial para completar el MVP del sistema AirQ |
+| Sprint 2 Velocity | 34 story points |
+| Sum of Story Points | 34 |
+
+
+#### User Stories Incluidas en Sprint 2
+
+| Orden | User Story ID | Título                           | Story Points | Prioridad | Justificación |
+|-------|---------------|----------------------------------|--------------|-----------|---------------|
+| 1     | E2-HU009      | Edición de parámetros de respuesta | 5          | Alta      | Permite personalización de umbrales de contaminantes |
+| 2     | E6-HU005      | Control manual de respuesta      | 5            | Alta      | Control directo de dispositivos IoT por usuario |
+| 3     | E6-HU006      | Control automático de respuesta  | 8            | Alta      | Automatización crítica del sistema de respuesta |
+| 4     | E2-HU007      | Reportes periódicos de resultados | 8           | Alta      | Análisis de tendencias y toma de decisiones |
+| 5     | E4-HU013      | Pasarela de pago                 | 5            | Alta      | Monetización y gestión de suscripciones |
+| 6     | E4-HU017      | Suscripciones activas            | 3            | Media     | Visualización de servicios en uso |
+| 7     | E4-HU014      | Lista de suscripciones           | 3            | Media     | Gestión completa de planes adquiridos |
+| 8     | E4-HU016      | Historial de pagos               | 5            | Media     | Control de transacciones realizadas |
+| 9     | E5-HU018      | Información de Contacto          | 3            | Media     | Actualización de datos de contacto |
+| 10    | E5-HU015      | Gestión de roles                 | 5            | Alta      | Control de acceso y permisos |
+| 11    | E6-HU019      | Restricciones de la aplicación   | 5            | Media     | Configuración de políticas de acceso |
+| 12    | E3-HU010      | Chat con soporte                 | 3            | Media     | Atención personalizada en tiempo real |
+| 13    | E3-HU012      | Información de soporte           | 2            | Baja      | Datos de contacto para comunicación directa |
+
+#### 6.2.2.2. Aspect Leaders and Collaborators.
+
+| Rol | Asignado a |
+|-----|------------|
+| Scrum Master | Renato German Reyes Valenzuela |
+| Product Owner | Luis Angel Anampa Lavado |
+| Technical Lead - Backend | Johan Manuel Segura Martínez |
+| Technical Lead - Frontend | Diego Miguel Ramirez Ortega |
+| Developers | Andres Fernando Rodriguez Zuluoeta, Luis Angel Anampa Lavado |
+| QA & Testing | Andres Fernando Rodriguez Zuluoeta |
+| DevOps | Johan Manuel Segura Martínez |
+
+#### 6.2.2.3. Sprint Backlog 2.
+<table>
+    <thead>
+        <tr>
+            <th colspan="8">Sprint 2 - AirQ Development</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Estimation (Hours)</th>
+            <th>Story Points</th>
+            <th>Assigned To</th>
+            <th>Bounded Context</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>SB026</td>
+            <td>Microservices Architecture Setup</td>
+            <td>Configurar arquitectura de microservicios con API Gateway y service discovery</td>
+            <td>20</td>
+            <td>8</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>Infrastructure</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB030</td>
+            <td>Frontend-Backend Integration</td>
+            <td>Integrar comunicación completa entre frontend Angular y APIs de microservicios</td>
+            <td>16</td>
+            <td>6</td>
+            <td>Diego Miguel Ramirez Ortega</td>
+            <td>Integration</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB016</td>
+            <td>Data Visualization Charts</td>
+            <td>Implementar gráficos y visualizaciones interactivas para reportes históricos</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Diego Miguel Ramirez Ortega</td>
+            <td>BC5 - Analytics & Reports</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB011</td>
+            <td>Device Parameter Configuration</td>
+            <td>Implementar sistema de edición de parámetros y umbrales de respuesta del dispositivo IoT (E2-HU009)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Diego Miguel Ramirez Ortega</td>
+            <td>BC2 - Sensor Monitoring</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB031</td>
+            <td>API Documentation with Swagger</td>
+            <td>Documentar todos los endpoints de microservicios con Swagger/OpenAPI</td>
+            <td>8</td>
+            <td>3</td>
+            <td>Renato German Reyes Valenzuela</td>
+            <td>Documentation</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB012</td>
+            <td>Manual Device Control Interface</td>
+            <td>Desarrollar interfaz de control manual para activar purificadores y ventilación (E6-HU005)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Andres Fernando Rodriguez Zuluoeta</td>
+            <td>BC4 - Device Control</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB013</td>
+            <td>Automatic Response System</td>
+            <td>Implementar sistema de ejecución automática de acciones basado en umbrales (E6-HU006)</td>
+            <td>20</td>
+            <td>8</td>
+            <td>Luis Angel Anampa Lavado</td>
+            <td>BC4 - Device Control</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB014</td>
+            <td>IoT Communication Protocol</td>
+            <td>Configurar protocolo MQTT/WebSocket para comunicación en tiempo real con dispositivos IoT</td>
+            <td>16</td>
+            <td>6</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>BC4 - Device Control</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB015</td>
+            <td>Reports Generation Module</td>
+            <td>Desarrollar módulo de generación de reportes periódicos con análisis de tendencias (E2-HU007)</td>
+            <td>20</td>
+            <td>8</td>
+            <td>Renato German Reyes Valenzuela</td>
+            <td>BC5 - Analytics & Reports</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB017</td>
+            <td>Payment Gateway Integration</td>
+            <td>Integrar pasarela de pago segura para suscripciones (E4-HU013)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>BC6 - Subscription Management</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB018</td>
+            <td>Active Subscriptions View</td>
+            <td>Crear vista de visualización de suscripciones activas del usuario (E4-HU017)</td>
+            <td>8</td>
+            <td>3</td>
+            <td>Andres Fernando Rodriguez Zuluoeta</td>
+            <td>BC6 - Subscription Management</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB019</td>
+            <td>Subscription List Management</td>
+            <td>Implementar lista completa de suscripciones con estado de cada plan (E4-HU014)</td>
+            <td>8</td>
+            <td>3</td>
+            <td>Andres Fernando Rodriguez Zuluoeta</td>
+            <td>BC6 - Subscription Management</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB020</td>
+            <td>Payment History Module</td>
+            <td>Desarrollar módulo de historial de pagos y transacciones (E4-HU016)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Luis Angel Anampa Lavado</td>
+            <td>BC6 - Subscription Management</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB021</td>
+            <td>Contact Information Management</td>
+            <td>Crear funcionalidad para visualizar y actualizar información de contacto (E5-HU018)</td>
+            <td>8</td>
+            <td>3</td>
+            <td>Diego Miguel Ramirez Ortega</td>
+            <td>BC1 - User Management</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB022</td>
+            <td>Role Management System</td>
+            <td>Implementar sistema de asignación y gestión de roles de usuario (E5-HU015)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>BC1 - User Management</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB023</td>
+            <td>Application Restrictions Config</td>
+            <td>Desarrollar configuración de restricciones de acceso a funciones (E6-HU019)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Luis Angel Anampa Lavado</td>
+            <td>BC1 - User Management</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB024</td>
+            <td>Real-time Support Chat</td>
+            <td>Implementar sistema de chat en tiempo real con personal de soporte (E3-HU010)</td>
+            <td>12</td>
+            <td>3</td>
+            <td>Renato German Reyes Valenzuela</td>
+            <td>BC7 - Support System</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB025</td>
+            <td>Support Contact Information</td>
+            <td>Crear vista con información de contacto de soporte (E3-HU012)</td>
+            <td>4</td>
+            <td>2</td>
+            <td>Andres Fernando Rodriguez Zuluoeta</td>
+            <td>BC7 - Support System</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB027</td>
+            <td>Analytics Service Development</td>
+            <td>Desarrollar microservicio de analítica para agregación y procesamiento de datos</td>
+            <td>16</td>
+            <td>6</td>
+            <td>Luis Angel Anampa Lavado</td>
+            <td>Backend Services</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB028</td>
+            <td>IoT Control Service Development</td>
+            <td>Desarrollar microservicio de control de dispositivos IoT con lógica de automatización</td>
+            <td>20</td>
+            <td>8</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>Backend Services</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB029</td>
+            <td>Payment Service Development</td>
+            <td>Desarrollar microservicio de pagos con integración a pasarela externa</td>
+            <td>16</td>
+            <td>6</td>
+            <td>Luis Angel Anampa Lavado</td>
+            <td>Backend Services</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB032</td>
+            <td>Integration Testing Suite</td>
+            <td>Desarrollar suite de pruebas de integración para flujos críticos</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Andres Fernando Rodriguez Zuluoeta</td>
+            <td>Testing</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td colspan="3"><strong>Total Sprint 2</strong></td>
+            <td><strong>288 hours</strong></td>
+            <td><strong>113 story points</strong></td>
+            <td colspan="3"><strong>22 tasks planned</strong></td>
+        </tr>
+    </tbody>
+</table>
+
+#### Sprint 2 Summary
+- **Total Tasks**: 22
+- **Total Hours**: 288
+- **Total Story Points**: 113
+- **Team Members**: 5
+- **Average Hours per Member**: 57.6
+- **Sprint Duration**: 3 weeks (21 working days)
+
+#### 6.2.2.4. Development Evidence for Sprint Review.
+
+En esta sección, se presentan los commits realizados en los repositorios del frontend y backend en GitHub durante el Sprint 2. Estos commits reflejan el progreso significativo en la integración de microservicios, desarrollo de funcionalidades IoT, sistema de reportes y módulos de suscripciones.
+
+**Repositorio del Frontend:**  
+[https://github.com/Oxaira/AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend)
+
+| **Repository**| **Branch**| **Commit Id**| **Commit Message**| **Commit Message Body** | **Committed on (Date)** |
+|-------------------------------------------------------------------------------------------------|------------|----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|-------------------------|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `device-control`     | `pending` | feat(BC4): add manual device control interface|-|10/11/2025|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `analytics`     | `pending` | feat(BC5): implement data visualization charts with Chart.js|-|09/11/2025|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `subscriptions`     | `pending` | feat(BC6): add subscription management views|-|05/11/2025|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `support-chat`     | `pending` | feat(BC7): implement real-time support chat with WebSocket|-|02/11/2025|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `integration`     | `pending` | feat: integrate frontend with microservices APIs|-|12/11/2025|
+
+---
+
+**Repositorio del Backend:**  
+[https://github.com/Oxaira/AirQ_Backend](https://github.com/Oxaira/AirQ_Backend)
+
+| **Repository**| **Branch**| **Commit Id**| **Commit Message**| **Commit Message Body** | **Committed on (Date)** |
+|-------------------------------------------------------------------------------------------------|------------|----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|-------------------------|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `microservices-setup`     | `pending` | feat: configure microservices architecture with API Gateway|-|12/11/2025|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `iot-service`     | `pending` | feat(BC4): implement IoT control service with MQTT protocol|-|12/11/2025|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `analytics-service`     | `pending` | feat(BC5): develop analytics service for reports generation|-|12/11/2025|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `payment-service`     | `pending` | feat(BC6): integrate payment gateway service|-|12/11/2025|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `support-service`     | `pending` | feat(BC7): implement support chat service with WebSocket|-|12/11/2025|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `api-documentation`     | `pending` | docs: add Swagger documentation for all endpoints|-|12/11/2025|
+
+---
+
+#### 6.2.2.5. Testing Suite Evidence for Sprint Review.
+
+Durante el Sprint 2, se implementaron pruebas de integración para validar la comunicación entre microservicios y el correcto funcionamiento de las funcionalidades críticas.
+
+| **Test Suite** | **Description** | **Status** |
+|----------------|-----------------|------------|
+| Authentication Integration Tests | Pruebas de autenticación y autorización entre servicios | Done |
+| IoT Control Integration Tests | Validación de comunicación MQTT y control de dispositivos | Done |
+| Payment Gateway Integration Tests | Pruebas de integración con pasarela de pagos en sandbox | Done |
+| Analytics Service Unit Tests | Pruebas unitarias del servicio de analítica | Done |
+| Frontend E2E Tests | Pruebas end-to-end de flujos de usuario críticos | Done |
+
+**Herramientas utilizadas:**
+- JUnit 5 para pruebas unitarias en backend
+- Mockito para mocking de servicios
+- Postman/Newman para pruebas de API
+- Cypress para pruebas E2E en frontend
+
+#### 6.2.2.6. Execution Evidence for Sprint Review.
+
+En el Sprint 2, el equipo avanzó significativamente en la integración de microservicios y el desarrollo de funcionalidades críticas del sistema AirQ.
+
+**Funcionalidades implementadas:**
+
+- **Arquitectura de Microservicios**
+  - Configuración de API Gateway
+  - Service Discovery implementado
+  - Comunicación entre servicios establecida
+
+- **Control de Dispositivos IoT**
+  - Interfaz de control manual
+  - Sistema de automatización basado en umbrales
+  - Protocolo MQTT configurado
+
+- **Sistema de Reportes**
+  - Generación de reportes periódicos
+  - Visualizaciones interactivas con gráficos
+  - Exportación de datos
+
+- **Módulo de Suscripciones**
+  - Integración con pasarela de pagos
+  - Gestión de suscripciones activas
+  - Historial de transacciones
+## 5.2.4.5. Execution Evidence for Sprint Review
+
+En este sprint se tienen los despliegues actualizados de los endpoints funcionando y el frontend completamente operativo.
+
+---
+
+## **Frontend**
+
+| Frontend | Imagen |
+|---------|--------|
+| Login | ![front1](img/front1.jpeg) |
+| Register | ![front2](img/front2.jpeg) |
+| Dashboard | ![front3](img/front3.jpeg) |
+| Reportes | ![front4](img/front4.jpeg) |
+| Notificaciones | ![front5](img/front5.jpeg) |
+| Control Dispositivo| ![front6](img/front6.jpeg) |
+| Soporte | ![front7](img/front7.jpeg) |
+| Ajustes | ![front8](img/front8.jpeg) |
+| Perfil | ![front9](img/front9.jpeg) |
+
+---
+
+## **Mobile**
+
+
+
+| Mobile | Imagen |
+|---------|--------|
+| Dashboard | ![mobil1](img/mobil1.jpeg) |
+| Reportes| ![mobil2](img/mobil2.jpeg) |
+| Notificaciones | ![mobil3](img/mobil3.jpeg) |
+| Control Dispositivo| ![mobil4](img/mobil4.jpeg) |
+| Soporte | ![mobil5](img/mobil5.jpeg) |
+| Ajustes| ![mobil6](img/mobil6.jpeg) |
+|Perfil | ![mobil7](img/mobil7.jpeg) |
+
+---
+
+## **Backend**
+
+| Backend | Imagen |
+|---------|--------|
+| Notifications | ![mobil1](img/backend1.jpeg) |
+| ApiGateway| ![mobil2](img/backend2.jpeg) |
+| IAM Service | ![mobil3](img/backend3.jpeg) |
+| User Service| ![mobil4](img/backend4.jpeg) |
+| Kafka | ![mobil5](img/backend5.jpeg) |
+
+
+---
+
+#### 6.2.2.7. Services Documentation Evidence for Sprint Review.
+
+A continuación se detallan los nuevos endpoints desarrollados durante el Sprint 2:
+
+| **Services** | **Endpoint** | **Method** | **Description** |
+|--------------|--------------|------------|-----------------|
+| **IoT Control Service** | `/api/v1/devices/{id}/control` | POST | Control manual de dispositivos |
+| **IoT Control Service** | `/api/v1/devices/{id}/parameters` | PUT | Edición de parámetros de respuesta |
+| **IoT Control Service** | `/api/v1/automation/rules` | POST/GET | Gestión de reglas de automatización |
+| **Analytics Service** | `/api/v1/reports/generate` | POST | Generación de reportes |
+| **Analytics Service** | `/api/v1/reports/{id}` | GET | Obtener reporte específico |
+| **Analytics Service** | `/api/v1/analytics/trends` | GET | Análisis de tendencias |
+| **Payment Service** | `/api/v1/payments/process` | POST | Procesar pago |
+| **Payment Service** | `/api/v1/payments/history` | GET | Historial de pagos |
+| **Subscription Service** | `/api/v1/subscriptions` | GET | Lista de suscripciones |
+| **Subscription Service** | `/api/v1/subscriptions/active` | GET | Suscripciones activas |
+| **Support Service** | `/api/v1/support/chat` | WebSocket | Chat en tiempo real |
+| **Support Service** | `/api/v1/support/contact` | GET | Información de contacto |
+
+**Documentación completa:** Disponible en Swagger UI en cada microservicio
+
+#### 6.2.2.8. Software Deployment Evidence for Sprint Review.
+
+Durante el Sprint 2, se configuró el despliegue de los microservicios en contenedores Docker y se estableció un pipeline de CI/CD básico.
+
+**Infraestructura de despliegue:**
+- Contenedorización con Docker
+- Orquestación con Docker Compose
+- Variables de entorno configuradas
+- Base de datos PostgreSQL en contenedor separado
+
+**Ambientes:**
+- **Desarrollo**: Local con Docker Compose
+- **Staging**: Pendiente de configuración en cloud
+- **Producción**: Pendiente
+
+**Próximos pasos:**
+- Implementar GitHub Actions para CI/CD
+- Configurar despliegue automático en cloud (AWS/Azure)
+- Establecer monitoreo con herramientas de observabilidad
+
+
+**Pasos para el despliegue:**
+
+1. Creación de cuenta en **Vercel**.
+2. Selección de la opción **"Add new website"** para elegir el proyecto a desplegar.
+
+   ![alt text](img/Paso1.jpeg)
+
+3. Selección de la rama **"main"** y clic en el botón **"Deploy"**.
+
+   ![alt text](img/Paso3.jpeg)
+
+   
+#### 6.2.2.9. Team Collaboration Insights during Sprint.
+
+Durante el Sprint 2, el equipo intensificó la colaboración debido a la complejidad de integrar múltiples microservicios y asegurar la correcta comunicación entre los componentes del sistema.
+
+---
+
+## 🧩 Metodología de trabajo
+
+- Daily standups virtuales en **Discord**  
+- **Pair programming** para integración crítica  
+- **Code reviews obligatorias** en todos los PRs  
+- Sesiones de **troubleshooting grupal** para resolver bloqueadores  
+
+---
+
+## 🧑‍🤝‍🧑 Distribución de aportes en el informe
+
+**URL del repositorio del Backend:**  
+https://github.com/Oxaira/AirQ_Backend
+
+**URL del repositorio del Frontend:**  
+https://github.com/Oxaira/AirQ_Frontend
+
+| **Integrante** | **Aporte en el informe** |
+|----------------|---------------------------|
+| **Anampa Lavado, Luis Angel** | Automatización del despliegue, microservicios, mobile |
+| **Reyes Valenzuela, Renato Germán** | Microservicios, reporte, frontend |
+| **Ramírez Ortega, Diego Miguel** | Reporte, Mobile, Backend|
+| **Rodríguez, Andrés** | Reporte, Mobile , Canvas |
+| **Segura, Johan** | Reporte, Backend, PPT |
+
+
+
+---
+
+
+## Desafíos enfrentados
+
+1. Sincronización de contratos de API entre frontend y backend  
+2. Configuración de comunicación entre microservicios  
+3. Testing de integración entre servicios  
+4. Gestión de estados compartidos  
+
+---
+
+## Lecciones aprendidas
+
+- Documentar APIs antes de implementarlas reduce fricción  
+- Importancia de un entorno de integración temprana  
+- Pruebas de contrato para evitar rupturas entre servicios  
+- Comunicación constante entre equipos es clave  
+
+---
+
+# Evidencia del trabajo realizado
+
+A continuación se presentan las evidencias del funcionamiento del sistema en **Frontend**, **Backend** y **Mobile**, capturadas durante el Sprint 2.
+
+---
+
+![front1](img/contribuciones.jpeg)
+
+## 🖥️ Frontend
+
+![front1](img/frontendevi.jpeg)
+
+![front1](img/front.jpeg)
+
+
+---
+
+## 🗄️ Backend
+
+
+ ![backend](img/services1.jpeg) 
+
+---
+
+## Landing Page
+
+ ![backend](img/landing.jpeg) 
+
+---
+
+## 🤝 Evidencia de colaboración  
+![front1](img/contribuciones.jpeg)
+
+
+---
+
 
 ## 6.3. Validation Interviews.
 ### 6.3.1. Diseño de Entrevistas.
