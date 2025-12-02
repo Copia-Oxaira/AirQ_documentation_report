@@ -1381,18 +1381,13 @@ Durante el Sprint 2, se configuró el despliegue de los microservicios en conten
 **Ambientes:**
 - **Desarrollo**: 
   - Local con Docker Compose
-  - MQTT Broker de pruebas local (Mosquitto)
   - Simulador de dispositivos IoT para testing
   
-- **Staging**: 
-  - Infraestructura en [CLOUD PROVIDER]
-  - MQTT Broker en cloud con certificados de testing
-  - Base de datos de staging con datos sintéticos
-  
-- **Producción**: 
-  - [ESPECIFICAR infraestructura de producción]
-  - MQTT Broker con alta disponibilidad
-  - Monitoreo 24/7 con [HERRAMIENTA]
+- **Producción (Desplegado):** 
+  - **Frontend & Landing Page (Vercel):** [https://air-q-landing-page.vercel.app/](https://air-q-landing-page.vercel.app/)
+  - **Backend Base URL (Azure):** `http://20.81.137.217/`
+  - **API Gateway Endpoint:** `http://20.81.137.217:8091/api/v1`
+  - Infraestructura en Azure Cloud con contenedores Docker
 
 ---
 
@@ -1435,12 +1430,12 @@ Durante el Sprint 2, se configuró el despliegue de los microservicios en conten
    - Abrir código `TF-ESP32.ino` en Arduino IDE
    - Modificar credenciales WiFi:
      ```cpp
-     const char* ssid = "TU_NOMBRE_WIFI";
+     const char* ssid = "Andres1";
      const char* password = "TU_CONTRASEÑA_WIFI";
      ```
    - Configurar URL del backend:
      ```cpp
-     String backendURL = "http://tu-servidor.com/api/datos";
+     String backendURL = "http://20.81.137.217:8091/api/v1/devices/{id}/data";
      ```
    - Ajustar RZERO_CALIBRADO si es necesario (según ambiente)
 
@@ -1652,3 +1647,27 @@ A continuación se presentan las evidencias del funcionamiento del sistema en **
 | **Resumen:** La entrevistada reconoce que La landing page de Oxaira tiene una base sólida con un mensaje claro sobre qué hace el producto, buena jerarquía visual y diseño limpio, pero enfrenta desafíos importantes en la conversión. El principal problema es que no responde el "por qué me importa" - falta conectar con problemas específicos del usuario (salud, familia, alergias) y los beneficios tangibles no son evidentes en el hero section. Además, hay confusión en el journey de conversión con dos CTAs principales sin prioridad clara, ausencia de información crucial como precio y métricas específicas, falta de prueba social real, y un formulario que pide datos prematuramente. El titular, aunque descriptivo, es funcional pero no emocional ni persuasivo. La recomendación principal es evolucionar la propuesta de valor de "qué hace" a "por qué lo necesito", agregando testimonios, clarificando el CTA prioritario, y visualizando mejor el problema que resuelve para generar conexión emocional y urgencia. |
 | <strong>Enlace de video:</strong> [enlace](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218664_upc_edu_pe/EdE1k7pQAmpIrnapz55HGJQBs9CxM6ZNVItXvDza7KO0_Q?e=AgIjc2&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 | <strong>Foto del entrevistado:</strong><br><img src="img/entrevista_maria.png" alt="Entrevista - FatimaUrbina" height="200"/> |
+
+# Conclusiones
+
+1. **Integración Exitosa de IoT y Cloud:** Se logró implementar una arquitectura robusta que conecta dispositivos ESP32 con una nube de microservicios, permitiendo la transmisión eficiente de datos de calidad del aire en tiempo real.
+2. **Escalabilidad mediante Microservicios:** La adopción de una arquitectura basada en microservicios y contenedores Docker facilita el mantenimiento, despliegue y escalabilidad futura del sistema, permitiendo agregar nuevas funcionalidades sin afectar la operación existente.
+3. **Experiencia de Usuario Multiplataforma:** El desarrollo de aplicaciones web y móviles sincronizadas proporciona a los usuarios acceso flexible a la información de sus dispositivos, mejorando la propuesta de valor del producto AirQ.
+4. **Validación de Mercado:** Las entrevistas y pruebas de usuario han permitido refinar la propuesta de valor y la interfaz de usuario, asegurando que el producto final resuelva necesidades reales de monitoreo ambiental.
+
+# Bibliografía
+
+1. Espressif Systems. (2024). *ESP32 Technical Reference Manual*. Recuperado de https://www.espressif.com/en/support/documents/technical-documents
+2. Adafruit Industries. (2024). *DHT-sensor-library Documentation*. Recuperado de https://github.com/adafruit/DHT-sensor-library
+3. Docker Inc. (2024). *Docker Documentation*. Recuperado de https://docs.docker.com/
+4. React Native Community. (2024). *React Native Documentation*. Recuperado de https://reactnative.dev/docs/getting-started
+5. Spring Projects. (2024). *Spring Boot Reference Guide*. Recuperado de https://spring.io/projects/spring-boot
+6. Newman, S. (2015). *Building Microservices: Designing Fine-Grained Systems*. O'Reilly Media.
+
+# Anexos
+
+## Video about the Product
+[Ver video del producto](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218664_upc_edu_pe/cQq7wXDA6_X7SpeVsm0-jsHUEgUAmws0AlTSGIGbOQ9_ZUKsww?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0=&)
+
+## Video about the Team
+[Ver video del equipo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202218664_upc_edu_pe/cQpHysMQ70MuQ6alpnfZ6fuCEgUA6774wLickBNvOmkAlOHVRA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0=&)
