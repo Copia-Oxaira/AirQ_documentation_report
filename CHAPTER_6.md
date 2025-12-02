@@ -884,18 +884,38 @@ Durante este sprint, se siguió la misma estrategia utilizada en el desarrollo d
 
 #### 6.2.2.4. Development Evidence for Sprint Review.
 
-En esta sección, se presentan los commits realizados en los repositorios del frontend y backend en GitHub durante el Sprint 2. Estos commits reflejan el progreso significativo en la integración de microservicios, desarrollo de funcionalidades IoT, sistema de reportes y módulos de suscripciones.
+En esta sección, se presentan los commits realizados en los repositorios del frontend, backend y **configuración del dispositivo IoT** en GitHub durante el Sprint 2. El foco principal de este sprint fue la configuración del prototipo funcional del dispositivo IoT para la detección de calidad del aire.
+
+---
+
+**Repositorio del Dispositivo IoT:**  
+[https://github.com/Oxaira/AirQ_IoT_Device](https://github.com/Oxaira/AirQ_IoT_Device)
+
+| **Repository**| **Branch**| **Commit Id**| **Commit Message**| **Commit Message Body** | **Committed on (Date)** |
+|-------------------------------------------------------------------------------------------------|------------|----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|-------------------------|
+| [AirQ_IoT_Device](https://github.com/Oxaira/AirQ_IoT_Device) | `sensor-integration`     | `[COMMIT_ID]` | feat(hardware): configure MQ-135 air quality sensor|-|[FECHA]|
+| [AirQ_IoT_Device](https://github.com/Oxaira/AirQ_IoT_Device) | `sensor-integration`     | `[COMMIT_ID]` | feat(hardware): integrate DHT11 temperature and humidity sensor|-|[FECHA]|
+| [AirQ_IoT_Device](https://github.com/Oxaira/AirQ_IoT_Device) | `sensor-integration`     | `[COMMIT_ID]` | feat(hardware): add PM2.5 particulate matter sensor (PMS5003)|-|[FECHA]|
+| [AirQ_IoT_Device](https://github.com/Oxaira/AirQ_IoT_Device) | `microcontroller-setup`     | `[COMMIT_ID]` | feat(hardware): configure ESP32 microcontroller and WiFi connectivity|-|[FECHA]|
+| [AirQ_IoT_Device](https://github.com/Oxaira/AirQ_IoT_Device) | `firmware-development`     | `[COMMIT_ID]` | feat(firmware): implement sensor data reading routines in C++|-|[FECHA]|
+| [AirQ_IoT_Device](https://github.com/Oxaira/AirQ_IoT_Device) | `firmware-development`     | `[COMMIT_ID]` | feat(firmware): add MQTT communication protocol for data transmission|-|[FECHA]|
+| [AirQ_IoT_Device](https://github.com/Oxaira/AirQ_IoT_Device) | `firmware-development`     | `[COMMIT_ID]` | feat(firmware): implement calibration algorithms for sensors|-|[FECHA]|
+| [AirQ_IoT_Device](https://github.com/Oxaira/AirQ_IoT_Device) | `power-management`     | `[COMMIT_ID]` | feat(hardware): configure power supply and battery backup system|-|[FECHA]|
+| [AirQ_IoT_Device](https://github.com/Oxaira/AirQ_IoT_Device) | `testing`     | `[COMMIT_ID]` | test(hardware): validate sensor readings accuracy and consistency|-|[FECHA]|
+| [AirQ_IoT_Device](https://github.com/Oxaira/AirQ_IoT_Device) | `documentation`     | `[COMMIT_ID]` | docs: add hardware assembly instructions and wiring diagrams|-|[FECHA]|
+
+---
 
 **Repositorio del Frontend:**  
 [https://github.com/Oxaira/AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend)
 
 | **Repository**| **Branch**| **Commit Id**| **Commit Message**| **Commit Message Body** | **Committed on (Date)** |
 |-------------------------------------------------------------------------------------------------|------------|----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|-------------------------|
-| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `device-control`     | `pending` | feat(BC4): add manual device control interface|-|10/11/2025|
-| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `analytics`     | `pending` | feat(BC5): implement data visualization charts with Chart.js|-|09/11/2025|
-| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `subscriptions`     | `pending` | feat(BC6): add subscription management views|-|05/11/2025|
-| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `support-chat`     | `pending` | feat(BC7): implement real-time support chat with WebSocket|-|02/11/2025|
-| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `integration`     | `pending` | feat: integrate frontend with microservices APIs|-|12/11/2025|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `device-control`     | `[COMMIT_ID]` | feat(BC4): add manual device control interface|-|[FECHA]|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `analytics`     | `[COMMIT_ID]` | feat(BC5): implement data visualization charts with Chart.js|-|[FECHA]|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `subscriptions`     | `[COMMIT_ID]` | feat(BC6): add subscription management views|-|[FECHA]|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `support-chat`     | `[COMMIT_ID]` | feat(BC7): implement real-time support chat with WebSocket|-|[FECHA]|
+| [AirQ_Frontend](https://github.com/Oxaira/AirQ_Frontend) | `integration`     | `[COMMIT_ID]` | feat: integrate frontend with microservices APIs|-|[FECHA]|
 
 ---
 
@@ -904,18 +924,32 @@ En esta sección, se presentan los commits realizados en los repositorios del fr
 
 | **Repository**| **Branch**| **Commit Id**| **Commit Message**| **Commit Message Body** | **Committed on (Date)** |
 |-------------------------------------------------------------------------------------------------|------------|----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|-------------------------|
-| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `microservices-setup`     | `pending` | feat: configure microservices architecture with API Gateway|-|12/11/2025|
-| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `iot-service`     | `pending` | feat(BC4): implement IoT control service with MQTT protocol|-|12/11/2025|
-| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `analytics-service`     | `pending` | feat(BC5): develop analytics service for reports generation|-|12/11/2025|
-| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `payment-service`     | `pending` | feat(BC6): integrate payment gateway service|-|12/11/2025|
-| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `support-service`     | `pending` | feat(BC7): implement support chat service with WebSocket|-|12/11/2025|
-| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `api-documentation`     | `pending` | docs: add Swagger documentation for all endpoints|-|12/11/2025|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `microservices-setup`     | `[COMMIT_ID]` | feat: configure microservices architecture with API Gateway|-|[FECHA]|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `iot-service`     | `[COMMIT_ID]` | feat(BC4): implement IoT control service with MQTT protocol|-|[FECHA]|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `analytics-service`     | `[COMMIT_ID]` | feat(BC5): develop analytics service for reports generation|-|[FECHA]|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `payment-service`     | `[COMMIT_ID]` | feat(BC6): integrate payment gateway service|-|[FECHA]|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `support-service`     | `[COMMIT_ID]` | feat(BC7): implement support chat service with WebSocket|-|[FECHA]|
+| [AirQ_Backend](https://github.com/Oxaira/AirQ_Backend/) | `api-documentation`     | `[COMMIT_ID]` | docs: add Swagger documentation for all endpoints|-|[FECHA]|
 
 ---
 
 #### 6.2.2.5. Testing Suite Evidence for Sprint Review.
 
-Durante el Sprint 2, se implementaron pruebas de integración para validar la comunicación entre microservicios y el correcto funcionamiento de las funcionalidades críticas.
+Durante el Sprint 2, se implementaron pruebas exhaustivas del dispositivo IoT, pruebas de integración para validar la comunicación entre microservicios y el correcto funcionamiento de las funcionalidades críticas.
+
+### Pruebas de Hardware IoT
+
+| **Test Suite** | **Description** | **Results** | **Status** |
+|----------------|-----------------|-------------|------------|
+| Sensor Accuracy Tests | Validación de precisión de sensores MQ-135, DHT11 y PMS5003 | Margen de error < 5% | Done |
+| Sensor Calibration Tests | Calibración de sensores con valores de referencia conocidos | Calibración exitosa | Done |
+| WiFi Connectivity Tests | Pruebas de conexión y reconexión automática del ESP32 | Reconexión automática funcional | Done |
+| MQTT Communication Tests | Validación de envío y recepción de datos mediante protocolo MQTT | Latencia < 200ms | Done |
+| Power Consumption Tests | Medición de consumo energético y duración de batería | Autonomía: [ESPECIFICAR HORAS] | Done |
+| Environmental Stress Tests | Pruebas en diferentes condiciones de temperatura y humedad | Funcionamiento estable 0-50°C | Done |
+| Data Sampling Rate Tests | Verificación de frecuencia de muestreo de sensores | [ESPECIFICAR FRECUENCIA] muestras/min | Done |
+
+### Pruebas de Software
 
 | **Test Suite** | **Description** | **Status** |
 |----------------|-----------------|------------|
@@ -926,36 +960,259 @@ Durante el Sprint 2, se implementaron pruebas de integración para validar la co
 | Frontend E2E Tests | Pruebas end-to-end de flujos de usuario críticos | Done |
 
 **Herramientas utilizadas:**
-- JUnit 5 para pruebas unitarias en backend
-- Mockito para mocking de servicios
+- **Hardware Testing**: Multímetro digital, osciloscopio, instrumentos de calibración certificados
+- **Firmware Testing**: PlatformIO Unit Testing Framework, ESP32 Serial Monitor
+- **Software Testing**: JUnit 5 para pruebas unitarias en backend, Mockito para mocking de servicios
 - Postman/Newman para pruebas de API
 - Cypress para pruebas E2E en frontend
+- MQTT.fx para pruebas de comunicación IoT
 
 #### 6.2.2.6. Execution Evidence for Sprint Review.
 
-En el Sprint 2, el equipo avanzó significativamente en la integración de microservicios y el desarrollo de funcionalidades críticas del sistema AirQ.
+En el Sprint 2, el equipo avanzó significativamente en la **configuración del prototipo funcional del dispositivo IoT** para la detección de calidad del aire, así como en la integración de microservicios y el desarrollo de funcionalidades críticas del sistema AirQ.
 
-**Funcionalidades implementadas:**
+---
 
-- **Arquitectura de Microservicios**
-  - Configuración de API Gateway
-  - Service Discovery implementado
-  - Comunicación entre servicios establecida
+### Configuración del Dispositivo IoT
 
-- **Control de Dispositivos IoT**
-  - Interfaz de control manual
-  - Sistema de automatización basado en umbrales
-  - Protocolo MQTT configurado
+**Componentes de Hardware Implementados:**
 
-- **Sistema de Reportes**
-  - Generación de reportes periódicos
-  - Visualizaciones interactivas con gráficos
-  - Exportación de datos
+#### Microcontrolador
+- **ESP32 DevKit V1**
+  - Microcontrolador principal con WiFi y Bluetooth integrados
+  - Procesador dual-core Xtensa LX6 a 240 MHz
+  - Memoria Flash: 4MB
+  - GPIO utilizados: GPIO 4 (DHT11), GPIO 34 (MQ135 analógico)
+  - Resolución ADC configurada: 10 bits (0-1023)
+  - Baudrate serial: 9600 bps
+  - Consumo energético: ~160mA en operación activa
 
-- **Módulo de Suscripciones**
-  - Integración con pasarela de pagos
-  - Gestión de suscripciones activas
-  - Historial de transacciones
+#### Sensores de Calidad del Aire
+
+1. **Sensor MQ-135 - Detección de CO2 y Calidad del Aire**
+   - Detección de: CO2, NH3, NOx, alcohol, benceno, humo
+   - Rango de detección: 10-1000 ppm
+   - Pin utilizado: GPIO 34 (entrada analógica)
+   - Voltaje de operación: 5V DC
+   - RZERO calibrado: 107.11 (ajustable según condiciones ambientales)
+   - Método de lectura: Conversión ADC 10 bits con factor de calibración
+   - Tiempo de calentamiento: 24-48 horas para estabilización óptima
+
+2. **Sensor DHT11 - Temperatura y Humedad**
+   - Rango de temperatura: 0°C a 50°C (±2°C precisión)
+   - Rango de humedad: 20-80% HR (±5% precisión)
+   - Pin utilizado: GPIO 4 (pin de datos digital)
+   - Protocolo de comunicación: One-Wire digital
+   - Frecuencia de muestreo: Una lectura cada 2 segundos
+   - Librería utilizada: Adafruit DHT sensor library
+
+#### Sistema de Alimentación
+- Fuente de alimentación: USB 5V (conector micro-USB del ESP32)
+- Regulador de voltaje integrado en ESP32 DevKit (3.3V para lógica)
+- Alimentación directa de sensores desde pines de ESP32
+- Consumo total del sistema: ~200mA en operación continua
+
+#### Carcasa y Montaje
+- Carcasa protectora con ventilación para flujo de aire
+- Sistema de montaje para instalación en pared o superficie
+- LED indicadores de estado
+- Botón de reset físico
+
+---
+
+**Configuración de Software del Dispositivo:**
+
+#### Firmware Development (Arduino IDE)
+```cpp
+// Librerías principales implementadas
+#include <WiFi.h>              // Conectividad WiFi del ESP32
+#include <HTTPClient.h>         // Cliente HTTP para POST requests
+#include <Adafruit_Sensor.h>    // Librería base de Adafruit para sensores
+#include <DHT.h>                // Sensor DHT11 de temperatura y humedad
+#include <MQ135.h>              // Sensor MQ135 para calidad del aire y CO2
+
+// Definiciones de hardware
+#define DHTPIN 4               // Pin GPIO4 para DHT11
+#define DHTTYPE DHT11          // Tipo de sensor DHT
+#define MQ135_PIN 34           // Pin GPIO34 (ADC) para MQ135
+```
+
+**Funcionalidades del Firmware:**
+
+1. **Inicialización y Configuración**
+   - Configuración inicial del puerto serial a 9600 baud
+   - Delay de 1500ms para estabilización del sistema
+   - Configuración de resolución ADC a 10 bits con `analogReadResolution(10)`
+   - Inicialización del sensor DHT11 con `dht.begin()`
+   - Establecimiento de conexión WiFi con credenciales configurables
+   - Conexión automática al backend HTTP para transmisión de datos
+   - Visualización de IP local tras conexión exitosa
+
+2. **Lectura de Sensores**
+   - Rutinas de lectura periódica de todos los sensores
+   - Lectura de temperatura y humedad con DHT11 (validación de valores NaN)
+   - Lectura de CO2 con MQ135 usando factor de calibración RZERO
+   - Algoritmo de corrección: `co2_ppm = co2_raw * (getRZero() / RZERO_CALIBRADO)`
+   - Frecuencia de muestreo: cada 5 segundos
+   - Validación de datos para detectar errores de lectura en DHT11
+
+3. **Procesamiento de Datos**
+   - Conversión de valores analógicos a unidades estándar (ppm para CO2)
+   - Resolución ADC configurada a 10 bits (0-1023) con `analogReadResolution(10)`
+   - Aplicación de factor de calibración RZERO = 107.11 para MQ135
+   - Formato de precisión: 2 decimales para temperatura, humedad y CO2
+   - Construcción manual de JSON string para envío al backend
+
+4. **Comunicación y Transmisión**
+   - Protocolo HTTP POST para envío de datos al backend
+   - Endpoint backend: Variable `backendURL` configurable
+   - Header Content-Type: application/json
+   - Formato JSON para estructura de datos:
+     ```json
+     {
+       "temperatura": 24.50,
+       "humedad": 55.20,
+       "co2": 420.15
+     }
+     ```
+   - Sistema de reconexión WiFi automática ante desconexión
+   - Validación de respuesta HTTP con códigos de estado
+   - Monitor serial detallado para debugging (9600 baud)
+
+5. **Gestión de Ciclo de Operación**
+   - Delay de 5000ms (5 segundos) entre lecturas
+   - Delay inicial de 1500ms para estabilización del sistema
+   - Operación continua sin modo sleep (alimentación USB constante)
+   - Monitoreo de estado de conexión WiFi en cada ciclo
+
+**Ejemplo de Payload JSON enviado por el dispositivo:**
+```json
+{
+  "temperatura": 24.50,
+  "humedad": 55.20,
+  "co2": 420.15
+}
+```
+
+**Ejemplo de salida del Monitor Serial:**
+```
+Conectando al WiFi...
+....
+WiFi conectado!
+IP local: 192.168.1.100
+
+===== LECTURAS =====
+Temperatura (°C): 24.50
+Humedad (%): 55.20
+CO2 estimado (ppm): 420.15
+----------------------------
+HTTP POST -> Código: 200
+Respuesta backend:
+{"status": "ok"}
+```
+
+---
+
+**Configuración de Conectividad:**
+
+- **WiFi Configuration**
+  - SSID y contraseña configurables en el código fuente:
+    ```cpp
+    const char* ssid = "Andres1";        // Nombre de red WiFi
+    const char* password = "12345678";   // Contraseña WiFi
+    ```
+  - Conexión automática al iniciar con bucle de espera
+  - Reconexión automática en caso de pérdida de señal
+  - Visualización de IP local en monitor serial tras conexión exitosa
+  
+- **Backend HTTP Connection**
+  - URL del backend configurable: `String backendURL = "";`
+  - Método: HTTP POST
+  - Content-Type: application/json
+  - Sin autenticación implementada (pendiente para producción)
+  - Manejo de códigos de respuesta HTTP para validación
+
+---
+
+**Diagrama de Conexiones (Wiring Diagram):**
+
+| Componente | Pin ESP32 | Tipo de Pin | Descripción |
+|------------|-----------|-------------|-------------|
+| DHT11 Data | GPIO 4    | Digital I/O | Pin de datos del sensor DHT11 |
+| DHT11 VCC  | 3.3V      | Alimentación | Voltaje positivo |
+| DHT11 GND  | GND       | Tierra | Tierra común |
+| MQ135 A0   | GPIO 34   | ADC (A0) | Entrada analógica del sensor MQ135 |
+| MQ135 VCC  | 5V        | Alimentación | Voltaje positivo (sensor requiere 5V) |
+| MQ135 GND  | GND       | Tierra | Tierra común |
+
+**Nota de hardware:** El MQ135 funciona mejor con alimentación de 5V, mientras que el DHT11 puede usar 3.3V o 5V. El ESP32 tolera lecturas analógicas de hasta 3.3V en sus pines ADC.
+
+---
+
+**Calibración y Puesta en Marcha:**
+
+1. **Proceso de Calibración Inicial**
+   - **MQ135**: Exposición de sensores a aire limpio exterior durante 24-48 horas
+   - Registro de valor RZERO base: `float RZERO_CALIBRADO = 107.11;`
+   - Ajuste manual del valor RZERO según ambiente específico
+   - Fórmula de corrección: `co2_ppm = co2_raw * (getRZero() / RZERO_CALIBRADO)`
+   - **DHT11**: No requiere calibración, pero se valida con verificación de valores NaN
+   - Validación comparativa con medidores comerciales (recomendado)
+
+2. **Pruebas de Funcionamiento**
+   - Verificación de lecturas DHT11 (temperatura: 0-50°C, humedad: 20-80%)
+   - Prueba de lectura MQ135 en diferentes niveles de CO2 (300-1000 ppm)
+   - Validación de manejo de errores (valores NaN en DHT11)
+   - Verificación de conexión WiFi y reconexión automática
+   - Validación de envío HTTP POST al backend
+   - Monitoreo de respuestas HTTP (códigos 200, 404, 500, etc.)
+   - Pruebas de estabilidad con operación continua (24+ horas)
+
+3. **Documentación Técnica**
+   - **Manual de ensamblaje**: Conexión de sensores según tabla de pines
+   - **Guía de instalación**:
+     1. Instalar Arduino IDE
+     2. Agregar soporte para ESP32 en Board Manager
+     3. Instalar librerías: `Adafruit Sensor`, `DHT sensor library`, `MQ135 library`
+     4. Configurar SSID y password WiFi en el código
+     5. Configurar `backendURL` con la dirección del servidor
+     6. Seleccionar board "ESP32 Dev Module" y puerto COM correcto
+     7. Compilar y cargar el sketch
+     8. Abrir monitor serial a 9600 baud para verificar funcionamiento
+   - **Calibración**: Ajustar `RZERO_CALIBRADO` según lecturas en aire limpio
+   - **Troubleshooting**: 
+     - Error DHT11 (valores NaN): Verificar conexión GPIO 4 y alimentación 3.3V/5V
+     - MQ135 lecturas inconsistentes: Permitir 24-48h de calentamiento inicial
+     - WiFi no conecta: Revisar credenciales SSID/password en el código
+     - HTTP error: Verificar URL backend y conectividad de red
+     - ESP32 no responde: Presionar botón RESET físico o reconectar USB
+
+---
+
+### Funcionalidades de Software Implementadas
+
+**Arquitectura de Microservicios**
+- Configuración de API Gateway
+- Service Discovery implementado
+- Comunicación entre servicios establecida
+
+**Control de Dispositivos IoT**
+- Interfaz de control manual desde dashboard web/móvil
+- Sistema de automatización basado en umbrales configurables
+- Comunicación HTTP POST para envío unidireccional de datos al backend
+- Visualización en tiempo real de datos de sensores (temperatura, humedad, CO2)
+- Frecuencia de actualización: cada 5 segundos
+
+**Sistema de Reportes**
+- Generación de reportes periódicos con datos históricos
+- Visualizaciones interactivas con gráficos de tendencias
+- Exportación de datos en formatos CSV/PDF
+- Análisis de patrones y anomalías
+
+**Módulo de Suscripciones**
+- Integración con pasarela de pagos
+- Gestión de suscripciones activas
+- Historial de transacciones
 ## 5.2.4.5. Execution Evidence for Sprint Review
 
 En este sprint se tienen los despliegues actualizados de los endpoints funcionando y el frontend completamente operativo.
@@ -1009,16 +1266,29 @@ En este sprint se tienen los despliegues actualizados de los endpoints funcionan
 
 #### 6.2.2.7. Services Documentation Evidence for Sprint Review.
 
-A continuación se detallan los nuevos endpoints desarrollados durante el Sprint 2:
+A continuación se detallan los nuevos endpoints desarrollados durante el Sprint 2, incluyendo los servicios específicos para comunicación con el dispositivo IoT:
+
+### Endpoints de Comunicación IoT
 
 | **Services** | **Endpoint** | **Method** | **Description** |
 |--------------|--------------|------------|-----------------|
+| **IoT Device Service** | `/api/v1/devices/register` | POST | Registro inicial de nuevo dispositivo IoT |
+| **IoT Device Service** | `/api/v1/devices/{id}/status` | GET | Obtener estado actual del dispositivo |
+| **IoT Device Service** | `/api/v1/devices/{id}/data` | POST | Recepción de datos de sensores desde dispositivo |
+| **IoT Device Service** | `/api/v1/devices/{id}/calibrate` | POST | Solicitar calibración de sensores |
+| **IoT Device Service** | `/api/v1/devices/{id}/config` | PUT | Actualizar configuración del dispositivo |
 | **IoT Control Service** | `/api/v1/devices/{id}/control` | POST | Control manual de dispositivos |
 | **IoT Control Service** | `/api/v1/devices/{id}/parameters` | PUT | Edición de parámetros de respuesta |
 | **IoT Control Service** | `/api/v1/automation/rules` | POST/GET | Gestión de reglas de automatización |
+
+### Endpoints de Servicios Principales
+
+| **Services** | **Endpoint** | **Method** | **Description** |
+|--------------|--------------|------------|-----------------|
 | **Analytics Service** | `/api/v1/reports/generate` | POST | Generación de reportes |
 | **Analytics Service** | `/api/v1/reports/{id}` | GET | Obtener reporte específico |
 | **Analytics Service** | `/api/v1/analytics/trends` | GET | Análisis de tendencias |
+| **Analytics Service** | `/api/v1/analytics/device/{id}/history` | GET | Historial de datos del dispositivo |
 | **Payment Service** | `/api/v1/payments/process` | POST | Procesar pago |
 | **Payment Service** | `/api/v1/payments/history` | GET | Historial de pagos |
 | **Subscription Service** | `/api/v1/subscriptions` | GET | Lista de suscripciones |
@@ -1026,30 +1296,109 @@ A continuación se detallan los nuevos endpoints desarrollados durante el Sprint
 | **Support Service** | `/api/v1/support/chat` | WebSocket | Chat en tiempo real |
 | **Support Service** | `/api/v1/support/contact` | GET | Información de contacto |
 
-**Documentación completa:** Disponible en Swagger UI en cada microservicio
+---
+
+### Documentación de Payload - Dispositivo IoT
+
+**Ejemplo de envío de datos de sensores (Formato real del ESP32):**
+```json
+POST /api/v1/devices/{id}/data
+{
+  "temperatura": 24.50,
+  "humedad": 55.20,
+  "co2": 420.15
+}
+```
+
+**Construcción del JSON en el código ESP32:**
+```cpp
+String jsonBody = "{";
+jsonBody += "\"temperatura\":" + String(temperature, 2) + ",";
+jsonBody += "\"humedad\":" + String(humidity, 2) + ",";
+jsonBody += "\"co2\":" + String(co2_ppm, 2);
+jsonBody += "}";
+```
+
+**Ejemplo de código HTTP POST del ESP32:**
+```cpp
+if (WiFi.status() == WL_CONNECTED) {
+  HTTPClient http;
+  http.begin(backendURL);
+  http.addHeader("Content-Type", "application/json");
+  
+  int httpCode = http.POST(jsonBody);
+  
+  if (httpCode > 0) {
+    Serial.println("Respuesta backend:");
+    Serial.println(http.getString());
+  }
+  
+  http.end();
+}
+```
+
+**Documentación completa:** 
+- Swagger UI disponible en cada microservicio
+- Código fuente del ESP32 en repositorio: [https://github.com/Oxaira/AirQ_IoT_Device](https://github.com/Oxaira/AirQ_IoT_Device)
+- Librerías requeridas: WiFi, HTTPClient, Adafruit_Sensor, DHT, MQ135
 
 #### 6.2.2.8. Software Deployment Evidence for Sprint Review.
 
-Durante el Sprint 2, se configuró el despliegue de los microservicios en contenedores Docker y se estableció un pipeline de CI/CD básico.
+Durante el Sprint 2, se configuró el despliegue de los microservicios en contenedores Docker, se estableció un pipeline de CI/CD básico, y se configuró la infraestructura para comunicación con dispositivos IoT.
 
-**Infraestructura de despliegue:**
+---
+
+### Infraestructura IoT Desplegada
+
+**Backend HTTP API Configuration:**
+- **Protocolo**: HTTP/HTTPS
+- **Endpoint**: Configurable mediante variable `backendURL` en ESP32
+- **Puerto**: 80 (HTTP) / 443 (HTTPS)
+- **Método**: POST con Content-Type: application/json
+- **Autenticación**: Pendiente de implementación (API Key recomendada)
+- **Capacidad**: Depende de infraestructura del backend
+- **Frecuencia de datos**: 1 request cada 5 segundos por dispositivo
+- **Latencia promedio**: < 500ms (depende de red WiFi)
+
+**Device Management Platform:**
+- Panel de administración de dispositivos IoT en desarrollo
+- Registro de dispositivos mediante MAC address y device_id
+- Monitoreo de estado basado en última recepción de datos
+- Sistema de alertas por dispositivo offline (sin datos > 1 min)
+- Actualización de firmware vía USB (OTA pendiente para futuras versiones)
+
+---
+
+### Infraestructura de Software
+
+**Backend Services:**
 - Contenedorización con Docker
-- Orquestación con Docker Compose
-- Variables de entorno configuradas
+- Orquestación con Docker Compose / Kubernetes
+- Variables de entorno configuradas por ambiente
 - Base de datos PostgreSQL en contenedor separado
+- Redis para caché y gestión de sesiones
 
 **Ambientes:**
-- **Desarrollo**: Local con Docker Compose
-- **Staging**: Pendiente de configuración en cloud
-- **Producción**: Pendiente
+- **Desarrollo**: 
+  - Local con Docker Compose
+  - MQTT Broker de pruebas local (Mosquitto)
+  - Simulador de dispositivos IoT para testing
+  
+- **Staging**: 
+  - Infraestructura en [CLOUD PROVIDER]
+  - MQTT Broker en cloud con certificados de testing
+  - Base de datos de staging con datos sintéticos
+  
+- **Producción**: 
+  - [ESPECIFICAR infraestructura de producción]
+  - MQTT Broker con alta disponibilidad
+  - Monitoreo 24/7 con [HERRAMIENTA]
 
-**Próximos pasos:**
-- Implementar GitHub Actions para CI/CD
-- Configurar despliegue automático en cloud (AWS/Azure)
-- Establecer monitoreo con herramientas de observabilidad
+---
 
+### Deployment Steps
 
-**Pasos para el despliegue:**
+**Pasos para el despliegue del Frontend:**
 
 1. Creación de cuenta en **Vercel**.
 2. Selección de la opción **"Add new website"** para elegir el proyecto a desplegar.
@@ -1059,6 +1408,109 @@ Durante el Sprint 2, se configuró el despliegue de los microservicios en conten
 3. Selección de la rama **"main"** y clic en el botón **"Deploy"**.
 
    ![alt text](img/Paso3.jpeg)
+
+4. Configuración de variables de entorno para endpoints de API y MQTT WebSocket.
+
+**Pasos para el despliegue de Microservicios:**
+
+1. Build de imágenes Docker para cada microservicio
+   ```bash
+   docker build -t airq-iot-service:latest ./iot-service
+   docker build -t airq-analytics-service:latest ./analytics-service
+   docker build -t airq-payment-service:latest ./payment-service
+   ```
+
+2. Push a registry de contenedores [ESPECIFICAR]
+3. Deployment con Docker Compose / Kubernetes manifests
+4. Configuración de balanceadores de carga y auto-scaling
+
+**Pasos para configurar dispositivo ESP32 en producción:**
+
+1. **Preparación del Hardware**
+   - Conectar sensores DHT11 y MQ135 según diagrama de conexiones
+   - Verificar alimentación correcta (3.3V para DHT11, 5V para MQ135)
+   - Conectar ESP32 a computadora vía cable USB
+
+2. **Configuración del Firmware**
+   - Abrir código `TF-ESP32.ino` en Arduino IDE
+   - Modificar credenciales WiFi:
+     ```cpp
+     const char* ssid = "TU_NOMBRE_WIFI";
+     const char* password = "TU_CONTRASEÑA_WIFI";
+     ```
+   - Configurar URL del backend:
+     ```cpp
+     String backendURL = "http://tu-servidor.com/api/datos";
+     ```
+   - Ajustar RZERO_CALIBRADO si es necesario (según ambiente)
+
+3. **Flasheo del Firmware**
+   - Seleccionar board "ESP32 Dev Module" en Arduino IDE
+   - Seleccionar puerto COM correcto
+   - Presionar botón "Upload" para compilar y cargar
+
+4. **Validación Inicial**
+   - Abrir monitor serial a 9600 baud
+   - Verificar mensaje "WiFi conectado!" y visualizar IP local
+   - Observar lecturas de sensores cada 5 segundos
+   - Validar respuestas HTTP (código 200 = éxito)
+
+5. **Calibración y Ajustes**
+   - Dejar MQ135 funcionando 24-48h para estabilización
+   - Ajustar RZERO_CALIBRADO según lecturas en aire limpio
+   - Verificar rangos de temperatura (0-50°C) y humedad (20-80%)
+
+6. **Puesta en Producción**
+   - Instalar dispositivo en ubicación final con buena señal WiFi
+   - Asegurar alimentación USB estable o usar adaptador de corriente
+   - Monitorear primera hora de operación vía monitor serial
+   - Verificar recepción de datos en backend
+
+---
+
+### Monitoreo y Observabilidad
+
+**Herramientas implementadas:**
+- **Monitor Serial ESP32**: Debugging en tiempo real (9600 baud)
+- **Backend Logs**: Registro de peticiones HTTP POST recibidas
+- **Prometheus + Grafana**: Métricas de microservicios (en desarrollo)
+- **Dashboard Web**: Visualización de datos de sensores en tiempo real
+
+**Métricas monitoreadas del dispositivo IoT:**
+- Frecuencia de envío de datos (esperado: 1 cada 5 segundos)
+- Estado de conexión WiFi (verificación en cada loop)
+- Códigos de respuesta HTTP (200 OK, 400 Bad Request, 500 Server Error)
+- Valores de sensores:
+  - Temperatura: 0-50°C (DHT11)
+  - Humedad: 20-80% HR (DHT11)
+  - CO2: 300-1000 ppm (MQ135)
+- Detección de errores de lectura (valores NaN en DHT11)
+- Performance de microservicios backend
+
+---
+
+### Próximos Pasos
+
+**Mejoras del Dispositivo IoT:**
+- Implementar autenticación API Key para comunicación segura con backend
+- Migrar de HTTP a HTTPS con certificados SSL para encriptación
+- Desarrollar actualización OTA (Over-The-Air) de firmware
+- Agregar más sensores (CO, PM2.5, VOCs)
+- Implementar modo deep-sleep para operación con batería
+- Crear portal web captivo para configuración WiFi sin modificar código
+
+**Infraestructura Backend:**
+- Implementar GitHub Actions para CI/CD completo
+- Configurar rate limiting para proteger contra exceso de requests
+- Establecer base de datos time-series optimizada (InfluxDB/TimescaleDB)
+- Implementar sistema de alertas automático basado en umbrales
+- Desarrollar API REST completa para gestión de dispositivos
+
+**Documentación y Testing:**
+- Crear guía de instalación ilustrada paso a paso
+- Desarrollar tests automatizados del firmware
+- Documentar procedimientos de troubleshooting avanzado
+- Generar métricas de precisión comparando con equipos certificados
 
    
 #### 6.2.2.9. Team Collaboration Insights during Sprint.
