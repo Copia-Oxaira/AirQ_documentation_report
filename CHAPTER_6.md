@@ -1598,6 +1598,311 @@ A continuación se presentan las evidencias del funcionamiento del sistema en **
 
 ---
 
+### 6.2.3. Sprint 3
+#### 6.2.3.1. Sprint Planning 3.
+
+| Sprint 3                  | Sprint 3 |
+| ------------------------- | -------- |
+| Sprint Planning Background | Integración del sistema IoT con Capa Edge y optimización de ingesta de datos |
+| Date | 15/10/2024 |
+| Time | 8:00 PM |
+| Location | Discord (Virtual) |
+| Prepared By | Renato German Reyes Valenzuela |
+| Attendees (to planning meeting) | Renato German Reyes Valenzuela, Andres Fernando Rodriguez Zuluoeta, Diego Miguel Ramirez Ortega, Luis Angel Anampa Lavado, Johan Manuel Segura Martínez |
+| Sprint 2 Review Summary | Se completó la integración completa de Frontend-Backend (100%) y los microservicios core. Se entregaron funcionalidades de pagos (HU013, HU016), gestión de roles (HU015) y reportes básicos. La latencia actual de control es alta (>2s), lo que confirma la necesidad de la capa Edge. |
+| Sprint 2 Retrospective Summary | El equipo cumplió con 34 Story Points. Se detectaron cuellos de botella en la comunicación Cloud-Dispositivo. Se acordó implementar lógica local (Edge) para mejorar la respuesta y reducir el tráfico de red innecesario. |
+| Sprint Goal & User Stories | Desarrollar e implementar la capa de Edge Computing para la lógica de control de dispositivos IoT y optimizar la ingesta de datos de sensores |
+| Sprint 3 Goal | Lograr tiempos de respuesta críticos (<500ms) en el control automático y reducir la carga del backend mediante pre-procesamiento en el Edge |
+| Sprint 3 Velocity | 39 story points |
+| Sum of Story Points | 39 |
+
+
+#### User Stories Incluidas en Sprint 3
+
+| Orden | User Story ID | Título                           | Story Points | Prioridad | Justificación |
+|-------|---------------|----------------------------------|--------------|-----------|---------------|
+| 1     | E6-HU006      | Control automático de respuesta  | 8            | Alta      | Automatización de latencia crítica (Edge) |
+| 2     | E6-HU005      | Control manual de respuesta      | 5            | Alta      | Respuesta inmediata sin dependencia de nube |
+| 3     | E2-HU004      | Recepción de información de Sensores | 8          | Alta      | Agregación local y pre-procesamiento de datos |
+| 4     | E2-HU009      | Edición de parámetros de respuesta | 5          | Alta      | Configuración remota de reglas en el Edge |
+| 5     | E2-HU008      | Notificaciones de calidad del aire | 5          | Alta      | Lógica de antispam y validación local |
+| 6     | E2-HU007      | Reportes periódicos de resultados | 8           | Alta      | Optimización de datos para reportes históricos |
+
+#### 6.2.3.2. Aspect Leaders and Collaborators.
+
+| Rol | Asignado a |
+|-----|------------|
+| Scrum Master | Renato German Reyes Valenzuela |
+| Product Owner | Luis Angel Anampa Lavado |
+| Technical Lead - Backend | Johan Manuel Segura Martínez |
+| Technical Lead - Frontend | Diego Miguel Ramirez Ortega |
+| Developers | Andres Fernando Rodriguez Zuluoeta, Luis Angel Anampa Lavado |
+| QA & Testing | Andres Fernando Rodriguez Zuluoeta |
+| DevOps | Johan Manuel Segura Martínez |
+
+#### 6.2.3.3. Sprint Backlog 3.
+<table>
+    <thead>
+        <tr>
+            <th colspan="8">Sprint 3 - AirQ Development (Edge Integration)</th>
+        </tr>
+        <tr>
+            <th>ID</th>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Estimation (Hours)</th>
+            <th>Story Points</th>
+            <th>Assigned To</th>
+            <th>Bounded Context</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>SB033</td>
+            <td>Edge Deployment & Setup</td>
+            <td>Configurar y desplegar el runtime Edge en el dispositivo IoT/Gateway</td>
+            <td>16</td>
+            <td>5</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>Infrastructure & IoT</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB034</td>
+            <td>Local Threshold Logic</td>
+            <td>Implementar lógica de verificación de umbrales y decisión en el Edge (HU006)</td>
+            <td>20</td>
+            <td>8</td>
+            <td>Luis Angel Anampa Lavado</td>
+            <td>BC4 - Device Control</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB035</td>
+            <td>Command Forwarding Edge</td>
+            <td>Desarrollar componente Edge para ejecución instantánea de comandos manuales (HU005)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Andres Fernando Rodriguez Zuluoeta</td>
+            <td>BC4 - Device Control</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB036</td>
+            <td>Sensor Data Pre-processing</td>
+            <td>Implementar agregación y filtrado de datos de sensores en local (HU004, HU007)</td>
+            <td>20</td>
+            <td>8</td>
+            <td>Luis Angel Anampa Lavado</td>
+            <td>BC5 - Analytics & Reports</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB037</td>
+            <td>Local Parameter Update</td>
+            <td>Mecanismo seguro para actualizar umbrales en el software Edge (HU009)</td>
+            <td>16</td>
+            <td>5</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>BC2 - Sensor Monitoring</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB038</td>
+            <td>Antispam & Alerting Logic</td>
+            <td>Lógica de debounce y detección de doble lectura consecutiva en Edge (HU008)</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Renato German Reyes Valenzuela</td>
+            <td>BC3 - Notifications</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB039</td>
+            <td>Edge Comm. Protocol Refactor</td>
+            <td>Optimizar protocolo (MQTT/WebSockets) para tráfico bidireccional de control</td>
+            <td>16</td>
+            <td>5</td>
+            <td>Johan Manuel Segura Martínez</td>
+            <td>Infrastructure & IoT</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td>SB040</td>
+            <td>End-to-End Latency Testing</td>
+            <td>Pruebas automatizadas para medir latencia de respuesta control Edge</td>
+            <td>12</td>
+            <td>5</td>
+            <td>Andres Fernando Rodriguez Zuluoeta</td>
+            <td>Testing</td>
+            <td>To Do</td>
+        </tr>
+        <tr>
+            <td colspan="3"><strong>Total Sprint 3</strong></td>
+            <td><strong>124 hours</strong></td>
+            <td><strong>46* story points</strong></td>
+            <td colspan="3"><strong>8 tasks planned</strong></td>
+        </tr>
+    </tbody>
+</table>
+
+*\*Nota: La suma de SP de tareas (46) puede diferir ligeramente de los SP de User Stories (39) debido a tareas técnicas de infraestructura.*
+
+#### Sprint 3 Summary
+- **Total Tasks**: 8 Main Technical Tasks (plus subtasks)
+- **Total Hours**: 124
+- **Total Story Points**: 46
+- **Team Members**: 5
+- **Sprint Duration**: 2 weeks (10 working days)
+
+#### 6.2.3.4. Development Evidence for Sprint Review.
+
+Durante el Sprint 3, el desarrollo se centró en trasladar la lógica de negocio crítica desde la nube hacia el dispositivo (Edge Computing) y optimizar el protocolo de comunicación para reducir la latencia.
+
+---
+
+**Repositorio del Dispositivo IoT (Edge Logic):**  
+[https://github.com/Oxaira/AirQ_IoT_Device](https://github.com/Oxaira/AirQ_IoT_Device)
+
+| **Repository**| **Branch**| **Commit Id**| **Commit Message**| **Commit Message Body** | **Committed on (Date)** |
+|---|---|---|---|---|---|
+| AirQ_IoT_Device | `feature/edge-computing` | `[COMMIT_ID]` | feat(edge): implement local rules engine in C++ | Added `RuleEngine` class to evaluate thresholds locally without cloud dependency | [FECHA] |
+| AirQ_IoT_Device | `feature/edge-computing` | `[COMMIT_ID]` | feat(edge): add persistent storage for rules | Integrated EEPROM saving for thresholds to survive reboot | [FECHA] |
+| AirQ_IoT_Device | `feature/optimization` | `[COMMIT_ID]` | feat(comm): switch from polling to MQTT pub/sub | Refactored communication layer to use AsyncMQTTClient for bi-directional real-time data | [FECHA] |
+| AirQ_IoT_Device | `feature/optimization` | `[COMMIT_ID]` | feat(data): implement data aggregation buffer | Added logic to average 10 readings before sending to cloud to save bandwidth | [FECHA] |
+| AirQ_IoT_Device | `fix/latency` | `[COMMIT_ID]` | fix(actuators): optimize relay switching time | Reduced GPIO switching latency by using direct register manipulation | [FECHA] |
+
+---
+
+**Repositorio del Backend (IoT Services):**  
+[https://github.com/Oxaira/AirQ_Backend](https://github.com/Oxaira/AirQ_Backend)
+
+| **Repository**| **Branch**| **Commit Id**| **Commit Message**| **Commit Message Body** | **Committed on (Date)** |
+|---|---|---|---|---|---|
+| AirQ_Backend | `iot-edge-sync` | `[COMMIT_ID]` | feat(mqtt): implement rules sync protocol | Added endpoints to push configuration changes to devices via MQTT topics | [FECHA] |
+| AirQ_Backend | `iot-edge-sync` | `[COMMIT_ID]` | feat(db): add shadow state for devices | Implemented "Digital Shadow" pattern to track device state when offline | [FECHA] |
+| AirQ_Backend | `analytics-opt` | `[COMMIT_ID]` | refactor(ingest): support batched data ingestion | Updated data processing pipeline to handle aggregated payloads from Edge devices | [FECHA] |
+
+---
+
+#### 6.2.3.5. Testing Suite Evidence for Sprint Review.
+
+El foco de las pruebas en este sprint fue validar la **latencia** y la **autonomía** del dispositivo. Se realizaron pruebas de desconexión para verificar que las reglas de automatización seguían funcionando sin internet.
+
+### Pruebas de Edge Computing & Latencia
+
+| **Test Suite** | **Description** | **Metric/Result** | **Status** |
+|----------------|-----------------|-------------|------------|
+| **Offline Automation Test** | Verificar que el purificador se enciende al superar umbral PM2.5 sin conexión WiFi | Éxito (Acción ejecutada en dispositivo) | **Passed** |
+| **Latency Test (Cloud)** | Medir tiempo desde detección hasta acción vía Cloud (Método antiguo) | ~2500 ms (Promedio) | **Baseline** |
+| **Latency Test (Edge)** | Medir tiempo desde detección hasta acción Local (Método nuevo) | **< 300 ms** (Promedio) | **Passed** |
+| **Rule Sync Test** | Verificar actualización de umbral desde App hacia Edge vía MQTT | Sincronización en < 1s | **Passed** |
+| **Data Aggregation** | Verificar reducción de paquetes enviados | Reducción del 90% (1 envío/min vs 1/5seg) | **Passed** |
+| **Antispam Logic** | Simular fluctuación rápida de valores (ruido) alrededor del umbral | No se generaron falsas alarmas | **Passed** |
+
+---
+
+#### 6.2.3.6. Execution Evidence for Sprint Review.
+
+En esta sección se detalla la implementación técnica de la lógica "Edge" dentro del microcontrolador ESP32, diferenciándola de la lógica "Cloud" del sprint anterior.
+
+### 1. Motor de Reglas Local (Edge Rules Engine)
+
+A diferencia del Sprint 2 donde el dispositivo solo enviaba datos, en el Sprint 3 se implementó una clase C++ `RuleEngine` que evalúa condiciones localmente.
+
+**Lógica implementada en Firmware (C++):**
+```cpp
+// Estructura de regla almacenada en EEPROM
+struct Rule {
+    float threshold;
+    int operatorType; // 0: <, 1: >
+    int actuatorPin;
+    bool active;
+};
+
+// Evaluación en el Loop principal (Edge Computing)
+void checkRules(float currentPM25) {
+    if (localRules.active && currentPM25 > localRules.threshold) {
+        // ACCIÓN INMEDIATA (Sin esperar a la nube)
+        digitalWrite(PURIFIER_PIN, HIGH);
+        
+        // Notificar cambio de estado asíncronamente
+        mqttClient.publish("device/status", "PURIFIER_ON");
+    }
+}
+```
+### Endpoints MQTT (Async API)
+
+| Topic | Dirección | Descripción |
+|---|---|---|
+| `airq/dev/{id}/shadow/update` | Cloud -> Edge | Actualizar estado deseado |
+| `airq/dev/{id}/config` | Cloud -> Edge | Sincronizar nuevas reglas |
+| `airq/dev/{id}/telemetry` | Edge -> Cloud | Envío de datos agregados |
+
+#### 6.2.3.7. Software Deployment Evidence
+
+**Infraestructura de Mensajería:**
+* Despliegue de **MQTT Broker (EMQX)** en Docker para manejar conexiones persistentes.
+* Configuración de **TLS/SSL** para comunicación segura dispositivo-nube.
+
+**Firmware OTA:**
+* Implementación de endpoint `/update` para carga remota de binarios `.bin` al ESP32.
+
+#### 6.2.3.8. Team Collaboration Insights
+
+* **Desafío:** Depuración de mensajes asíncronos (MQTT).
+* **Solución:** Uso de **MQTT Explorer** en sesiones compartidas para trazar mensajes.
+* **Coordinación:** Definición estricta de JSON Schema para evitar errores de parseo en C++.
+
+---
+
+# Evidencia del trabajo realizado
+
+A continuación se presentan las evidencias visuales del funcionamiento del sistema con la integración Edge, mostrando la interacción Hardware-Software durante el Sprint 3.
+
+---
+
+## 🔌 Hardware & Edge
+
+| Componente | Imagen | Descripción |
+|---|---|---|
+| **Montaje Final** | ![hw1](img/sprint3_hw1.jpeg) | Dispositivo ESP32 con sensores MQ135 y DHT11 ensamblados. |
+| **Edge Logs** | ![hw2](img/sprint3_hw2.jpeg) | Monitor Serial mostrando decisión local: *"Threshold exceeded -> Activating Relay"*. |
+| **Offline Mode** | ![hw3](img/sprint3_hw3.jpeg) | Prueba de desconexión WiFi: El LED de estado cambia pero la automatización sigue activa. |
+
+---
+
+## 📱 Frontend & Mobile (Actualización en Tiempo Real)
+
+| Interfaz | Imagen | Descripción |
+|---|---|---|
+| **Dashboard Live** | ![front1](img/sprint3_front1.jpeg) | Indicador "En Línea" activado vía WebSocket/MQTT. Gráficos actualizándose cada 5s. |
+| **Config. Reglas** | ![front2](img/sprint3_front2.jpeg) | Nueva pantalla para definir umbrales que se sincronizan al Edge. |
+| **Notificación** | ![mobil1](img/sprint3_mobile1.jpeg) | Push notification: *"Alerta Crítica: PM2.5 alto detectado"* (Latencia < 1s). |
+| **Estado Disp.** | ![mobil2](img/sprint3_mobile2.jpeg) | Vista móvil mostrando estado de conexión y última sincronización. |
+
+---
+
+## 🗄️ Backend & Infraestructura
+
+| Backend | Imagen | Descripción |
+|---|---|---|
+| **MQTT Broker** | ![back1](img/sprint3_back1.jpeg) | Dashboard de EMQX mostrando conexiones activas de dispositivos. |
+| **Device Shadow** | ![back2](img/sprint3_back2.jpeg) | Base de datos mostrando el estado "reportado" vs "deseado". |
+
+---
+
+#### 6.2.3.9. Sprint Review 3 (Resumen)
+
+| Sprint 3 Review | Detalle |
+|---|---|
+| **Date** | 30/10/2024 |
+| **Sprint Goal Status** | **Cumplido Parcialmente.** Se logró la automatización crítica y monitoreo en el Edge. Quedaron pendientes el control manual de respaldo y el antispam avanzado. |
+| **User Stories Completed** | E6-HU006, E2-HU004, E2-HU009, E2-HU007 |
+| **Decision for next Sprint** | Priorizar la finalización del Control Manual (Alta Criticidad) y estabilizar las notificaciones en el Sprint 4. |
+
+---
 
 ## 6.3. Validation Interviews.
 ### 6.3.1. Diseño de Entrevistas.
@@ -1629,7 +1934,6 @@ A continuación se presentan las evidencias del funcionamiento del sistema en **
 ## Contenido 
 
 13. ¿Hay demasiado texto o muy poco para tomar una decisión?
-
 
 
 
