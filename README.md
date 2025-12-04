@@ -7,9 +7,10 @@
 ### Ciclo: 7mo  
 
 ## **Código y Nombre del Curso**  
-### Desarrollo de Soluciones IoT – 3320  
+### Código: 3320
+### Nombre del Curso: Desarrollo de Soluciones IoT
 
-## **NRC:** 2520  
+## **NRC:** 3320  
 
 ## **Profesor**  
 ### Marco Antonio León Baca  
